@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
@@ -113,14 +113,7 @@ export function SignificaHero() {
   const [openCap, setOpenCap] = useState<string | null>(null);
   const touchStartX = useRef<number | null>(null);
 
-  useEffect(() => {
-    if (paused || quoteOpen) return;
-    const timer = window.setInterval(() => {
-      setSlideIdx((prev) => (prev + 1) % SHOWREEL_SLIDES.length);
-    }, SLIDE_DURATION_MS);
-    return () => window.clearInterval(timer);
-  }, [paused, quoteOpen, slideIdx]);
-
+  const isPlaybackPaused = paused || quoteOpen;
   const activeSlide = SHOWREEL_SLIDES[slideIdx] ?? SHOWREEL_SLIDES[0];
 
   const handleTouchStart = (e: React.TouchEvent<HTMLDivElement>) => {
@@ -319,18 +312,18 @@ export function SignificaHero() {
             background:
               "linear-gradient(180deg, #F2F1F3 0%, #F2F1F3 48%, #FFFFFF 48%, #FFFFFF 100%)",
           }}
-          onPointerEnter={(e) => {
-            if (e.pointerType === "mouse") setPaused(true);
-          }}
-          onPointerLeave={(e) => {
-            if (e.pointerType === "mouse") setPaused(false);
-          }}
-          onTouchStart={handleTouchStart}
-          onTouchEnd={handleTouchEnd}
         >
           <div className="w-full max-w-[1440px] mx-auto px-4 sm:px-[clamp(1.5rem,5vw,4.75rem)]">
             <div
               style={{ backgroundColor: activeSlide.bg }}
+              onPointerEnter={(e) => {
+                if (e.pointerType === "mouse") setPaused(true);
+              }}
+              onPointerLeave={(e) => {
+                if (e.pointerType === "mouse") setPaused(false);
+              }}
+              onTouchStart={handleTouchStart}
+              onTouchEnd={handleTouchEnd}
               className="relative w-full aspect-[16/9] lg:max-h-[710px] overflow-hidden border border-[#E5E7EB]/90 shadow-[0_24px_60px_-30px_rgba(17,19,24,0.16)] transition-colors duration-300"
             >
               <Link
@@ -386,16 +379,20 @@ export function SignificaHero() {
                           <span className="absolute inset-0 bg-[#111111]/30" />
                         )}
                         {isActive && (
-                          <motion.span
-                            key={`${s.id}-${paused ? "paused" : "run"}`}
-                            initial={{ scaleX: 0 }}
-                            animate={{ scaleX: paused ? 1 : 1 }}
-                            transition={{
-                              duration: paused ? 0 : SLIDE_DURATION_MS / 1000,
-                              ease: "linear",
+                          <span
+                            key={s.id}
+                            onAnimationEnd={() =>
+                              setSlideIdx(
+                                (prev) => (prev + 1) % SHOWREEL_SLIDES.length,
+                              )
+                            }
+                            style={{
+                              animationDuration: `${SLIDE_DURATION_MS}ms`,
+                              animationPlayState: isPlaybackPaused
+                                ? "paused"
+                                : "running",
                             }}
-                            style={{ transformOrigin: "left" }}
-                            className="absolute inset-0 bg-[#111111]"
+                            className="clay-hero-progress-bar absolute inset-0 bg-[#111111]"
                           />
                         )}
                       </div>

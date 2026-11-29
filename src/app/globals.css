@@ -153,6 +153,23 @@ body {
   animation-play-state: paused;
 }
 
+@keyframes clay-hero-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.clay-hero-progress-bar {
+  transform-origin: left;
+  will-change: transform;
+  animation-name: clay-hero-progress;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
 @keyframes clay-orb-a {
   0%,
   100% {
