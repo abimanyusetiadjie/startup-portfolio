@@ -8,9 +8,14 @@ import {
   ABINEST_WHATSAPP_NUMBER,
   buildConsultationWaUrl,
 } from "@/components/grove/contact-utils";
+import { WhatsAppIcon } from "@/components/grove/WhatsAppIcon";
 import { trackWhatsAppClick } from "@/lib/analytics";
 import { SignificaFloatingWhatsApp } from "./SignificaFloatingWhatsApp";
-import { SocialDemoBadges } from "./SocialDemoBadges";
+import {
+  ABINEST_SOCIALS,
+  InstagramIcon,
+  TikTokIcon,
+} from "./SocialDemoBadges";
 import { ClayReveal } from "./ClayReveal";
 
 const CONTACT_EMAIL = "abinest.id@gmail.com";
@@ -18,7 +23,6 @@ const CONTACT_EMAIL = "abinest.id@gmail.com";
 const STUDIO_LINKS = [
   { label: "Portofolio & Studi Kasus", href: "/karya" },
   { label: "Harga & Skema", href: "/harga" },
-  { label: "Demo Interaktif", href: "/demo" },
   { label: "Wawasan & Panduan", href: "/wawasan" },
   { label: "Tentang Abinest", href: "/tentang" },
 ];
@@ -68,12 +72,12 @@ export function SignificaFooter() {
     <>
       <footer
         id="kontak"
-        className="scroll-mt-24 bg-[#F4F4F6] text-[#111111] border-t border-[#E5E7EB] pt-16 sm:pt-20 lg:pt-24 pb-12"
+        className="scroll-mt-24 bg-[#F4F4F6] text-[#111111] border-t border-[#E5E7EB] pt-12 sm:pt-20 lg:pt-24 pb-10 sm:pb-12"
       >
         <ClayReveal className="clay-container">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-9 lg:gap-10 items-start">
             {/* Left 5 Cols: Brand Identity + Direct Executive Contact */}
-            <div className="lg:col-span-5 space-y-7">
+            <div className="lg:col-span-5 space-y-5 sm:space-y-7">
               <div className="space-y-3">
                 <Link
                   href="/"
@@ -143,7 +147,7 @@ export function SignificaFooter() {
                   </div>
                 </div>
 
-                <div className="pt-2">
+                <div className="pt-2 flex flex-wrap items-center gap-3">
                   <a
                     href={waHref}
                     target="_blank"
@@ -159,19 +163,61 @@ export function SignificaFooter() {
                     <span>Mulai proyek via WhatsApp</span>
                     <ArrowRight className="w-4 h-4 ml-1.5" />
                   </a>
+
+                  <div
+                    className="inline-flex items-center gap-2"
+                    aria-label="Media sosial dan kontak resmi Abinest"
+                  >
+                    <a
+                      href={ABINEST_SOCIALS.instagram.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Instagram resmi Abinest (@setiadjie_abi)"
+                      title="Instagram @setiadjie_abi"
+                      className="w-10 h-10 rounded-full bg-white border border-[#D4D6DC] text-[#111111] hover:border-[#E1306C] hover:bg-[#E1306C] hover:text-white inline-flex items-center justify-center shadow-[0_4px_12px_-8px_rgba(17,19,24,0.18)] transition-all"
+                    >
+                      <InstagramIcon className="w-[18px] h-[18px]" />
+                    </a>
+                    <a
+                      href={ABINEST_SOCIALS.tiktok.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="TikTok resmi Abinest (@abinest.id)"
+                      title="TikTok @abinest.id"
+                      className="w-10 h-10 rounded-full bg-white border border-[#D4D6DC] text-[#111111] hover:border-[#111318] hover:bg-[#111318] hover:text-white inline-flex items-center justify-center shadow-[0_4px_12px_-8px_rgba(17,19,24,0.18)] transition-all"
+                    >
+                      <TikTokIcon className="w-[18px] h-[18px]" />
+                    </a>
+                    <a
+                      href={waHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() =>
+                        trackWhatsAppClick({
+                          source: "clay_footer_social_wa",
+                          label: "social_icon_wa",
+                        })
+                      }
+                      aria-label="WhatsApp resmi Abinest"
+                      title="WhatsApp Abinest"
+                      className="w-10 h-10 rounded-full bg-white border border-[#D4D6DC] text-[#111111] hover:border-[#059669] hover:bg-[#059669] hover:text-white inline-flex items-center justify-center shadow-[0_4px_12px_-8px_rgba(17,19,24,0.18)] transition-all"
+                    >
+                      <WhatsAppIcon className="w-[18px] h-[18px]" />
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>
 
-            {/* Right 7 Cols: Structured 3-Column Architectural Directory + IG/TikTok Video Demo Badges */}
-            <div className="lg:col-span-7 lg:pl-6 space-y-10">
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-8 gap-y-10">
+            {/* Right 7 Cols: Structured 3-Column Architectural Directory */}
+            <div className="lg:col-span-7 lg:pl-6">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-6 sm:gap-x-8 gap-y-7 sm:gap-y-10">
                 {/* Col 1: Studio */}
-                <div className="space-y-4">
+                <div className="space-y-3 sm:space-y-4">
                   <h3 className="text-[11.5px] font-semibold uppercase tracking-[0.09em] text-[#6B7280]">
                     Studio
                   </h3>
-                  <ul className="space-y-2.5 text-[14.5px] font-medium text-[#111111]">
+                  <ul className="space-y-2 sm:space-y-2.5 text-[14.5px] font-medium text-[#111111]">
                     {STUDIO_LINKS.map((item) => (
                       <li key={item.href}>
                         <Link
@@ -186,11 +232,11 @@ export function SignificaFooter() {
                 </div>
 
                 {/* Col 2: Layanan */}
-                <div className="space-y-4">
+                <div className="space-y-3 sm:space-y-4">
                   <h3 className="text-[11.5px] font-semibold uppercase tracking-[0.09em] text-[#6B7280]">
                     Layanan
                   </h3>
-                  <ul className="space-y-2.5 text-[14.5px] font-medium text-[#111111]">
+                  <ul className="space-y-2 sm:space-y-2.5 text-[14.5px] font-medium text-[#111111]">
                     {SERVICE_LINKS.map((item) => (
                       <li key={item.href}>
                         <Link
@@ -205,11 +251,11 @@ export function SignificaFooter() {
                 </div>
 
                 {/* Col 3: Operasional */}
-                <div className="col-span-2 sm:col-span-1 space-y-4 pt-4 sm:pt-0 border-t sm:border-t-0 border-[#E2E4E9]">
+                <div className="col-span-2 sm:col-span-1 space-y-3 sm:space-y-4 pt-5 sm:pt-0 border-t sm:border-t-0 border-[#E2E4E9]">
                   <h3 className="text-[11.5px] font-semibold uppercase tracking-[0.09em] text-[#6B7280]">
                     Operasional
                   </h3>
-                  <dl className="grid grid-cols-2 sm:grid-cols-1 gap-x-6 gap-y-3.5 text-[14px]">
+                  <dl className="grid grid-cols-2 sm:grid-cols-1 gap-x-6 gap-y-3 text-[14px]">
                     <div>
                       <dt className="font-semibold text-[#111111]">
                         <Link
@@ -243,16 +289,11 @@ export function SignificaFooter() {
                   </dl>
                 </div>
               </div>
-
-              {/* Official Instagram & TikTok Video Demo Profile Badges */}
-              <div className="pt-6 border-t border-[#E2E4E9]">
-                <SocialDemoBadges variant="footer" />
-              </div>
             </div>
           </div>
 
           {/* Bottom Legal Row (extra right padding on lg/mobile to clear floating WhatsApp icon cleanly) */}
-          <div className="mt-14 pt-7 border-t border-[#E2E4E9] flex flex-col sm:flex-row sm:items-center justify-between gap-4 pr-16 lg:pr-14 text-[13.5px] text-[#6B7280]">
+          <div className="mt-10 sm:mt-14 pt-6 sm:pt-7 border-t border-[#E2E4E9] flex flex-col sm:flex-row sm:items-center justify-between gap-3.5 sm:gap-4 pr-16 lg:pr-14 text-[13.5px] text-[#6B7280]">
             <p>© {year} Abinest Digital Systems · abinest.id</p>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
               <Link

@@ -33,9 +33,9 @@ export function SignificaQuoteModal({
   open: boolean;
   onClose: () => void;
 }) {
-  const [selectedServices, setSelectedServices] = useState<string[]>([
-    "Website & Portal Bisnis",
-  ]);
+  const [selectedService, setSelectedService] = useState<string>(
+    SERVICE_OPTIONS[0].label
+  );
   const [scheme, setScheme] = useState<string>("Beli Putus (100% Hak Milik)");
   const [timeline, setTimeline] = useState<string>("Secepatnya (7–14 hari)");
   const [name, setName] = useState("");
@@ -44,21 +44,11 @@ export function SignificaQuoteModal({
 
   useModalEffects(open, onClose);
 
-  const toggleService = (label: string) => {
-    setSelectedServices((prev) =>
-      prev.includes(label)
-        ? prev.length > 1
-          ? prev.filter((item) => item !== label)
-          : prev
-        : [...prev, label]
-    );
-  };
-
   const waHref = useMemo(() => {
     const lines = [
       "Halo Tim Abinest, saya ingin memulai proyek baru dengan ringkasan berikut:",
       "",
-      `• Layanan: ${selectedServices.join(", ")}`,
+      `• Layanan: ${selectedService}`,
       `• Skema: ${scheme}`,
       `• Target waktu: ${timeline}`,
     ];
@@ -67,7 +57,7 @@ export function SignificaQuoteModal({
     if (notes.trim()) lines.push(`• Catatan: ${notes.trim()}`);
     lines.push("", "Mohon estimasi biaya & jadwal diskusi singkatnya.");
     return buildConsultationWaUrl(lines.join("\n"));
-  }, [selectedServices, scheme, timeline, name, company, notes]);
+  }, [selectedService, scheme, timeline, name, company, notes]);
 
   return (
     <AnimatePresence>
@@ -120,33 +110,56 @@ export function SignificaQuoteModal({
 
             <div className="p-6 sm:p-8 space-y-6">
               <div className="space-y-2.5">
-                <span className="block text-[12.5px] font-medium text-[#595959]">
-                  1. Fokus sistem yang ingin dibangun
+                <span
+                  id="sig-quote-service-label"
+                  className="block text-[12.5px] font-medium text-[#595959]"
+                >
+                  1. Fokus sistem yang ingin dibangun (pilih satu)
                 </span>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <div
+                  role="radiogroup"
+                  aria-labelledby="sig-quote-service-label"
+                  className="grid grid-cols-1 sm:grid-cols-2 gap-2.5"
+                >
                   {SERVICE_OPTIONS.map((srv) => {
-                    const active = selectedServices.includes(srv.label);
+                    const active = selectedService === srv.label;
                     return (
                       <button
                         key={srv.id}
                         type="button"
-                        onClick={() => toggleService(srv.label)}
-                        className={`text-left px-4 py-3 rounded-[2px] border transition-colors cursor-pointer ${
+                        role="radio"
+                        aria-checked={active}
+                        onClick={() => setSelectedService(srv.label)}
+                        className={`text-left px-4 py-3 rounded-[4px] border transition-colors cursor-pointer flex items-center justify-between gap-3 ${
                           active
                             ? "bg-[#111111] text-white border-[#111111]"
                             : "bg-white text-[#111111] border-[#D4D4D4] hover:border-[#111111]"
                         }`}
                       >
-                        <div className="text-[14px] font-medium leading-tight">
-                          {srv.label}
+                        <div className="min-w-0">
+                          <div className="text-[14px] font-medium leading-tight">
+                            {srv.label}
+                          </div>
+                          <div
+                            className={`font-serif text-[13px] mt-0.5 ${
+                              active ? "text-white/75" : "text-[#737373]"
+                            }`}
+                          >
+                            {srv.range}
+                          </div>
                         </div>
-                        <div
-                          className={`font-serif text-[13px] mt-0.5 ${
-                            active ? "text-white/75" : "text-[#737373]"
+                        <span
+                          aria-hidden="true"
+                          className={`w-4 h-4 rounded-full border shrink-0 flex items-center justify-center transition-colors ${
+                            active
+                              ? "border-white bg-white"
+                              : "border-[#C4C7CE] bg-transparent"
                           }`}
                         >
-                          {srv.range}
-                        </div>
+                          {active && (
+                            <span className="w-1.5 h-1.5 rounded-full bg-[#111111]" />
+                          )}
+                        </span>
                       </button>
                     );
                   })}
@@ -155,18 +168,27 @@ export function SignificaQuoteModal({
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div className="space-y-2">
-                  <span className="block text-[12.5px] font-medium text-[#595959]">
+                  <span
+                    id="sig-quote-scheme-label"
+                    className="block text-[12.5px] font-medium text-[#595959]"
+                  >
                     2. Skema kerja sama
                   </span>
-                  <div className="space-y-2">
+                  <div
+                    role="radiogroup"
+                    aria-labelledby="sig-quote-scheme-label"
+                    className="space-y-2"
+                  >
                     {SCHEME_OPTIONS.map((opt) => {
                       const active = scheme === opt.label;
                       return (
                         <button
                           key={opt.id}
                           type="button"
+                          role="radio"
+                          aria-checked={active}
                           onClick={() => setScheme(opt.label)}
-                          className={`w-full text-left px-3.5 py-2.5 rounded-[2px] border text-[13.5px] font-medium transition-colors cursor-pointer ${
+                          className={`w-full text-left px-3.5 py-2.5 rounded-[4px] border text-[13.5px] font-medium transition-colors cursor-pointer ${
                             active
                               ? "border-[#111111] bg-[#F7F7F5] text-[#111111]"
                               : "border-[#D4D4D4] bg-white text-[#595959] hover:border-[#111111]"
@@ -180,18 +202,27 @@ export function SignificaQuoteModal({
                 </div>
 
                 <div className="space-y-2">
-                  <span className="block text-[12.5px] font-medium text-[#595959]">
+                  <span
+                    id="sig-quote-timeline-label"
+                    className="block text-[12.5px] font-medium text-[#595959]"
+                  >
                     3. Target jadwal rilis
                   </span>
-                  <div className="space-y-2">
+                  <div
+                    role="radiogroup"
+                    aria-labelledby="sig-quote-timeline-label"
+                    className="space-y-2"
+                  >
                     {TIMELINE_OPTIONS.map((t) => {
                       const active = timeline === t;
                       return (
                         <button
                           key={t}
                           type="button"
+                          role="radio"
+                          aria-checked={active}
                           onClick={() => setTimeline(t)}
-                          className={`w-full text-left px-3.5 py-2.5 rounded-[2px] border text-[13.5px] font-medium transition-colors cursor-pointer ${
+                          className={`w-full text-left px-3.5 py-2.5 rounded-[4px] border text-[13.5px] font-medium transition-colors cursor-pointer ${
                             active
                               ? "border-[#111111] bg-[#F7F7F5] text-[#111111]"
                               : "border-[#D4D4D4] bg-white text-[#595959] hover:border-[#111111]"
@@ -268,7 +299,7 @@ export function SignificaQuoteModal({
                   onClick={() => {
                     trackWhatsAppClick({
                       source: "editorial_quote_modal",
-                      service: selectedServices.join(","),
+                      service: selectedService,
                     });
                     onClose();
                   }}
