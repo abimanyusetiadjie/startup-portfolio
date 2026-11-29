@@ -228,11 +228,11 @@ export const SIGNIFICA_WORK_ITEMS: CaseStudyItem[] = [
       },
       {
         src: "/images/portfolio/looku-ai-catalog.webp",
-        alt: "Halaman katalog produk nyata terkurasi pada Look.u AI",
-        caption: "Katalog produk brand resmi sebagai sumber rekomendasi AI tanpa item fiktif",
+        alt: "Halaman Katalog Produk Look.u AI menampilkan filter kategori, pencarian, pilihan gender dan harga, serta kurasi produk resmi seperti Kardigan Rajut Longgar, Jaket Utilitas Katun, Kemeja Blus Rayon, dan Sweat Hoodie Premium dengan tombol Mix & Match",
+        caption: "Katalog produk mitra resmi dengan filter kategori, pencarian cepat, dan tombol Mix & Match langsung ke Asisten AI",
         fit: "top",
-        width: 1440,
-        height: 1080,
+        width: 1024,
+        height: 764,
       },
     ],
     problem:

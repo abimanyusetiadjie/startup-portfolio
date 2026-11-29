@@ -204,7 +204,7 @@ export default async function CaseStudyDetailPage({
         </section>
 
         {/* 4. Scannable Numbered Highlights (01–04) + Optional Secondary Visual */}
-        <section className="bg-[#F3F3F3] py-14 sm:py-18 lg:py-24">
+        <section className="bg-[#F3F3F3] py-14 sm:py-16 lg:py-24">
           <div className="clay-container space-y-12 lg:space-y-16">
             <ClayReveal className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
               <div className="space-y-1.5">
@@ -237,8 +237,7 @@ export default async function CaseStudyDetailPage({
                       alt={secondaryImage.alt}
                       width={secondaryImage.width ?? 1440}
                       height={secondaryImage.height ?? 1080}
-                      quality={85}
-                      sizes="(max-width: 1024px) 94vw, 760px"
+                      unoptimized
                       className="block w-full h-auto"
                     />
                   </div>
