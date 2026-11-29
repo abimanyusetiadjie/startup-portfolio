@@ -4,9 +4,9 @@ import {
   type ServiceDetailData,
 } from "@/components/grove/GroveServiceDetailTemplate";
 import {
-  DEFAULT_OG_IMAGE,
-  SITE_URL,
+  OG_IMAGES,
   buildServicePageJsonLd,
+  buildSocialMetadata,
 } from "@/lib/seo";
 
 const CANONICAL_PATH = "/jasa-pembuatan-siakad-sekolah";
@@ -43,24 +43,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: CANONICAL_PATH,
   },
-  openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: `${SITE_URL}${CANONICAL_PATH}`,
-    siteName: "Abinest",
+  ...buildSocialMetadata({
     title: "Jasa Pembuatan SIAKAD Sekolah & Ujian CBT Beli Putus | Abinest",
     description:
       "Sistem akademik lengkap: PPDB, absensi, rapor, pembayaran SPP, dan ujian CBT tanpa iuran bulanan per siswa—100% milik institusi Anda.",
-    images: [
-      {
-        url: "/images/portfolio/ypi-al-fuad-portal.webp",
-        width: 1440,
-        height: 1080,
-        alt: "Portal Yayasan Pendidikan & PPDB Terpadu yang dibangun Abinest",
-      },
-      DEFAULT_OG_IMAGE,
-    ],
-  },
+    path: CANONICAL_PATH,
+    image: OG_IMAGES.siakad,
+  }),
 };
 
 const serviceData: ServiceDetailData = {

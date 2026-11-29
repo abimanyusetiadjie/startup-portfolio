@@ -4,9 +4,9 @@ import {
   type ServiceDetailData,
 } from "@/components/grove/GroveServiceDetailTemplate";
 import {
-  DEFAULT_OG_IMAGE,
-  SITE_URL,
+  OG_IMAGES,
   buildServicePageJsonLd,
+  buildSocialMetadata,
 } from "@/lib/seo";
 
 const CANONICAL_PATH = "/jasa-pembuatan-aplikasi-web";
@@ -43,24 +43,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: CANONICAL_PATH,
   },
-  openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: `${SITE_URL}${CANONICAL_PATH}`,
-    siteName: "Abinest",
+  ...buildSocialMetadata({
     title: "Jasa Pembuatan Aplikasi Web Custom, Dashboard & SaaS | Abinest",
     description:
       "Software house spesialis aplikasi web custom: CRM, HRIS, manajemen properti, logistik, portal pelanggan, dan produk SaaS dengan 100% hak milik source code.",
-    images: [
-      {
-        url: "/images/portfolio/propsmart-dashboard.webp",
-        width: 1440,
-        height: 1080,
-        alt: "Dashboard aplikasi web custom PropSmart dengan peta unit, tagihan otomatis, dan analisis arus kas",
-      },
-      DEFAULT_OG_IMAGE,
-    ],
-  },
+    path: CANONICAL_PATH,
+    image: OG_IMAGES.erpPos,
+  }),
 };
 
 const serviceData: ServiceDetailData = {

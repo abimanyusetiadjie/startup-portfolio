@@ -4,9 +4,9 @@ import {
   type ServiceDetailData,
 } from "@/components/grove/GroveServiceDetailTemplate";
 import {
-  DEFAULT_OG_IMAGE,
-  SITE_URL,
+  OG_IMAGES,
   buildServicePageJsonLd,
+  buildSocialMetadata,
 } from "@/lib/seo";
 
 const CANONICAL_PATH = "/jasa-pembuatan-website-surabaya";
@@ -43,24 +43,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: CANONICAL_PATH,
   },
-  openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: `${SITE_URL}${CANONICAL_PATH}`,
-    siteName: "Abinest",
+  ...buildSocialMetadata({
     title: "Jasa Pembuatan Website Surabaya & Jawa Timur | Abinest",
     description:
       "Studio website & software bisnis untuk perusahaan, distributor, dan UMKM Surabaya–Sidoarjo–Gresik mulai Rp1,5 juta dengan 100% hak milik kode.",
-    images: [
-      {
-        url: "/images/portfolio/central-scaffolding-hd.webp",
-        width: 2048,
-        height: 1143,
-        alt: "Website B2B Central Scaffolding Indonesia untuk sewa & jual scaffolding standar SNI oleh Abinest",
-      },
-      DEFAULT_OG_IMAGE,
-    ],
-  },
+    path: CANONICAL_PATH,
+    image: OG_IMAGES.website,
+  }),
 };
 
 const serviceData: ServiceDetailData = {

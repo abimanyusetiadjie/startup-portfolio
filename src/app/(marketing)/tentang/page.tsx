@@ -6,11 +6,12 @@ import { SignificaFooter } from "@/components/significa/SignificaFooter";
 import { buildConsultationWaUrl } from "@/components/grove/contact-utils";
 import {
   BRAND_INFO,
-  DEFAULT_OG_IMAGE,
+  OG_IMAGES,
   ORGANIZATION_ID,
   SITE_URL,
   buildBreadcrumbNode,
   buildOrganizationNode,
+  buildSocialMetadata,
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -18,16 +19,13 @@ export const metadata: Metadata = {
   description:
     "Kenali Abinest Digital Systems (abinest.id): studio produk digital & software house Indonesia yang merancang website modern, ERP/POS/SIAKAD kustom, dan automasi AI & chatbot bisnis dengan 100% hak milik kode.",
   alternates: { canonical: "/tentang" },
-  openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: `${SITE_URL}/tentang`,
-    siteName: "Abinest",
+  ...buildSocialMetadata({
     title: "Tentang Abinest Digital Systems (abinest.id)",
     description:
       "Profil resmi Abinest Digital Systems Indonesia: pendiri, standar pengerjaan transparan, 100% hak milik kode, serta area layanan Jakarta, Surabaya & seluruh Indonesia.",
-    images: [DEFAULT_OG_IMAGE],
-  },
+    path: "/tentang",
+    image: OG_IMAGES.home,
+  }),
 };
 
 const jsonLd = {

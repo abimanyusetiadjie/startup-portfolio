@@ -3,10 +3,11 @@ import { SignificaNavbar } from "@/components/significa/SignificaNavbar";
 import { GroveInteractiveDemoHub } from "@/components/grove/GroveInteractiveDemoHub";
 import { SignificaFooter } from "@/components/significa/SignificaFooter";
 import {
-  DEFAULT_OG_IMAGE,
+  OG_IMAGES,
   ORGANIZATION_ID,
   SITE_URL,
   buildBreadcrumbNode,
+  buildSocialMetadata,
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -24,16 +25,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/demo",
   },
-  openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: `${SITE_URL}/demo`,
-    siteName: "Abinest",
-    title: "Live Demo Interaktif ERP, SIAKAD & Automasi AI & Chatbot | Abinest",
+  ...buildSocialMetadata({
+    title: "Live Demo Interaktif & Video Proyek Asli | Abinest",
     description:
-      "Simulasi interaktif langsung di browser untuk sistem ERP gudang, SIAKAD/CBT, dan Automasi AI & Chatbot + OCR faktur.",
-    images: [DEFAULT_OG_IMAGE],
-  },
+      "Simulasi interaktif langsung di browser untuk sistem ERP gudang, SIAKAD/CBT, dan Automasi AI & Chatbot + koleksi video proyek asli.",
+    path: "/demo",
+    image: OG_IMAGES.demo,
+  }),
 };
 
 const jsonLd = {

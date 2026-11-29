@@ -4,9 +4,9 @@ import {
   type ServiceDetailData,
 } from "@/components/grove/GroveServiceDetailTemplate";
 import {
-  DEFAULT_OG_IMAGE,
-  SITE_URL,
+  OG_IMAGES,
   buildServicePageJsonLd,
+  buildSocialMetadata,
 } from "@/lib/seo";
 
 const CANONICAL_PATH = "/jasa-pembuatan-website-jakarta";
@@ -25,16 +25,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: CANONICAL_PATH,
   },
-  openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: `${SITE_URL}${CANONICAL_PATH}`,
-    siteName: "Abinest",
+  ...buildSocialMetadata({
     title: "Jasa Pembuatan Website Cepat Jakarta & Indonesia | Abinest",
     description:
       "Website perusahaan & landing page modern berkecepatan tinggi, ramah SEO/GEO Google, mulai Rp1,5 juta dengan 100% hak milik kode.",
-    images: [DEFAULT_OG_IMAGE],
-  },
+    path: CANONICAL_PATH,
+    image: OG_IMAGES.website,
+  }),
 };
 
 const serviceData: ServiceDetailData = {

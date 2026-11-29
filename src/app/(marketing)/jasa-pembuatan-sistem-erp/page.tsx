@@ -4,9 +4,9 @@ import {
   type ServiceDetailData,
 } from "@/components/grove/GroveServiceDetailTemplate";
 import {
-  DEFAULT_OG_IMAGE,
-  SITE_URL,
+  OG_IMAGES,
   buildServicePageJsonLd,
+  buildSocialMetadata,
 } from "@/lib/seo";
 
 const CANONICAL_PATH = "/jasa-pembuatan-sistem-erp";
@@ -25,16 +25,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: CANONICAL_PATH,
   },
-  openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: `${SITE_URL}${CANONICAL_PATH}`,
-    siteName: "Abinest",
+  ...buildSocialMetadata({
     title: "Jasa Pembuatan Sistem ERP, WMS, SIAKAD & Kasir POS Kustom | Abinest",
     description:
       "Sistem operasional usaha dan institusi yang mengikuti SOP Anda sepenuhnya—mulai Rp4 juta tanpa biaya langganan per staf, kasir, atau siswa.",
-    images: [DEFAULT_OG_IMAGE],
-  },
+    path: CANONICAL_PATH,
+    image: OG_IMAGES.erpPos,
+  }),
 };
 
 const serviceData: ServiceDetailData = {

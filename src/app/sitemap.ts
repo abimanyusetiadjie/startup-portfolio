@@ -3,7 +3,7 @@ import { SIGNIFICA_WORK_ITEMS } from "@/data/significa-work";
 import { SIGNIFICA_INSIGHTS } from "@/data/significa-insights";
 import { SITE_URL } from "@/lib/seo";
 
-const SITE_RELEASE_DATE = new Date("2026-11-28T00:00:00.000Z");
+const SITE_RELEASE_DATE = new Date("2026-11-29T00:00:00.000Z");
 const LEGAL_RELEASE_DATE = new Date("2026-11-01T00:00:00.000Z");
 
 const absImg = (path: string) => `${SITE_URL}${path}`;
@@ -15,14 +15,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: SITE_RELEASE_DATE,
       changeFrequency: "weekly",
       priority: 1.0,
-      images: [absImg("/images/abinest-og-card.jpg")],
+      images: [absImg("/images/og/og-home.jpg")],
     },
     {
       url: `${SITE_URL}/harga`,
       lastModified: SITE_RELEASE_DATE,
       changeFrequency: "weekly",
       priority: 0.95,
-      images: [absImg("/images/abinest-og-card.jpg")],
+      images: [absImg("/images/og/og-harga.jpg")],
     },
     {
       url: `${SITE_URL}/jasa-pembuatan-website-company-profile`,
@@ -98,13 +98,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: SITE_RELEASE_DATE,
       changeFrequency: "weekly",
       priority: 0.9,
+      images: [absImg("/images/og/og-demo.jpg")],
     },
     {
       url: `${SITE_URL}/tentang`,
       lastModified: SITE_RELEASE_DATE,
       changeFrequency: "monthly",
       priority: 0.85,
-      images: [absImg("/images/abinest-og-card.jpg")],
+      images: [absImg("/images/og/og-home.jpg")],
     },
     {
       url: `${SITE_URL}/kebijakan-privasi`,

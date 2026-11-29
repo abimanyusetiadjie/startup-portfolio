@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo";
+import { OG_IMAGES, SITE_URL, buildSocialMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,23 +25,13 @@ export const metadata: Metadata = {
   authors: [{ name: "Abimanyu Setiadjie", url: `${SITE_URL}/tentang` }],
   creator: "Abinest Digital Systems",
   publisher: "Abinest Digital Systems",
-  openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: SITE_URL,
-    siteName: "Abinest",
+  ...buildSocialMetadata({
     title: "Abinest | Jasa Website Modern, Aplikasi Bisnis ERP/POS/SIAKAD & Automasi AI & Chatbot",
     description:
       "Desain yang clean, sistem yang reliable, dan workflow yang otomatis—website bisnis, ERP/POS/SIAKAD kustom, hingga automasi AI & chatbot bisnis dengan 100% hak milik kode.",
-    images: [DEFAULT_OG_IMAGE],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Abinest | Jasa Website Modern, Aplikasi Bisnis & Automasi AI & Chatbot",
-    description:
-      "Website bisnis cepat, ERP/WMS/POS/SIAKAD kustom tanpa biaya per user, dan automasi AI & chatbot bisnis — abinest.id.",
-    images: [DEFAULT_OG_IMAGE.url],
-  },
+    path: "/",
+    image: OG_IMAGES.home,
+  }),
   robots: {
     index: true,
     follow: true,

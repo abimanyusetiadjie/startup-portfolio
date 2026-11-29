@@ -4,9 +4,9 @@ import {
   type ServiceDetailData,
 } from "@/components/grove/GroveServiceDetailTemplate";
 import {
-  DEFAULT_OG_IMAGE,
-  SITE_URL,
+  OG_IMAGES,
   buildServicePageJsonLd,
+  buildSocialMetadata,
 } from "@/lib/seo";
 
 const CANONICAL_PATH = "/jasa-automasi-whatsapp";
@@ -26,16 +26,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: CANONICAL_PATH,
   },
-  openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: `${SITE_URL}${CANONICAL_PATH}`,
-    siteName: "Abinest",
+  ...buildSocialMetadata({
     title: "Jasa Automasi AI & Chatbot Bisnis | Abinest",
     description:
       "Bangun chatbot AI 24 jam (WhatsApp resmi Meta & web) serta ubah foto/PDF faktur supplier menjadi entri pembukuan otomatis mulai Rp1,5 juta.",
-    images: [DEFAULT_OG_IMAGE],
-  },
+    path: CANONICAL_PATH,
+    image: OG_IMAGES.aiChatbot,
+  }),
 };
 
 const serviceData: ServiceDetailData = {

@@ -5,11 +5,12 @@ import { SignificaNavbar } from "@/components/significa/SignificaNavbar";
 import { SignificaFooter } from "@/components/significa/SignificaFooter";
 import { buildConsultationWaUrl } from "@/components/grove/contact-utils";
 import {
-  DEFAULT_OG_IMAGE,
+  OG_IMAGES,
   ORGANIZATION_ID,
   SITE_URL,
   buildBreadcrumbNode,
   buildFaqNode,
+  buildSocialMetadata,
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -25,16 +26,13 @@ export const metadata: Metadata = {
     "perbandingan beli putus vs sewa saas",
   ],
   alternates: { canonical: "/harga" },
-  openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: `${SITE_URL}/harga`,
-    siteName: "Abinest",
+  ...buildSocialMetadata({
     title: "Daftar Harga & Skema Beli Putus Abinest (abinest.id)",
     description:
-      "Rincian transparan harga website, ERP/POS/SIAKAD kustom tanpa biaya per user, serta perbandingan total biaya 3 tahun vs software sewa.",
-    images: [DEFAULT_OG_IMAGE],
-  },
+      "Rincian transparan harga website mulai Rp1,5 jt, ERP/POS/SIAKAD Rp0/staf, serta perbandingan biaya 3 tahun vs sewa SaaS.",
+    path: "/harga",
+    image: OG_IMAGES.harga,
+  }),
 };
 
 const PRICING_FAQS = [

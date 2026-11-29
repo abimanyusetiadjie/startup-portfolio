@@ -5,10 +5,11 @@ import { SignificaNavbar } from "@/components/significa/SignificaNavbar";
 import { SignificaFooter } from "@/components/significa/SignificaFooter";
 import { SIGNIFICA_INSIGHTS } from "@/data/significa-insights";
 import {
-  DEFAULT_OG_IMAGE,
+  OG_IMAGES,
   ORGANIZATION_ID,
   SITE_URL,
   buildBreadcrumbNode,
+  buildSocialMetadata,
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -16,16 +17,13 @@ export const metadata: Metadata = {
   description:
     "Kumpulan analisis objektif dan panduan bisnis dari tim Abinest (abinest.id): hitungan biaya website & ERP 3 tahun, perbandingan custom vs WordPress, performa iklan, dan WhatsApp API resmi.",
   alternates: { canonical: "/wawasan" },
-  openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: `${SITE_URL}/wawasan`,
-    siteName: "Abinest",
+  ...buildSocialMetadata({
     title: "Wawasan & Panduan Bisnis Digital | Abinest",
     description:
       "Panduan transparan berbasis praktik lapangan mengenai biaya website, sistem ERP/POS/SIAKAD beli putus, dan automasi AI & chatbot bisnis.",
-    images: [DEFAULT_OG_IMAGE],
-  },
+    path: "/wawasan",
+    image: OG_IMAGES.home,
+  }),
 };
 
 const jsonLd = {

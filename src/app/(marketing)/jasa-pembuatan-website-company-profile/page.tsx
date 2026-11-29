@@ -4,9 +4,9 @@ import {
   type ServiceDetailData,
 } from "@/components/grove/GroveServiceDetailTemplate";
 import {
-  DEFAULT_OG_IMAGE,
-  SITE_URL,
+  OG_IMAGES,
   buildServicePageJsonLd,
+  buildSocialMetadata,
 } from "@/lib/seo";
 
 const CANONICAL_PATH = "/jasa-pembuatan-website-company-profile";
@@ -43,24 +43,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: CANONICAL_PATH,
   },
-  openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: `${SITE_URL}${CANONICAL_PATH}`,
-    siteName: "Abinest",
+  ...buildSocialMetadata({
     title: "Jasa Pembuatan Website Company Profile & Toko Online Custom | Abinest",
     description:
       "Website perusahaan & katalog bisnis berdesain editorial modern, aman tanpa celah plugin rentan, dan siap naik peringkat Google di seluruh Indonesia.",
-    images: [
-      {
-        url: "/images/portfolio/toko-amen-snack-storefront.webp",
-        width: 1440,
-        height: 1080,
-        alt: "Antarmuka website bisnis dan toko online modern yang dibangun Abinest",
-      },
-      DEFAULT_OG_IMAGE,
-    ],
-  },
+    path: CANONICAL_PATH,
+    image: OG_IMAGES.website,
+  }),
 };
 
 const serviceData: ServiceDetailData = {

@@ -6,10 +6,11 @@ import { SignificaNavbar } from "@/components/significa/SignificaNavbar";
 import { SignificaFooter } from "@/components/significa/SignificaFooter";
 import { SIGNIFICA_WORK_ITEMS } from "@/data/significa-work";
 import {
-  DEFAULT_OG_IMAGE,
+  OG_IMAGES,
   ORGANIZATION_ID,
   SITE_URL,
   buildBreadcrumbNode,
+  buildSocialMetadata,
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -17,16 +18,13 @@ export const metadata: Metadata = {
   description:
     "Jelajahi 17 studi kasus nyata Abinest (abinest.id): website brand & korporat, e-commerce, sistem gudang WMS, kasir POS, properti, SIAKAD sekolah, CRM, hingga automasi AI & chatbot.",
   alternates: { canonical: "/karya" },
-  openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: `${SITE_URL}/karya`,
-    siteName: "Abinest",
+  ...buildSocialMetadata({
     title: "Portofolio & 17 Studi Kasus Nyata | Abinest",
     description:
       "Katalog lengkap 17 proyek website modern, sistem operasional kustom, dan automasi AI yang dirancang oleh Abinest.",
-    images: [DEFAULT_OG_IMAGE],
-  },
+    path: "/karya",
+    image: OG_IMAGES.portofolio,
+  }),
 };
 
 const jsonLd = {

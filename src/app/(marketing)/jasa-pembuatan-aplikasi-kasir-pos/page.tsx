@@ -4,9 +4,9 @@ import {
   type ServiceDetailData,
 } from "@/components/grove/GroveServiceDetailTemplate";
 import {
-  DEFAULT_OG_IMAGE,
-  SITE_URL,
+  OG_IMAGES,
   buildServicePageJsonLd,
+  buildSocialMetadata,
 } from "@/lib/seo";
 
 const CANONICAL_PATH = "/jasa-pembuatan-aplikasi-kasir-pos";
@@ -43,24 +43,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: CANONICAL_PATH,
   },
-  openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: `${SITE_URL}${CANONICAL_PATH}`,
-    siteName: "Abinest",
+  ...buildSocialMetadata({
     title: "Jasa Pembuatan Aplikasi Kasir POS Beli Putus | Abinest",
     description:
       "Sistem kasir barcode cepat, cetak struk termal, stok multi-cabang, dan laporan laba pemilik—mulai Rp4 juta tanpa iuran bulanan per outlet.",
-    images: [
-      {
-        url: "/images/portfolio/abinest-pos-hd.webp",
-        width: 2048,
-        height: 1143,
-        alt: "Antarmuka Abinest POS dengan modul Kasir, Inventaris, BI Dashboard, pindai barcode, dan pembayaran QRIS",
-      },
-      DEFAULT_OG_IMAGE,
-    ],
-  },
+    path: CANONICAL_PATH,
+    image: OG_IMAGES.erpPos,
+  }),
 };
 
 const serviceData: ServiceDetailData = {

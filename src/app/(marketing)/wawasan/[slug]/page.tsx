@@ -9,9 +9,9 @@ import {
   getInsightBySlug,
 } from "@/data/significa-insights";
 import {
-  DEFAULT_OG_IMAGE,
-  SITE_URL,
+  OG_IMAGES,
   buildArticleJsonLd,
+  buildSocialMetadata,
 } from "@/lib/seo";
 
 export function generateStaticParams() {
@@ -33,25 +33,17 @@ export async function generateMetadata({
     keywords: [...article.tags, "Abinest", "abinest.id"],
     authors: [{ name: article.authorName }],
     alternates: { canonical: `/wawasan/${article.slug}` },
-    openGraph: {
-      type: "article",
-      locale: "id_ID",
-      url: `${SITE_URL}/wawasan/${article.slug}`,
-      siteName: "Abinest",
+    ...buildSocialMetadata({
       title: `${article.title} | Wawasan Abinest`,
       description: article.excerpt,
+      path: `/wawasan/${article.slug}`,
+      image: OG_IMAGES.home,
+      type: "article",
       publishedTime: article.publishedIso,
       modifiedTime: article.modifiedIso,
       authors: [article.authorName],
       tags: article.tags,
-      images: [DEFAULT_OG_IMAGE],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: `${article.title} | Wawasan Abinest`,
-      description: article.excerpt,
-      images: [DEFAULT_OG_IMAGE.url],
-    },
+    }),
   };
 }
 

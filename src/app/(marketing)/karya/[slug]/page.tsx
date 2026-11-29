@@ -12,9 +12,9 @@ import {
 } from "@/data/significa-work";
 import { buildConsultationWaUrl } from "@/components/grove/contact-utils";
 import {
-  DEFAULT_OG_IMAGE,
-  SITE_URL,
   buildCaseStudyJsonLd,
+  buildSocialMetadata,
+  getCaseStudyOgImage,
 } from "@/lib/seo";
 
 export function generateStaticParams() {
@@ -31,35 +31,19 @@ export async function generateMetadata({
   if (!project) return { title: "Proyek Tidak Ditemukan" };
 
   const cleanTitle = project.client.replace(/\.$/, "");
-  const primaryImg = project.images[0];
-  const ogImage = primaryImg
-    ? {
-        url: primaryImg.src,
-        width: primaryImg.width ?? 1440,
-        height: primaryImg.height ?? 1080,
-        alt: primaryImg.alt,
-      }
-    : DEFAULT_OG_IMAGE;
+  const ogImage = getCaseStudyOgImage(project);
 
   return {
     title: `${cleanTitle} — Studi Kasus ${project.sector}`,
     description: `${project.tagline} ${project.functionalValue}`.slice(0, 160),
     alternates: { canonical: `/karya/${project.slug}` },
-    openGraph: {
+    ...buildSocialMetadata({
+      title: `${cleanTitle} — Studi Kasus Abinest`,
+      description: project.tagline,
+      path: `/karya/${project.slug}`,
+      image: ogImage,
       type: "article",
-      locale: "id_ID",
-      url: `${SITE_URL}/karya/${project.slug}`,
-      siteName: "Abinest",
-      title: `${cleanTitle} — Studi Kasus Abinest`,
-      description: project.tagline,
-      images: [ogImage],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: `${cleanTitle} — Studi Kasus Abinest`,
-      description: project.tagline,
-      images: [ogImage.url],
-    },
+    }),
   };
 }
 

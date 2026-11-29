@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { SignificaApp } from "@/components/significa/SignificaApp";
 import { FAQ_ITEMS } from "@/components/grove/faq-data";
 import {
-  DEFAULT_OG_IMAGE,
-  SITE_URL,
+  OG_IMAGES,
   buildHomeJsonLd,
+  buildSocialMetadata,
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -29,24 +29,14 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
-  openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: SITE_URL,
-    siteName: "Abinest",
+  ...buildSocialMetadata({
     title:
       "Abinest | Jasa Website Modern, Aplikasi Bisnis ERP/POS/SIAKAD & Automasi AI & Chatbot",
     description:
-      "Website modern, aplikasi bisnis ERP/POS/SIAKAD kustom tanpa iuran per staf, dan automasi AI & chatbot bisnis — 100% hak milik kode di abinest.id.",
-    images: [DEFAULT_OG_IMAGE],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Abinest | Jasa Website Modern, Aplikasi Bisnis & Automasi AI & Chatbot",
-    description:
-      "Desain clean, sistem reliable, dan 100% hak milik kode tanpa sewa per user — abinest.id.",
-    images: [DEFAULT_OG_IMAGE.url],
-  },
+      "Website modern mulai Rp1,5 jt, aplikasi bisnis ERP/POS/SIAKAD kustom tanpa iuran per staf, dan automasi AI & chatbot — 100% hak milik kode di abinest.id.",
+    path: "/",
+    image: OG_IMAGES.home,
+  }),
 };
 
 const jsonLdSchema = buildHomeJsonLd(FAQ_ITEMS);
