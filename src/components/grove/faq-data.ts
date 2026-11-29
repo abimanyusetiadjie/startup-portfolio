@@ -13,7 +13,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     question:
       "Saya awam soal teknis dan belum punya gambaran detail—harus mulai dari mana?",
     answer:
-      "Cukup ceritakan masalah atau tujuan bisnis maupun project Anda lewat WhatsApp. Konsultasi awal gratis tanpa kewajiban langsung order—tim kami bantu merapikan konsep, alur fitur, hingga rekomendasi yang paling pas dengan budget Anda.",
+      "Cukup ceritakan masalah atau tujuan bisnis maupun proyek Anda lewat WhatsApp. Konsultasi awal gratis tanpa kewajiban langsung order—tim kami bantu merapikan konsep, alur fitur, hingga rekomendasi yang paling pas dengan budget Anda.",
     highlight: "Konsultasi Awal Gratis",
   },
   {

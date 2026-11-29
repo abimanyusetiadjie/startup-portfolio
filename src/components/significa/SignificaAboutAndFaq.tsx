@@ -23,7 +23,7 @@ export function SignificaAboutAndFaq() {
           </h2>
           <p className="text-[16px] text-[#9CA3AF]">
             Jawaban ringkas atas hal yang paling sering ditanyakan sebelum
-            memulai project bersama Abinest.
+            memulai proyek bersama Abinest.
           </p>
         </ClayReveal>
 

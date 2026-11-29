@@ -125,8 +125,8 @@ export function SignificaServicesSection() {
                 <ArrowRight className="w-4 h-4 text-[#6B7280]" />
               </Link>
 
-              <Link href="/demo" className="clay-arrow-link">
-                <span>Coba demo interaktif</span>
+              <Link href="/karya" className="clay-arrow-link">
+                <span>Lihat portofolio</span>
                 <ArrowRight className="w-4 h-4 text-[#6B7280]" />
               </Link>
             </div>
@@ -170,8 +170,8 @@ export function SignificaServicesSection() {
                 <span>Lihat daftar harga</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
-              <Link href="/demo" className="clay-pill-outline bg-white/90 w-full">
-                <span>Coba demo interaktif</span>
+              <Link href="/karya" className="clay-pill-outline bg-white/90 w-full">
+                <span>Lihat portofolio</span>
               </Link>
             </div>
 

@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, ArrowUpRight, ChevronDown } from "lucide-react";
-import { SignificaShowreelModal } from "./SignificaShowreelModal";
+import { SignificaQuoteModal } from "./SignificaQuoteModal";
 import { ClayTechTicker } from "./ClayTechTicker";
 
 const SLIDE_DURATION_MS = 3200;
@@ -37,7 +37,7 @@ const SHOWREEL_SLIDES = [
     id: "flownest",
     shortName: "FlowNest AI",
     client: "FlowNest — Automasi ERP & AI",
-    heroPhrase: "workflow otomatis",
+    heroPhrase: "otomasi bisnis",
     image: "/images/portfolio/flownest-automation-hd.webp",
     alt: "Kanvas Abinest Automation Platform (FlowNest) menampilkan orkestrasi multi-cabang ERP & gudang, AI Parser Surat Jalan, Faktur PDF, dan WhatsApp Cloud API",
     href: "/karya/wa-automation-workflow",
@@ -107,19 +107,19 @@ const CAPABILITIES = [
 ];
 
 export function SignificaHero() {
-  const [showreelOpen, setShowreelOpen] = useState(false);
+  const [quoteOpen, setQuoteOpen] = useState(false);
   const [slideIdx, setSlideIdx] = useState(0);
   const [paused, setPaused] = useState(false);
   const [openCap, setOpenCap] = useState<string | null>(null);
   const touchStartX = useRef<number | null>(null);
 
   useEffect(() => {
-    if (paused || showreelOpen) return;
+    if (paused || quoteOpen) return;
     const timer = window.setInterval(() => {
       setSlideIdx((prev) => (prev + 1) % SHOWREEL_SLIDES.length);
     }, SLIDE_DURATION_MS);
     return () => window.clearInterval(timer);
-  }, [paused, showreelOpen, slideIdx]);
+  }, [paused, quoteOpen, slideIdx]);
 
   const activeSlide = SHOWREEL_SLIDES[slideIdx] ?? SHOWREEL_SLIDES[0];
 
@@ -228,7 +228,7 @@ export function SignificaHero() {
           </svg>
 
           <div className="clay-container relative z-10 space-y-4 sm:space-y-6">
-            <h1 className="font-semibold text-[#111111] tracking-[-0.03em] leading-[1.15] lg:leading-[1.11] text-[clamp(1.68rem,3.1vw+0.6rem,3.65rem)] max-w-[1160px]">
+            <h1 className="font-semibold text-[#111111] tracking-[-0.03em] leading-[1.16] lg:leading-[1.11] text-[clamp(1.5rem,3.2vw+0.55rem,3.65rem)] max-w-[1160px]">
               <span className="text-[#71717A] font-medium">Kami merancang</span>{" "}
               <br className="sm:hidden" />
               <span className="inline-flex overflow-hidden align-bottom py-[0.04em] -my-[0.04em]">
@@ -249,28 +249,35 @@ export function SignificaHero() {
                 </AnimatePresence>
               </span>
               <br />
-              <span className="text-[#71717A] font-medium">khusus untuk</span>{" "}
+              <span className="text-[#71717A] font-medium">untuk</span>{" "}
               <span className="text-[#111111] font-semibold">
-                bisnis &amp; project Anda.
+                bisnis &amp; proyek&nbsp;Anda.
               </span>
             </h1>
 
-            <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-y-3 lg:gap-y-4 gap-x-8 pt-0.5">
-              <div className="flex flex-wrap items-center gap-x-6 sm:gap-x-7 gap-y-2">
+            <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-y-3.5 lg:gap-y-4 gap-x-8 pt-1">
+              <div className="flex flex-wrap items-center gap-2 sm:gap-3">
                 <button
                   type="button"
-                  onClick={() => setShowreelOpen(true)}
-                  className="clay-arrow-link !text-[14.5px] sm:!text-[15px]"
+                  onClick={() => setQuoteOpen(true)}
+                  className="clay-pill-btn !h-[42px] sm:!h-[48px] !px-4 sm:!px-6 !text-[13px] sm:!text-[14.5px] shadow-[0_14px_30px_-14px_rgba(17,19,24,0.45)] gap-1.5 sm:gap-2 whitespace-nowrap"
                 >
-                  <span>Coba demo interaktif</span>
-                  <ArrowRight className="w-4 h-4 text-[#6B7280]" />
+                  <span
+                    aria-hidden="true"
+                    className="w-2 h-2 rounded-full bg-[#10B981] shrink-0"
+                  />
+                  <span>Konsultasi Gratis</span>
+                  <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
                 </button>
 
                 <a
                   href="#karya"
-                  className="text-[14px] sm:text-[14.5px] font-medium text-[#6B7280] hover:text-[#111111] transition-colors"
+                  className="inline-flex items-center justify-center gap-1.5 h-[42px] sm:h-[48px] px-3.5 sm:px-5 rounded-full bg-white/90 hover:bg-white border border-[#D4D6DC] hover:border-[#111111] text-[13px] sm:text-[14.5px] font-medium text-[#111111] shadow-[0_4px_14px_-10px_rgba(17,19,24,0.18)] transition-all whitespace-nowrap"
                 >
-                  Lihat portofolio ↓
+                  <span>Lihat Portofolio</span>
+                  <span aria-hidden="true" className="text-[#6B7280]">
+                    ↓
+                  </span>
                 </a>
               </div>
 
@@ -423,9 +430,8 @@ export function SignificaHero() {
           <div className="clay-container grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
             <div className="lg:col-span-6">
               <p className="text-[21px] sm:text-[26px] lg:text-[28px] font-normal leading-[1.38] tracking-[-0.02em] text-[#111111] max-w-[500px]">
-                Desain yang clean, sistem yang reliable, dan workflow yang
-                otomatis—dirancang khusus untuk kebutuhan bisnis maupun project
-                Anda.
+                Tampilan bersih, sistem tangguh, dan alur kerja otomatis—dirancang
+                mengikuti cara kerja bisnis maupun proyek Anda.
               </p>
             </div>
 
@@ -488,9 +494,9 @@ export function SignificaHero() {
         <ClayTechTicker />
       </section>
 
-      <SignificaShowreelModal
-        open={showreelOpen}
-        onClose={() => setShowreelOpen(false)}
+      <SignificaQuoteModal
+        open={quoteOpen}
+        onClose={() => setQuoteOpen(false)}
       />
     </>
   );

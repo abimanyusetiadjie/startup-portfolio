@@ -37,7 +37,7 @@ export function SignificaFooter() {
   const [copied, setCopied] = useState(false);
   const timerRef = useRef<number | null>(null);
   const waHref = buildConsultationWaUrl(
-    "Halo Tim Abinest, saya siap mendiskusikan kebutuhan proyek digital untuk bisnis atau project kami."
+    "Halo Tim Abinest, saya siap mendiskusikan kebutuhan proyek digital untuk bisnis atau usaha kami."
   );
 
   useEffect(() => {
