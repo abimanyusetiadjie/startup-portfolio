@@ -101,7 +101,7 @@ export function SignificaNavbar() {
             : "bg-transparent border-b border-transparent"
         }`}
       >
-        <div className="clay-container h-[68px] lg:h-[82px] flex items-center justify-between gap-6">
+        <div className="clay-container h-[60px] sm:h-[68px] lg:h-[82px] flex items-center justify-between gap-4 sm:gap-6">
           {/* Left: Clean Brand Wordmark (Clay left anchor) */}
           <Link
             href="/"
@@ -147,14 +147,18 @@ export function SignificaNavbar() {
               )}
             </nav>
 
-            <div className="flex items-center gap-4">
+            <div className="flex items-center gap-2.5 sm:gap-4">
               <button
                 type="button"
                 onClick={() => {
                   setMenuOpen(false);
                   setQuoteOpen(true);
                 }}
-                className="clay-pill-btn !h-[38px] lg:!h-[44px] !px-5 lg:!px-6 !text-[14px] lg:!text-[14.5px]"
+                className={`inline-flex items-center justify-center rounded-full font-medium leading-none transition-all duration-200 active:scale-[0.98] cursor-pointer whitespace-nowrap h-[34px] px-3.5 text-[13px] sm:h-[38px] sm:px-5 sm:text-[14px] lg:h-[44px] lg:px-6 lg:text-[14.5px] ${
+                  scrolled
+                    ? "bg-[#141519] text-white border border-[#141519] hover:bg-[#2A2C34]"
+                    : "bg-white/85 text-[#111111] border border-[#D4D6DC] hover:border-[#111111] hover:bg-white md:bg-[#141519] md:text-white md:border-[#141519] md:hover:bg-[#2A2C34]"
+                }`}
               >
                 Kontak
               </button>

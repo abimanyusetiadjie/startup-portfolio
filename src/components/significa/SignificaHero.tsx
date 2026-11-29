@@ -137,7 +137,7 @@ export function SignificaHero() {
     <>
       <section id="beranda" className="bg-white">
         {/* 1. Architectural Paper Hero Canvas (#F2F1F3 + subtle drafting grid & studio spotlight) */}
-        <div className="relative overflow-hidden bg-[#F2F1F3] pt-[84px] sm:pt-[112px] lg:pt-[124px] pb-7 sm:pb-12 lg:pb-14">
+        <div className="relative overflow-hidden bg-[#F2F1F3] pt-[78px] sm:pt-[112px] lg:pt-[124px] pb-6 sm:pb-12 lg:pb-14">
           {/* Pure CSS Architectural Paper layers — fade cleanly into #F2F1F3 with zero seam */}
           <div
             aria-hidden="true"
@@ -148,12 +148,12 @@ export function SignificaHero() {
             className="clay-hero-grid pointer-events-none absolute inset-0"
           />
 
-          {/* Sculptural Clay architectural form — visible subtly on Mobile & full scale on Desktop */}
+          {/* Sculptural Clay architectural form — hidden on small mobile to keep top framing ultra-clean */}
           <svg
             aria-hidden="true"
             viewBox="0 0 640 520"
             fill="none"
-            className="pointer-events-none select-none absolute -top-3 -right-12 w-[210px] sm:w-[310px] sm:-right-6 lg:-top-12 lg:right-[2.5%] lg:w-[380px] xl:w-[430px] h-auto opacity-85 lg:opacity-100"
+            className="hidden sm:block pointer-events-none select-none absolute sm:w-[310px] sm:-top-3 sm:-right-6 lg:-top-12 lg:right-[2.5%] lg:w-[380px] xl:w-[430px] h-auto opacity-90 lg:opacity-100"
           >
             <defs>
               <linearGradient
@@ -221,7 +221,26 @@ export function SignificaHero() {
           </svg>
 
           <div className="clay-container relative z-10 space-y-4 sm:space-y-6">
-            <h1 className="font-semibold text-[#111111] tracking-[-0.03em] leading-[1.16] lg:leading-[1.11] text-[clamp(1.5rem,3.2vw+0.55rem,3.65rem)] max-w-[1160px]">
+            {/* Mobile: crisp editorial audience eyebrow badge above headline */}
+            <div
+              className="sm:hidden inline-flex items-center px-3 py-1 rounded-full bg-white/85 border border-black/[0.08] shadow-[0_2px_8px_-4px_rgba(17,19,24,0.08)] text-[11.5px] text-[#6B7280] whitespace-nowrap"
+              aria-label="Terbuka untuk perusahaan, UMKM, dan pribadi"
+            >
+              <span>
+                Untuk{" "}
+                <strong className="font-semibold text-[#111111]">
+                  Perusahaan
+                </strong>
+                {" · "}
+                <strong className="font-semibold text-[#111111]">UMKM</strong>
+                {" · "}
+                <strong className="font-semibold text-[#111111]">
+                  Pribadi
+                </strong>
+              </span>
+            </div>
+
+            <h1 className="font-semibold text-[#111111] tracking-[-0.03em] leading-[1.17] lg:leading-[1.11] text-[clamp(1.38rem,3.6vw+0.42rem,3.65rem)] max-w-[1160px]">
               <span className="text-[#71717A] font-medium">Kami merancang</span>{" "}
               <br className="sm:hidden" />
               <span className="inline-flex overflow-hidden align-bottom py-[0.04em] -my-[0.04em]">
@@ -248,24 +267,24 @@ export function SignificaHero() {
               </span>
             </h1>
 
-            <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-y-3.5 lg:gap-y-4 gap-x-8 pt-1">
-              <div className="flex flex-wrap items-center gap-2 sm:gap-3">
+            <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-y-3.5 lg:gap-y-4 gap-x-8 pt-0.5 sm:pt-1">
+              <div className="grid grid-cols-2 gap-2.5 w-full sm:w-auto sm:flex sm:flex-wrap sm:items-center sm:gap-3">
                 <button
                   type="button"
                   onClick={() => setQuoteOpen(true)}
-                  className="clay-pill-btn !h-[42px] sm:!h-[48px] !px-4 sm:!px-6 !text-[13px] sm:!text-[14.5px] shadow-[0_14px_30px_-14px_rgba(17,19,24,0.45)] gap-1.5 sm:gap-2 whitespace-nowrap"
+                  className="clay-pill-btn w-full sm:w-auto !h-[44px] sm:!h-[48px] !px-2.5 sm:!px-6 !text-[12.5px] min-[390px]:!text-[13px] sm:!text-[14.5px] shadow-[0_14px_30px_-14px_rgba(17,19,24,0.45)] gap-1.5 sm:gap-2 whitespace-nowrap"
                 >
                   <span
                     aria-hidden="true"
-                    className="w-2 h-2 rounded-full bg-[#10B981] shrink-0"
+                    className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#10B981] shrink-0"
                   />
                   <span>Konsultasi Gratis</span>
-                  <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
+                  <ArrowRight className="hidden min-[380px]:block w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
                 </button>
 
                 <a
                   href="#karya"
-                  className="inline-flex items-center justify-center gap-1.5 h-[42px] sm:h-[48px] px-3.5 sm:px-5 rounded-full bg-white/90 hover:bg-white border border-[#D4D6DC] hover:border-[#111111] text-[13px] sm:text-[14.5px] font-medium text-[#111111] shadow-[0_4px_14px_-10px_rgba(17,19,24,0.18)] transition-all whitespace-nowrap"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 h-[44px] sm:h-[48px] px-2.5 sm:px-5 rounded-full bg-white/95 hover:bg-white border border-[#D4D6DC] hover:border-[#111111] text-[12.5px] min-[390px]:text-[13px] sm:text-[14.5px] font-medium text-[#111111] shadow-[0_4px_14px_-10px_rgba(17,19,24,0.18)] transition-all whitespace-nowrap"
                 >
                   <span>Lihat Portofolio</span>
                   <span aria-hidden="true" className="text-[#6B7280]">
@@ -273,19 +292,6 @@ export function SignificaHero() {
                   </span>
                 </a>
               </div>
-
-              {/* Mobile: calm single-line editorial target strip (never wraps into 2 cluttered pill rows) */}
-              <p
-                className="sm:hidden text-[12.5px] text-[#6B7280] whitespace-nowrap"
-                aria-label="Terbuka untuk perusahaan, UMKM, dan pribadi"
-              >
-                Untuk{" "}
-                <span className="font-medium text-[#111111]">Perusahaan</span>
-                {" · "}
-                <span className="font-medium text-[#111111]">UMKM</span>
-                {" · "}
-                <span className="font-medium text-[#111111]">Pribadi</span>
-              </p>
 
               {/* Tablet & Desktop: crisp frosted studio pills */}
               <div
