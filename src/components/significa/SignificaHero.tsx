@@ -319,8 +319,12 @@ export function SignificaHero() {
             background:
               "linear-gradient(180deg, #F2F1F3 0%, #F2F1F3 48%, #FFFFFF 48%, #FFFFFF 100%)",
           }}
-          onMouseEnter={() => setPaused(true)}
-          onMouseLeave={() => setPaused(false)}
+          onPointerEnter={(e) => {
+            if (e.pointerType === "mouse") setPaused(true);
+          }}
+          onPointerLeave={(e) => {
+            if (e.pointerType === "mouse") setPaused(false);
+          }}
           onTouchStart={handleTouchStart}
           onTouchEnd={handleTouchEnd}
         >
