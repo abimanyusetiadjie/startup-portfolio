@@ -53,9 +53,9 @@ export const metadata: Metadata = {
       "Studio website & software bisnis untuk perusahaan, distributor, dan UMKM Surabaya–Sidoarjo–Gresik mulai Rp1,5 juta dengan 100% hak milik kode.",
     images: [
       {
-        url: "/images/portfolio/central-scaffolding-live.webp",
-        width: 1024,
-        height: 571,
+        url: "/images/portfolio/central-scaffolding-hd.webp",
+        width: 2048,
+        height: 1143,
         alt: "Website B2B Central Scaffolding Indonesia untuk sewa & jual scaffolding standar SNI oleh Abinest",
       },
       DEFAULT_OG_IMAGE,
@@ -89,7 +89,7 @@ const serviceData: ServiceDetailData = {
     href: "/harga",
   },
   previewImage: {
-    src: "/images/portfolio/central-scaffolding-live.webp",
+    src: "/images/portfolio/central-scaffolding-hd.webp",
     alt: "Website B2B Central Scaffolding Indonesia menampilkan layanan sewa & jual scaffolding SNI, katalog produk, dan konversi WhatsApp cepat",
     caption: "Standar Website B2B Abinest — Central Scaffolding Indonesia (Katalog SNI, Local SEO & Konversi WhatsApp)",
   },

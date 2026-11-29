@@ -53,9 +53,9 @@ export const metadata: Metadata = {
       "Sistem kasir barcode cepat, cetak struk termal, stok multi-cabang, dan laporan laba pemilik—mulai Rp4 juta tanpa iuran bulanan per outlet.",
     images: [
       {
-        url: "/images/portfolio/abinest-pos-kasir.webp",
-        width: 1024,
-        height: 571,
+        url: "/images/portfolio/abinest-pos-hd.webp",
+        width: 2048,
+        height: 1143,
         alt: "Antarmuka Abinest POS dengan modul Kasir, Inventaris, BI Dashboard, pindai barcode, dan pembayaran QRIS",
       },
       DEFAULT_OG_IMAGE,
@@ -89,7 +89,7 @@ const serviceData: ServiceDetailData = {
     href: "/karya/smartpos-aneka-rasa",
   },
   previewImage: {
-    src: "/images/portfolio/abinest-pos-kasir.webp",
+    src: "/images/portfolio/abinest-pos-hd.webp",
     alt: "Antarmuka Abinest POS menampilkan modul Terminal Kasir, Inventaris, BI Dashboard, pindai barcode F2, Split Pay, Cash, Kartu EDC, QRIS, dan cetak struk",
     caption: "Abinest POS — Terminal Kasir Barcode, Manajemen Inventaris, BI Dashboard, Split Pay & Cetak Struk Termal",
   },

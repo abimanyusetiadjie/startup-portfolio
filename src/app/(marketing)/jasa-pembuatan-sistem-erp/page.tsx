@@ -63,7 +63,7 @@ const serviceData: ServiceDetailData = {
     href: "/demo",
   },
   previewImage: {
-    src: "/images/portfolio/abinest-pos-kasir.webp",
+    src: "/images/portfolio/abinest-pos-hd.webp",
     alt: "Antarmuka Abinest POS menampilkan Terminal Kasir, Manajemen Inventaris, BI Dashboard, pindai barcode F2, Cash, Kartu EDC, QRIS, dan cetak struk",
     caption: "Abinest POS — Terminal Kasir, Inventaris & BI Dashboard · Tanpa Biaya per Staf",
   },

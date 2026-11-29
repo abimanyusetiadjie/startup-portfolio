@@ -63,7 +63,7 @@ const serviceData: ServiceDetailData = {
     href: "/harga",
   },
   previewImage: {
-    src: "/images/portfolio/kinetic-fitness.webp",
+    src: "/images/portfolio/kinetic-fitness-hd.webp",
     alt: "Tampilan website brand modern KINETIC Tech Gym dengan tipografi editorial tegas dan pendaftaran cepat",
     caption: "Website Brand Modern & Ringan · Struktur SEO Rapi · 100% Hak Milik Kode",
   },

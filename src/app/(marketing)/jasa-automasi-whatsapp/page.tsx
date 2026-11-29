@@ -64,7 +64,7 @@ const serviceData: ServiceDetailData = {
     href: "/demo",
   },
   previewImage: {
-    src: "/images/portfolio/flownest-automation-erp.webp",
+    src: "/images/portfolio/flownest-automation-hd.webp",
     alt: "Kanvas Abinest Automation Platform (FlowNest) menghubungkan Order Webhook multi-cabang, cek stok gudang, AI Parser Surat Jalan, ERP Sync, dan WhatsApp Cloud API",
     caption: "Abinest Automation Platform (FlowNest) · Orkestrasi Multi-Cabang ERP, AI Parser & WhatsApp Cloud API",
   },

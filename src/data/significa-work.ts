@@ -42,12 +42,12 @@ export const SIGNIFICA_WORK_ITEMS: CaseStudyItem[] = [
     year: "2026",
     images: [
       {
-        src: "/images/portfolio/flownest-automation-erp.webp",
+        src: "/images/portfolio/flownest-automation-hd.webp",
         alt: "Kanvas Abinest Automation Platform (FlowNest) menampilkan alur otomasi multi-cabang ERP & gudang: Order Webhook, Branch ID Router Jabodetabek/Jawa Barat/Jawa Timur, AI Parser Surat Jalan, Faktur PDF, ERP Sync, WhatsApp Cloud API, dan notifikasi logistik",
         caption: "Abinest Automation Platform (FlowNest) — orkestrasi multi-cabang ERP & gudang otomatis dari penerimaan order hingga WhatsApp Cloud API dan faktur PDF",
         fit: "center",
-        width: 1024,
-        height: 571,
+        width: 2048,
+        height: 1142,
       },
     ],
     problem:
@@ -219,12 +219,12 @@ export const SIGNIFICA_WORK_ITEMS: CaseStudyItem[] = [
     year: "2026",
     images: [
       {
-        src: "/images/portfolio/looku-ai.webp",
+        src: "/images/portfolio/looku-ai-hd.webp",
         alt: "Antarmuka editorial fashion Look.u AI menampilkan kurasi busana adaptif iklim tropis",
         caption: "Kurasi busana modern yang menyesuaikan iklim tropis, gaya modest, dan preferensi pengguna",
         fit: "center",
-        width: 1440,
-        height: 810,
+        width: 2048,
+        height: 1143,
       },
       {
         src: "/images/portfolio/looku-ai-catalog.webp",
@@ -327,12 +327,12 @@ export const SIGNIFICA_WORK_ITEMS: CaseStudyItem[] = [
     year: "2026",
     images: [
       {
-        src: "/images/portfolio/central-scaffolding-live.webp",
+        src: "/images/portfolio/central-scaffolding-hd.webp",
         alt: "Website B2B Central Scaffolding Indonesia menampilkan layanan sewa dan jual scaffolding standar SNI, stok 10.000+ set, tombol Chat WhatsApp, Katalog Produk, dan area layanan Tangerang, DKI Jakarta, BSD & Serpong",
         caption: "Website B2B Central Scaffolding Indonesia — Sewa & Jual Scaffolding Standar SNI, Katalog Produk & Konversi WhatsApp Cepat",
         fit: "center",
-        width: 1024,
-        height: 571,
+        width: 2048,
+        height: 1143,
       },
     ],
     problem:
@@ -453,12 +453,12 @@ export const SIGNIFICA_WORK_ITEMS: CaseStudyItem[] = [
     year: "2026",
     images: [
       {
-        src: "/images/portfolio/abinest-pos-kasir.webp",
+        src: "/images/portfolio/abinest-pos-hd.webp",
         alt: "Antarmuka Abinest POS menampilkan 3 modul utama (Terminal Kasir POS, Manajemen Inventaris, BI Dashboard), pindai barcode F2, Cash, Kartu EDC, QRIS, Split Pay, dan cetak struk",
         caption: "Abinest POS — Terminal Kasir Barcode, Manajemen Inventaris, BI Dashboard, Split Pay, Cash/EDC/QRIS & Cetak Struk",
         fit: "center",
-        width: 1024,
-        height: 571,
+        width: 2048,
+        height: 1143,
       },
     ],
     problem:
@@ -570,12 +570,12 @@ export const SIGNIFICA_WORK_ITEMS: CaseStudyItem[] = [
     year: "2026",
     images: [
       {
-        src: "/images/portfolio/kinetic-fitness.webp",
+        src: "/images/portfolio/kinetic-fitness-hd.webp",
         alt: "Website brand modern KINETIC Tech Gym dengan tipografi tegas, foto studio, dan akses QR member pass",
         caption: "Website brand modern KINETIC Tech Gym — pendaftaran cepat, pilih cabang, dan akses gerbang QR",
         fit: "top",
-        width: 1440,
-        height: 1074,
+        width: 1920,
+        height: 1430,
       },
     ],
     problem:
