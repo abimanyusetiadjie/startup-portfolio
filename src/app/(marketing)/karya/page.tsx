@@ -57,8 +57,12 @@ const jsonLd = {
 };
 
 export default function KaryaIndexPage() {
-  const visualWorks = SIGNIFICA_WORK_ITEMS.filter((w) => w.images.length > 0);
-  const archiveWorks = SIGNIFICA_WORK_ITEMS.filter((w) => w.images.length === 0);
+  const visualWorks = SIGNIFICA_WORK_ITEMS.filter(
+    (w) => w.images.length > 0 && w.slug !== "capstonenews-portal"
+  );
+  const archiveWorks = SIGNIFICA_WORK_ITEMS.filter(
+    (w) => w.images.length === 0 || w.slug === "capstonenews-portal"
+  );
 
   return (
     <div className="min-h-screen bg-white text-[#111111] flex flex-col font-sans selection:bg-[#111111] selection:text-white">

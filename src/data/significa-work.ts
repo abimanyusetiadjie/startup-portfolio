@@ -261,7 +261,7 @@ export const SIGNIFICA_WORK_ITEMS: CaseStudyItem[] = [
   },
   {
     slug: "lacak-korupsi",
-    tier: "gallery",
+    tier: "featured",
     client: "Lacak Korupsi.",
     tagline: "Portal berita investigasi, peta sebaran wilayah & ringkasan kasus.",
     sector: "Media & Civic Data",
@@ -528,48 +528,6 @@ export const SIGNIFICA_WORK_ITEMS: CaseStudyItem[] = [
     serviceHref: "/jasa-pembuatan-sistem-erp",
   },
   {
-    slug: "capstonenews-portal",
-    tier: "gallery",
-    client: "CapstoneNews.",
-    tagline: "Portal berita editorial modern dengan CMS redaksi & mode baca nyaman.",
-    sector: "Website Media & Portal Berita",
-    scope: "News Portal & Editorial CMS",
-    year: "2026",
-    images: [
-      {
-        src: "/images/portfolio/capstonenews-editorial.webp",
-        alt: "Portal berita broadsheet CapstoneNews menampilkan ticker pasar IHSG, masthead editorial, grid berita 3 kolom, laporan utama logistik pelabuhan, dan grafik data PDB",
-        caption: "Portal berita broadsheet CapstoneNews — ticker pasar langsung, tata letak 3 kolom editorial, dan modul grafik data ekonomi",
-        fit: "center",
-        width: 1440,
-        height: 1080,
-      },
-    ],
-    problem:
-      "Tim redaksi membutuhkan alur publikasi artikel yang rapi dari draf hingga tayang, disertai tampilan baca yang ringan di perangkat seluler.",
-    functionalValue:
-      "Portal berita full-stack dengan panel redaksi terstruktur, pengelolaan media otomatis, pencarian cepat, serta pilihan tema terang dan gelap.",
-    highlights: [
-      {
-        title: "Panel Redaksi Terstruktur",
-        detail: "Kelola artikel, kategori, tag, komentar, dan peran penulis dari satu panel.",
-      },
-      {
-        title: "Navigasi Baca Instan",
-        detail: "Perpindahan antar berita mulus dan cepat tanpa muat ulang halaman penuh.",
-      },
-      {
-        title: "Kurasi & Bookmark",
-        detail: "Sorotan berita utama, daftar populer, dan simpan artikel bagi pembaca.",
-      },
-      {
-        title: "Struktur Ramah SEO",
-        detail: "URL bersih dan metadata artikel dinamis agar mudah terindeks mesin pencari.",
-      },
-    ],
-    serviceHref: "/jasa-pembuatan-website-jakarta",
-  },
-  {
     slug: "desahub-simkopdes",
     tier: "archive",
     client: "DesaHub (SIMKOPDES).",
@@ -760,6 +718,48 @@ export const SIGNIFICA_WORK_ITEMS: CaseStudyItem[] = [
       },
     ],
     serviceHref: "/jasa-pembuatan-sistem-erp",
+  },
+  {
+    slug: "capstonenews-portal",
+    tier: "archive",
+    client: "CapstoneNews.",
+    tagline: "Portal berita editorial modern dengan CMS redaksi & mode baca nyaman.",
+    sector: "Website Media & Portal Berita",
+    scope: "News Portal & Editorial CMS",
+    year: "2026",
+    images: [
+      {
+        src: "/images/portfolio/capstonenews-editorial.webp",
+        alt: "Portal berita broadsheet CapstoneNews menampilkan ticker pasar IHSG, masthead editorial, grid berita 3 kolom, laporan utama logistik pelabuhan, dan grafik data PDB",
+        caption: "Portal berita broadsheet CapstoneNews — ticker pasar langsung, tata letak 3 kolom editorial, dan modul grafik data ekonomi",
+        fit: "center",
+        width: 1440,
+        height: 1080,
+      },
+    ],
+    problem:
+      "Tim redaksi membutuhkan alur publikasi artikel yang rapi dari draf hingga tayang, disertai tampilan baca yang ringan di perangkat seluler.",
+    functionalValue:
+      "Portal berita full-stack dengan panel redaksi terstruktur, pengelolaan media otomatis, pencarian cepat, serta pilihan tema terang dan gelap.",
+    highlights: [
+      {
+        title: "Panel Redaksi Terstruktur",
+        detail: "Kelola artikel, kategori, tag, komentar, dan peran penulis dari satu panel.",
+      },
+      {
+        title: "Navigasi Baca Instan",
+        detail: "Perpindahan antar berita mulus dan cepat tanpa muat ulang halaman penuh.",
+      },
+      {
+        title: "Kurasi & Bookmark",
+        detail: "Sorotan berita utama, daftar populer, dan simpan artikel bagi pembaca.",
+      },
+      {
+        title: "Struktur Ramah SEO",
+        detail: "URL bersih dan metadata artikel dinamis agar mudah terindeks mesin pencari.",
+      },
+    ],
+    serviceHref: "/jasa-pembuatan-website-jakarta",
   },
 ];
 

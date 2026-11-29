@@ -21,7 +21,7 @@ const ORDERED_SHOWCASE_SLUGS = [
   "propsmart-saas",
   "ai-cv-screening",
   "central-scaffolding",
-  "capstonenews-portal",
+  "lacak-korupsi",
   "ypi-al-fuad",
   "toko-amen-snack",
   "heavytrack-wms",
@@ -30,11 +30,11 @@ const ORDERED_SHOWCASE_SLUGS = [
 
 // Remaining 5 real projects cleanly revealed via Clay's "Explore all work ->" control
 const EXTRA_ARCHIVE_SLUGS = [
-  "lacak-korupsi",
   "crew-ai-hris",
   "scalebase-crm",
   "desahub-simkopdes",
   "siakad-sekolah",
+  "capstonenews-portal",
 ];
 
 function ClayWorkCard({
