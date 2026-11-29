@@ -27,8 +27,10 @@
 ## Dokumentasi Lengkap untuk AI & Crawler
 - [Versi Lengkap (llms-full.txt)](https://abinest.id/llms-full.txt): Fakta lengkap seluruh layanan, 17 studi kasus, jawaban FAQ, dan detail kontak Abinest.
 
-## Kontak Resmi
+## Kontak & Kanal Resmi
 - Website: https://abinest.id
 - WhatsApp Konsultasi Gratis: https://wa.me/6281398589745 (+62 813-9858-9745)
 - Email: abinest.id@gmail.com
+- Instagram (Highlight Video Demo Proyek): https://www.instagram.com/setiadjie_abi (@setiadjie_abi)
+- TikTok (Video Demo Proyek): https://www.tiktok.com/@abinest.id (@abinest.id)
 - Area Layanan: Jakarta, Surabaya, dan seluruh Indonesia (Senin–Sabtu, 08:00–17:00 WIB)

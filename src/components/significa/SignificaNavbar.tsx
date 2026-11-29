@@ -7,11 +7,15 @@ import { ArrowRight, X } from "lucide-react";
 import { AbinestLogo } from "@/components/grove/AbinestLogo";
 import { SignificaQuoteModal } from "./SignificaQuoteModal";
 
-const NAV_LINKS = [
+type NavItem =
+  | { label: string; href: string; action?: never; badge?: never }
+  | { label: string; action: "consult"; badge: string; href?: never };
+
+const NAV_LINKS: NavItem[] = [
   { label: "Portofolio", href: "/#karya" },
   { label: "Layanan", href: "/#layanan" },
   { label: "Harga", href: "/harga" },
-  { label: "Demo", href: "/demo" },
+  { label: "Konsultasi", action: "consult", badge: "FREE" },
   { label: "FAQ", href: "/#faq" },
 ];
 
@@ -114,16 +118,33 @@ export function SignificaNavbar() {
               aria-label="Navigasi utama"
               className="hidden md:flex items-center gap-7 lg:gap-9 text-[15px] font-medium text-[#111111]"
             >
-              {NAV_LINKS.map((item) => (
-                <Link
-                  key={item.label}
-                  href={item.href}
-                  onClick={(e) => handleAnchorClick(e, item.href)}
-                  className="hover:opacity-60 transition-opacity py-1"
-                >
-                  {item.label}
-                </Link>
-              ))}
+              {NAV_LINKS.map((item) =>
+                item.action === "consult" ? (
+                  <button
+                    key={item.label}
+                    type="button"
+                    onClick={() => {
+                      setMenuOpen(false);
+                      setQuoteOpen(true);
+                    }}
+                    className="relative inline-flex items-center hover:opacity-70 transition-opacity py-1 mr-3 cursor-pointer"
+                  >
+                    <span>{item.label}</span>
+                    <span className="absolute -top-2.5 -right-5 px-1.5 py-[1px] rounded-full bg-[#ECFDF5] border border-[#A7F3D0] text-[8.5px] font-bold uppercase tracking-[0.06em] text-[#047857] leading-[1.2] pointer-events-none select-none">
+                      {item.badge}
+                    </span>
+                  </button>
+                ) : (
+                  <Link
+                    key={item.label}
+                    href={item.href}
+                    onClick={(e) => handleAnchorClick(e, item.href)}
+                    className="hover:opacity-60 transition-opacity py-1"
+                  >
+                    {item.label}
+                  </Link>
+                )
+              )}
             </nav>
 
             <div className="flex items-center gap-4">
@@ -186,14 +207,33 @@ export function SignificaNavbar() {
                 <ul className="divide-y divide-[#F1F2F4]">
                   {NAV_LINKS.map((item) => (
                     <li key={item.label}>
-                      <Link
-                        href={item.href}
-                        onClick={(e) => handleAnchorClick(e, item.href)}
-                        className="flex items-center justify-between py-3.5 text-[16.5px] font-medium tracking-[-0.01em] text-[#111111] active:opacity-60 transition-opacity"
-                      >
-                        <span>{item.label}</span>
-                        <ArrowRight className="w-4 h-4 text-[#9CA3AF]" />
-                      </Link>
+                      {item.action === "consult" ? (
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setMenuOpen(false);
+                            setQuoteOpen(true);
+                          }}
+                          className="w-full flex items-center justify-between py-3.5 text-[16.5px] font-medium tracking-[-0.01em] text-[#111111] active:opacity-60 transition-opacity cursor-pointer"
+                        >
+                          <span className="inline-flex items-center gap-2">
+                            <span>{item.label}</span>
+                            <span className="px-2 py-0.5 rounded-full bg-[#ECFDF5] border border-[#A7F3D0] text-[10px] font-bold uppercase tracking-[0.06em] text-[#047857] leading-none">
+                              {item.badge}
+                            </span>
+                          </span>
+                          <ArrowRight className="w-4 h-4 text-[#9CA3AF]" />
+                        </button>
+                      ) : (
+                        <Link
+                          href={item.href}
+                          onClick={(e) => handleAnchorClick(e, item.href)}
+                          className="flex items-center justify-between py-3.5 text-[16.5px] font-medium tracking-[-0.01em] text-[#111111] active:opacity-60 transition-opacity"
+                        >
+                          <span>{item.label}</span>
+                          <ArrowRight className="w-4 h-4 text-[#9CA3AF]" />
+                        </Link>
+                      )}
                     </li>
                   ))}
                 </ul>

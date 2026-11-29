@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { X } from "lucide-react";
+import { WhatsAppIcon } from "@/components/grove/WhatsAppIcon";
 import { useModalEffects } from "@/components/grove/use-modal-effects";
 import { buildConsultationWaUrl } from "@/components/grove/contact-utils";
 import { trackWhatsAppClick } from "@/lib/analytics";
@@ -91,16 +92,20 @@ export function SignificaQuoteModal({
             className="w-full max-w-2xl max-h-[90dvh] overflow-y-auto overscroll-contain rounded-[14px] bg-white border border-[#E5E7EB] shadow-[0_32px_80px_rgba(17,19,24,0.22)]"
           >
             <div className="p-6 sm:p-8 pb-5 border-b border-[#EBECEF] flex items-start justify-between gap-4">
-              <div>
+              <div className="space-y-1.5">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#ECFDF5] border border-[#A7F3D0] text-[10.5px] font-bold uppercase tracking-[0.06em] text-[#047857]">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#059669]" />
+                  Free · Konsultasi Gratis
+                </span>
                 <h2
                   id="sig-quote-modal-title"
                   className="text-[24px] sm:text-[28px] font-semibold tracking-[-0.025em] leading-[1.15] text-[#111111]"
                 >
-                  Ceritakan proyek Anda
+                  Konsultasi &amp; Ceritakan Proyek Anda
                 </h2>
-                <p className="text-[14.5px] text-[#6B7280] mt-1">
-                  Draf ringkas langsung tersusun untuk diskusi WhatsApp bersama
-                  engineer.
+                <p className="text-[14.5px] text-[#6B7280]">
+                  Isi formulir singkat ini — draf langsung tersusun rapi untuk
+                  kirim WA ke Abinest tanpa kewajiban order.
                 </p>
               </div>
               <button
@@ -267,9 +272,10 @@ export function SignificaQuoteModal({
                     });
                     onClose();
                   }}
-                  className="sig-btn-primary shrink-0"
+                  className="clay-pill-btn shrink-0 inline-flex items-center justify-center gap-2"
                 >
-                  Kirim via WhatsApp
+                  <WhatsAppIcon className="w-4 h-4 shrink-0" />
+                  <span>Kirim WA ke Abinest</span>
                 </a>
               </div>
             </div>

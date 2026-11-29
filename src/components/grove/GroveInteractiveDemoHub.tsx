@@ -20,6 +20,7 @@ import {
   MessageSquare,
 } from "lucide-react";
 import { trackWhatsAppClick } from "@/lib/analytics";
+import { SocialDemoBadges } from "@/components/significa/SocialDemoBadges";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 
 const WHATSAPP_NUMBER = "6281398589745";
@@ -522,9 +523,12 @@ export function GroveInteractiveDemoHub() {
         </div>
       </section>
 
-      {/* 2. Interactive Workspace Surface */}
+      {/* 2. Interactive Workspace Surface + Official IG/TikTok Video Demo Channels */}
       <section className="py-10 sm:py-14 lg:py-16 bg-white">
         <div className="clay-container space-y-10">
+          {/* Official Instagram & TikTok Video Demo Channels (Opsi 1) */}
+          <SocialDemoBadges variant="demo" />
+
           <AnimatePresence mode="wait">
             {/* ===============================================================
                 TAB 1: ERP & MULTI-GUDANG (Mobile Native Cards + Desktop Table)

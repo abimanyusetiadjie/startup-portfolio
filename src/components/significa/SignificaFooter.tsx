@@ -10,6 +10,7 @@ import {
 } from "@/components/grove/contact-utils";
 import { trackWhatsAppClick } from "@/lib/analytics";
 import { SignificaFloatingWhatsApp } from "./SignificaFloatingWhatsApp";
+import { SocialDemoBadges } from "./SocialDemoBadges";
 import { ClayReveal } from "./ClayReveal";
 
 const CONTACT_EMAIL = "abinest.id@gmail.com";
@@ -162,83 +163,90 @@ export function SignificaFooter() {
               </div>
             </div>
 
-            {/* Right 7 Cols: Structured 3-Column Architectural Directory */}
-            <div className="lg:col-span-7 lg:pl-6 grid grid-cols-2 sm:grid-cols-3 gap-x-8 gap-y-10">
-              {/* Col 1: Studio */}
-              <div className="space-y-4">
-                <h3 className="text-[11.5px] font-semibold uppercase tracking-[0.09em] text-[#6B7280]">
-                  Studio
-                </h3>
-                <ul className="space-y-2.5 text-[14.5px] font-medium text-[#111111]">
-                  {STUDIO_LINKS.map((item) => (
-                    <li key={item.href}>
-                      <Link
-                        href={item.href}
-                        className="hover:opacity-60 transition-opacity"
-                      >
-                        {item.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
+            {/* Right 7 Cols: Structured 3-Column Architectural Directory + IG/TikTok Video Demo Badges */}
+            <div className="lg:col-span-7 lg:pl-6 space-y-10">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-8 gap-y-10">
+                {/* Col 1: Studio */}
+                <div className="space-y-4">
+                  <h3 className="text-[11.5px] font-semibold uppercase tracking-[0.09em] text-[#6B7280]">
+                    Studio
+                  </h3>
+                  <ul className="space-y-2.5 text-[14.5px] font-medium text-[#111111]">
+                    {STUDIO_LINKS.map((item) => (
+                      <li key={item.href}>
+                        <Link
+                          href={item.href}
+                          className="hover:opacity-60 transition-opacity"
+                        >
+                          {item.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                {/* Col 2: Layanan */}
+                <div className="space-y-4">
+                  <h3 className="text-[11.5px] font-semibold uppercase tracking-[0.09em] text-[#6B7280]">
+                    Layanan
+                  </h3>
+                  <ul className="space-y-2.5 text-[14.5px] font-medium text-[#111111]">
+                    {SERVICE_LINKS.map((item) => (
+                      <li key={item.href}>
+                        <Link
+                          href={item.href}
+                          className="hover:opacity-60 transition-opacity"
+                        >
+                          {item.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                {/* Col 3: Operasional */}
+                <div className="col-span-2 sm:col-span-1 space-y-4 pt-4 sm:pt-0 border-t sm:border-t-0 border-[#E2E4E9]">
+                  <h3 className="text-[11.5px] font-semibold uppercase tracking-[0.09em] text-[#6B7280]">
+                    Operasional
+                  </h3>
+                  <dl className="grid grid-cols-2 sm:grid-cols-1 gap-x-6 gap-y-3.5 text-[14px]">
+                    <div>
+                      <dt className="font-semibold text-[#111111]">
+                        <Link
+                          href="/jasa-pembuatan-website-jakarta"
+                          className="hover:opacity-60 transition-opacity"
+                        >
+                          Jakarta
+                        </Link>
+                      </dt>
+                      <dd className="text-[#6B7280]">DKI Jakarta, ID</dd>
+                    </div>
+                    <div>
+                      <dt className="font-semibold text-[#111111]">
+                        <Link
+                          href="/jasa-pembuatan-website-surabaya"
+                          className="hover:opacity-60 transition-opacity"
+                        >
+                          Surabaya
+                        </Link>
+                      </dt>
+                      <dd className="text-[#6B7280]">Jawa Timur, ID</dd>
+                    </div>
+                    <div>
+                      <dt className="font-semibold text-[#111111]">Jam Kerja</dt>
+                      <dd className="text-[#6B7280]">Sen–Sab, 08–17 WIB</dd>
+                    </div>
+                    <div>
+                      <dt className="font-semibold text-[#111111]">Cakupan</dt>
+                      <dd className="text-[#6B7280]">Seluruh Indonesia</dd>
+                    </div>
+                  </dl>
+                </div>
               </div>
 
-              {/* Col 2: Layanan */}
-              <div className="space-y-4">
-                <h3 className="text-[11.5px] font-semibold uppercase tracking-[0.09em] text-[#6B7280]">
-                  Layanan
-                </h3>
-                <ul className="space-y-2.5 text-[14.5px] font-medium text-[#111111]">
-                  {SERVICE_LINKS.map((item) => (
-                    <li key={item.href}>
-                      <Link
-                        href={item.href}
-                        className="hover:opacity-60 transition-opacity"
-                      >
-                        {item.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* Col 3: Operasional */}
-              <div className="col-span-2 sm:col-span-1 space-y-4 pt-4 sm:pt-0 border-t sm:border-t-0 border-[#E2E4E9]">
-                <h3 className="text-[11.5px] font-semibold uppercase tracking-[0.09em] text-[#6B7280]">
-                  Operasional
-                </h3>
-                <dl className="grid grid-cols-2 sm:grid-cols-1 gap-x-6 gap-y-3.5 text-[14px]">
-                  <div>
-                    <dt className="font-semibold text-[#111111]">
-                      <Link
-                        href="/jasa-pembuatan-website-jakarta"
-                        className="hover:opacity-60 transition-opacity"
-                      >
-                        Jakarta
-                      </Link>
-                    </dt>
-                    <dd className="text-[#6B7280]">DKI Jakarta, ID</dd>
-                  </div>
-                  <div>
-                    <dt className="font-semibold text-[#111111]">
-                      <Link
-                        href="/jasa-pembuatan-website-surabaya"
-                        className="hover:opacity-60 transition-opacity"
-                      >
-                        Surabaya
-                      </Link>
-                    </dt>
-                    <dd className="text-[#6B7280]">Jawa Timur, ID</dd>
-                  </div>
-                  <div>
-                    <dt className="font-semibold text-[#111111]">Jam Kerja</dt>
-                    <dd className="text-[#6B7280]">Sen–Sab, 08–17 WIB</dd>
-                  </div>
-                  <div>
-                    <dt className="font-semibold text-[#111111]">Cakupan</dt>
-                    <dd className="text-[#6B7280]">Seluruh Indonesia</dd>
-                  </div>
-                </dl>
+              {/* Official Instagram & TikTok Video Demo Profile Badges */}
+              <div className="pt-6 border-t border-[#E2E4E9]">
+                <SocialDemoBadges variant="footer" />
               </div>
             </div>
           </div>

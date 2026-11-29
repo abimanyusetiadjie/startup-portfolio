@@ -24,6 +24,8 @@ const EXTRA_SAME_AS = (process.env.NEXT_PUBLIC_SAME_AS ?? "")
 export const BRAND_SAME_AS = Array.from(
   new Set([
     "https://github.com/abimanyusetiadjie",
+    "https://www.instagram.com/setiadjie_abi",
+    "https://www.tiktok.com/@abinest.id",
     ...EXTRA_SAME_AS,
   ])
 );
