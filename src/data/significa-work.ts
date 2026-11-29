@@ -327,12 +327,12 @@ export const SIGNIFICA_WORK_ITEMS: CaseStudyItem[] = [
     year: "2026",
     images: [
       {
-        src: "/images/portfolio/central-scaffolding-b2b.webp",
-        alt: "Portal B2B industrial Central Scaffolding menampilkan hero konstruksi baja galvanis, katalog komponen SKU berdimensi CAD, foto depo stok, dan estimator rincian set BOM",
-        caption: "Portal B2B teknik Central Scaffolding — katalog spesifikasi SKU SNI, stok depo siap kirim, dan estimator BOM proyek ke WhatsApp",
+        src: "/images/portfolio/central-scaffolding-live.webp",
+        alt: "Website B2B Central Scaffolding Indonesia menampilkan layanan sewa dan jual scaffolding standar SNI, stok 10.000+ set, tombol Chat WhatsApp, Katalog Produk, dan area layanan Tangerang, DKI Jakarta, BSD & Serpong",
+        caption: "Website B2B Central Scaffolding Indonesia — Sewa & Jual Scaffolding Standar SNI, Katalog Produk & Konversi WhatsApp Cepat",
         fit: "center",
-        width: 1440,
-        height: 1080,
+        width: 1024,
+        height: 571,
       },
     ],
     problem:

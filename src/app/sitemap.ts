@@ -50,7 +50,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: SITE_RELEASE_DATE,
       changeFrequency: "weekly",
       priority: 0.95,
-      images: [absImg("/images/portfolio/central-scaffolding-b2b.webp")],
+      images: [absImg("/images/portfolio/central-scaffolding-live.webp")],
     },
     {
       url: `${SITE_URL}/jasa-pembuatan-sistem-erp`,
