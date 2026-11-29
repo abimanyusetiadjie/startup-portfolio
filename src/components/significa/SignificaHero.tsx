@@ -265,7 +265,7 @@ export function SignificaHero() {
                   href="#karya"
                   className="text-[14px] sm:text-[14.5px] font-medium text-[#6B7280] hover:text-[#111111] transition-colors"
                 >
-                  Lihat karya ↓
+                  Lihat portofolio ↓
                 </a>
               </div>
 

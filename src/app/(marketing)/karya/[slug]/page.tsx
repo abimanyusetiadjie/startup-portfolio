@@ -105,7 +105,7 @@ export default async function CaseStudyDetailPage({
               className="group inline-flex items-center gap-2 text-[14px] font-medium text-[#6B7280] hover:text-[#111111] transition-colors"
             >
               <ArrowLeft className="w-4 h-4 transition-transform duration-200 group-hover:-translate-x-1" />
-              <span>Semua karya</span>
+              <span>Semua portofolio</span>
             </Link>
 
             <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-7">

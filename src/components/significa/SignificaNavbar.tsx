@@ -8,7 +8,7 @@ import { AbinestLogo } from "@/components/grove/AbinestLogo";
 import { SignificaQuoteModal } from "./SignificaQuoteModal";
 
 const NAV_LINKS = [
-  { label: "Karya", href: "/#karya" },
+  { label: "Portofolio", href: "/#karya" },
   { label: "Layanan", href: "/#layanan" },
   { label: "Harga", href: "/harga" },
   { label: "Demo", href: "/demo" },
@@ -204,7 +204,7 @@ export function SignificaNavbar() {
                     onClick={() => setMenuOpen(false)}
                     className="clay-pill-outline !h-[42px] !px-3 !text-[13.5px] w-full"
                   >
-                    Semua Karya
+                    Semua Portofolio
                   </Link>
                   <button
                     type="button"

@@ -151,7 +151,7 @@ export function SignificaSelectedWork() {
             <span>
               {showAll
                 ? "Sembunyikan arsip tambahan"
-                : "Lihat semua 17 karya nyata"}
+                : "Lihat semua 17 portofolio"}
             </span>
             <ArrowRight
               className={`w-4 h-4 text-[#6B7280] transition-transform duration-200 ${

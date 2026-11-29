@@ -15,7 +15,7 @@ import { ClayReveal } from "./ClayReveal";
 const CONTACT_EMAIL = "abinest.id@gmail.com";
 
 const STUDIO_LINKS = [
-  { label: "Karya & Studi Kasus", href: "/karya" },
+  { label: "Portofolio & Studi Kasus", href: "/karya" },
   { label: "Harga & Skema", href: "/harga" },
   { label: "Demo Interaktif", href: "/demo" },
   { label: "Wawasan & Panduan", href: "/wawasan" },

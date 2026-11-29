@@ -8,7 +8,7 @@ const quickLinks = [
     icon: Home,
     title: "Beranda Abinest",
     description:
-      "Lihat karya terpilih, ringkasan layanan, cara kerja, dan pertanyaan umum kami.",
+      "Lihat portofolio terpilih, ringkasan layanan, cara kerja, dan pertanyaan umum kami.",
     href: "/",
     cta: "Kembali ke beranda",
   },

@@ -40,6 +40,20 @@ const nextConfig = {
     deviceSizes: [384, 640, 750, 828, 1080, 1200, 1600],
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
   },
+  async redirects() {
+    return [
+      {
+        source: "/portofolio",
+        destination: "/karya",
+        permanent: true,
+      },
+      {
+        source: "/portfolio",
+        destination: "/karya",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

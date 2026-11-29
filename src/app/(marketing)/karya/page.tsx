@@ -34,7 +34,7 @@ const jsonLd = {
   "@graph": [
     buildBreadcrumbNode([
       { name: "Beranda", path: "/" },
-      { name: "Karya & Studi Kasus", path: "/karya" },
+      { name: "Portofolio & Studi Kasus", path: "/karya" },
     ]),
     {
       "@type": "CollectionPage",
@@ -80,7 +80,7 @@ export default function KaryaIndexPage() {
                 Portofolio &amp; Studi Kasus · {SIGNIFICA_WORK_ITEMS.length} Sistem Terbangun
               </p>
               <h1 className="text-[clamp(2rem,4vw+0.6rem,3.4rem)] font-semibold tracking-[-0.032em] leading-[1.08]">
-                Karya nyata lintas website bisnis, aplikasi operasional, dan automasi AI.
+                Portofolio nyata lintas website bisnis, aplikasi operasional, dan automasi AI.
               </h1>
               <p className="text-[17.5px] leading-[1.6] text-[#4B5563]">
                 Setiap studi kasus merangkum tantangan lapangan, solusi fungsional,

@@ -308,7 +308,7 @@ export function buildCaseStudyJsonLd(project: CaseStudyItem) {
     "@graph": [
       buildBreadcrumbNode([
         { name: "Beranda", path: "/" },
-        { name: "Karya & Studi Kasus", path: "/karya" },
+        { name: "Portofolio & Studi Kasus", path: "/karya" },
         { name: cleanTitle, path: `/karya/${project.slug}` },
       ]),
       {
