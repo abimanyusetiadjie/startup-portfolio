@@ -63,9 +63,9 @@ const serviceData: ServiceDetailData = {
     href: "/demo",
   },
   previewImage: {
-    src: "/images/portfolio/smartpos-kasir.webp",
-    alt: "Antarmuka kasir SmartPOS menampilkan pindai barcode F2, shortcut keyboard F1–F12, Cash, Kartu EDC, QRIS, dan cetak struk",
-    caption: "Toko Ritel POS (SmartPOS) · Pindai Barcode, Shortcut F1–F12 & Split Pay · Tanpa Biaya per Staf",
+    src: "/images/portfolio/abinest-pos-kasir.webp",
+    alt: "Antarmuka Abinest POS menampilkan Terminal Kasir, Manajemen Inventaris, BI Dashboard, pindai barcode F2, Cash, Kartu EDC, QRIS, dan cetak struk",
+    caption: "Abinest POS — Terminal Kasir, Inventaris & BI Dashboard · Tanpa Biaya per Staf",
   },
   architectureHeading: "Tiga Pilar Aplikasi Operasional Terpadu",
   architectureSubheading:

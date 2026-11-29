@@ -453,12 +453,12 @@ export const SIGNIFICA_WORK_ITEMS: CaseStudyItem[] = [
     year: "2026",
     images: [
       {
-        src: "/images/portfolio/smartpos-kasir.webp",
-        alt: "Antarmuka kasir SmartPOS menampilkan pindai barcode F2, shortcut keyboard F1–F12, cek harga, Split Pay, Cash, Kartu EDC, QRIS, dan cetak struk",
-        caption: "Antarmuka kasir SmartPOS — pindai barcode instan, shortcut F1–F12, Split Pay, Cash/EDC/QRIS, dan cetak struk",
+        src: "/images/portfolio/abinest-pos-kasir.webp",
+        alt: "Antarmuka Abinest POS menampilkan 3 modul utama (Terminal Kasir POS, Manajemen Inventaris, BI Dashboard), pindai barcode F2, Cash, Kartu EDC, QRIS, Split Pay, dan cetak struk",
+        caption: "Abinest POS — Terminal Kasir Barcode, Manajemen Inventaris, BI Dashboard, Split Pay, Cash/EDC/QRIS & Cetak Struk",
         fit: "center",
-        width: 1440,
-        height: 810,
+        width: 1024,
+        height: 571,
       },
     ],
     problem:

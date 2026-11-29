@@ -57,14 +57,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: SITE_RELEASE_DATE,
       changeFrequency: "weekly",
       priority: 0.95,
-      images: [absImg("/images/portfolio/smartpos-kasir.webp")],
+      images: [absImg("/images/portfolio/abinest-pos-kasir.webp")],
     },
     {
       url: `${SITE_URL}/jasa-pembuatan-aplikasi-kasir-pos`,
       lastModified: SITE_RELEASE_DATE,
       changeFrequency: "weekly",
       priority: 0.95,
-      images: [absImg("/images/portfolio/smartpos-kasir.webp")],
+      images: [absImg("/images/portfolio/abinest-pos-kasir.webp")],
     },
     {
       url: `${SITE_URL}/jasa-pembuatan-siakad-sekolah`,
