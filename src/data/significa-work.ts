@@ -85,9 +85,9 @@ export const SIGNIFICA_WORK_ITEMS: CaseStudyItem[] = [
     liveUrl: "https://tokoamensnack.vercel.app",
     images: [
       {
-        src: "/images/portfolio/toko-amen-snack-web.webp",
-        alt: "Antarmuka website e-commerce artisan Toko Amen Snack dengan kurasi produk khas Bangka dan tombol Asisten WA AI",
-        caption: "Storefront editorial Toko Amen Snack yang menyatukan katalog stok langsung dan alur order WhatsApp",
+        src: "/images/portfolio/toko-amen-snack-storefront.webp",
+        alt: "Antarmuka storefront e-commerce Toko Amen Snack dengan kotak pencarian, banner kuliner Bangka penuh, dan grid 4 produk foto studio lengkap varian berat dan harga",
+        caption: "Storefront e-commerce Toko Amen Snack — pencarian cepat, katalog foto produk studio lengkap varian berat, dan tombol keranjang",
         fit: "center",
         width: 1440,
         height: 1080,
@@ -327,9 +327,9 @@ export const SIGNIFICA_WORK_ITEMS: CaseStudyItem[] = [
     year: "2026",
     images: [
       {
-        src: "/images/portfolio/central-scaffolding-web.webp",
-        alt: "Website B2B Central Scaffolding menampilkan kalkulator kebutuhan set SNI interaktif dan spesifikasi komponen proyek",
-        caption: "Website B2B bergaya arsitektural dengan kalkulator kebutuhan set yang langsung menyusun draf WhatsApp",
+        src: "/images/portfolio/central-scaffolding-b2b.webp",
+        alt: "Portal B2B industrial Central Scaffolding menampilkan hero konstruksi baja galvanis, katalog komponen SKU berdimensi CAD, foto depo stok, dan estimator rincian set BOM",
+        caption: "Portal B2B teknik Central Scaffolding — katalog spesifikasi SKU SNI, stok depo siap kirim, dan estimator BOM proyek ke WhatsApp",
         fit: "center",
         width: 1440,
         height: 1080,
@@ -369,9 +369,9 @@ export const SIGNIFICA_WORK_ITEMS: CaseStudyItem[] = [
     year: "2026",
     images: [
       {
-        src: "/images/portfolio/ypi-al-fuad-web.webp",
-        alt: "Portal resmi Yayasan Pendidikan Islam Al-Fuad Tangerang menampilkan navigasi lima jenjang pendidikan dan alur PPDB",
-        caption: "Portal yayasan pendidikan modern dengan pemilih lima jenjang terpadu dan akses brosur biaya PPDB",
+        src: "/images/portfolio/ypi-al-fuad-portal.webp",
+        alt: "Portal resmi Yayasan Pendidikan Islam Al-Fuad Tangerang menampilkan hero kampus penuh, direktori lima jenjang pendidikan, dan jadwal PPDB Gelombang 1",
+        caption: "Portal institusi pendidikan YPI Al-Fuad — direktori 5 unit pendidikan terpadu, jadwal PPDB resmi, dan akses konsultasi panitia",
         fit: "center",
         width: 1440,
         height: 1080,
@@ -537,9 +537,9 @@ export const SIGNIFICA_WORK_ITEMS: CaseStudyItem[] = [
     year: "2026",
     images: [
       {
-        src: "/images/portfolio/capstonenews-portal.webp",
-        alt: "Portal berita editorial CapstoneNews menampilkan laporan utama, daftar trending pilihan editor, dan ringkasan pagi",
-        caption: "Portal berita digital bergaya editorial dengan tata letak bersih, navigasi kategori cepat, dan ringkasan harian",
+        src: "/images/portfolio/capstonenews-editorial.webp",
+        alt: "Portal berita broadsheet CapstoneNews menampilkan ticker pasar IHSG, masthead editorial, grid berita 3 kolom, laporan utama logistik pelabuhan, dan grafik data PDB",
+        caption: "Portal berita broadsheet CapstoneNews — ticker pasar langsung, tata letak 3 kolom editorial, dan modul grafik data ekonomi",
         fit: "center",
         width: 1440,
         height: 1080,

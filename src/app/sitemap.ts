@@ -29,7 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: SITE_RELEASE_DATE,
       changeFrequency: "weekly",
       priority: 0.95,
-      images: [absImg("/images/portfolio/toko-amen-snack-web.webp")],
+      images: [absImg("/images/portfolio/toko-amen-snack-storefront.webp")],
     },
     {
       url: `${SITE_URL}/jasa-pembuatan-aplikasi-web`,
@@ -50,7 +50,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: SITE_RELEASE_DATE,
       changeFrequency: "weekly",
       priority: 0.95,
-      images: [absImg("/images/portfolio/central-scaffolding-web.webp")],
+      images: [absImg("/images/portfolio/central-scaffolding-b2b.webp")],
     },
     {
       url: `${SITE_URL}/jasa-pembuatan-sistem-erp`,
@@ -71,7 +71,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: SITE_RELEASE_DATE,
       changeFrequency: "weekly",
       priority: 0.95,
-      images: [absImg("/images/portfolio/ypi-al-fuad-web.webp")],
+      images: [absImg("/images/portfolio/ypi-al-fuad-portal.webp")],
     },
     {
       url: `${SITE_URL}/jasa-automasi-whatsapp`,

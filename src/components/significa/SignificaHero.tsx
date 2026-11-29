@@ -46,7 +46,7 @@ const SHOWREEL_SLIDES = [
     shortName: "Central Web",
     client: "Central Scaffolding B2B",
     heroPhrase: "portal korporat",
-    image: "/images/portfolio/central-scaffolding-web.webp",
+    image: "/images/portfolio/central-scaffolding-b2b.webp",
     alt: "Website B2B Central Scaffolding menampilkan kalkulator kebutuhan set SNI dan katalog perancah proyek",
     href: "/karya/central-scaffolding",
     bg: "#E5E7EB",

@@ -53,7 +53,7 @@ export const metadata: Metadata = {
       "Website perusahaan & katalog bisnis berdesain editorial modern, aman tanpa celah plugin rentan, dan siap naik peringkat Google di seluruh Indonesia.",
     images: [
       {
-        url: "/images/portfolio/toko-amen-snack-web.webp",
+        url: "/images/portfolio/toko-amen-snack-storefront.webp",
         width: 1440,
         height: 1080,
         alt: "Antarmuka website bisnis dan toko online modern yang dibangun Abinest",
@@ -89,7 +89,7 @@ const serviceData: ServiceDetailData = {
     href: "/harga",
   },
   previewImage: {
-    src: "/images/portfolio/toko-amen-snack-web.webp",
+    src: "/images/portfolio/toko-amen-snack-storefront.webp",
     alt: "Tampilan website bisnis dan toko online katalog modern Toko Amen Snack yang dibangun oleh Abinest",
     caption: "Standar Website Bisnis Abinest — Tampilan Editorial Bersih, Katalog Terstruktur & Alur Order WhatsApp",
   },

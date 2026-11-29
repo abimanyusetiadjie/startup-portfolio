@@ -53,7 +53,7 @@ export const metadata: Metadata = {
       "Sistem akademik lengkap: PPDB, absensi, rapor, pembayaran SPP, dan ujian CBT tanpa iuran bulanan per siswa—100% milik institusi Anda.",
     images: [
       {
-        url: "/images/portfolio/ypi-al-fuad-web.webp",
+        url: "/images/portfolio/ypi-al-fuad-portal.webp",
         width: 1440,
         height: 1080,
         alt: "Portal Yayasan Pendidikan & PPDB Terpadu yang dibangun Abinest",
@@ -89,7 +89,7 @@ const serviceData: ServiceDetailData = {
     href: "/demo",
   },
   previewImage: {
-    src: "/images/portfolio/ypi-al-fuad-web.webp",
+    src: "/images/portfolio/ypi-al-fuad-portal.webp",
     alt: "Portal Yayasan Pendidikan Multi-Unit & Alur PPDB Terpadu Abinest",
     caption: "Portal Multi-Jenjang Yayasan Pendidikan & Modul Akademik Terpusat — Mudah Dipakai Operator & Guru",
   },
