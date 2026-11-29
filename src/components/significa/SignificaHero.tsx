@@ -8,7 +8,7 @@ import { ArrowRight, ArrowUpRight, ChevronDown } from "lucide-react";
 import { SignificaShowreelModal } from "./SignificaShowreelModal";
 import { ClayTechTicker } from "./ClayTechTicker";
 
-const SLIDE_DURATION_MS = 2000;
+const SLIDE_DURATION_MS = 3200;
 
 const SHOWREEL_SLIDES = [
   {
@@ -17,9 +17,14 @@ const SHOWREEL_SLIDES = [
     client: "Look.u AI",
     heroPhrase: "website modern",
     image: "/images/portfolio/looku-ai.webp",
+    width: 1440,
+    height: 810,
+    maxFrameClass: "max-w-[920px]",
+    urlLabel: "looku.ai",
     alt: "Antarmuka editorial fashion Look.u AI — rekomendasi Casual Campus Chiffon ramah iklim tropis",
     href: "/karya/looku-ai",
-    bg: "#F0F0F0",
+    stageBg:
+      "radial-gradient(ellipse 85% 75% at 50% 0%, #FFFFFF 0%, #ECECE9 100%)",
   },
   {
     id: "kinetic",
@@ -27,19 +32,29 @@ const SHOWREEL_SLIDES = [
     client: "KINETIC Tech Gym",
     heroPhrase: "website brand",
     image: "/images/portfolio/kinetic-fitness.webp",
+    width: 1440,
+    height: 1074,
+    maxFrameClass: "max-w-[318px] sm:max-w-[460px] md:max-w-[540px] lg:max-w-[688px]",
+    urlLabel: "kinetic.abinest.id",
     alt: "Website brand modern KINETIC Tech Gym dengan tipografi tegas dan pendaftaran QR member pass",
     href: "/karya/kinetic-fitness",
-    bg: "#CFD1D6",
+    stageBg:
+      "radial-gradient(ellipse 85% 75% at 50% 0%, #EAEDF1 0%, #D4D8DF 100%)",
   },
   {
     id: "flownest",
-    shortName: "FlowNest WA",
-    client: "FlowNest Automasi WA & ERP",
+    shortName: "FlowNest AI",
+    client: "FlowNest — Automasi ERP & AI",
     heroPhrase: "workflow otomatis",
-    image: "/images/portfolio/wa-automation-workflow.webp",
-    alt: "Kanvas alur otomasi FlowNest menghubungkan WhatsApp Cloud API, AI Parser & Cek Stok, serta sinkronisasi ERP",
+    image: "/images/portfolio/flownest-automation-erp.webp",
+    width: 1024,
+    height: 571,
+    maxFrameClass: "max-w-[920px]",
+    urlLabel: "automation.abinest.id",
+    alt: "Kanvas Abinest Automation Platform (FlowNest) menampilkan orkestrasi multi-cabang ERP & gudang, AI Parser Surat Jalan, Faktur PDF, dan WhatsApp Cloud API",
     href: "/karya/wa-automation-workflow",
-    bg: "#EAEDF2",
+    stageBg:
+      "radial-gradient(ellipse 85% 75% at 50% 0%, #F7F9FC 0%, #E5ECF4 100%)",
   },
   {
     id: "central",
@@ -47,9 +62,14 @@ const SHOWREEL_SLIDES = [
     client: "Central Scaffolding B2B",
     heroPhrase: "portal korporat",
     image: "/images/portfolio/central-scaffolding-live.webp",
+    width: 1024,
+    height: 571,
+    maxFrameClass: "max-w-[920px]",
+    urlLabel: "centralscaffolding.id",
     alt: "Website B2B Central Scaffolding Indonesia — sewa dan jual scaffolding standar SNI, katalog produk, dan area layanan Jabodetabek",
     href: "/karya/central-scaffolding",
-    bg: "#E5E7EB",
+    stageBg:
+      "radial-gradient(ellipse 85% 75% at 50% 0%, #F2F4F7 0%, #DDE2E9 100%)",
   },
   {
     id: "smartpos",
@@ -57,9 +77,14 @@ const SHOWREEL_SLIDES = [
     client: "Toko Ritel POS (Abinest POS)",
     heroPhrase: "sistem operasional",
     image: "/images/portfolio/abinest-pos-kasir.webp",
+    width: 1024,
+    height: 571,
+    maxFrameClass: "max-w-[920px]",
+    urlLabel: "pos.abinest.id",
     alt: "Antarmuka Abinest POS dengan modul Terminal Kasir, Manajemen Inventaris, BI Dashboard, pindai barcode F2, Cash, Kartu EDC, QRIS, dan cetak struk",
     href: "/karya/smartpos-aneka-rasa",
-    bg: "#E9EEF6",
+    stageBg:
+      "radial-gradient(ellipse 85% 75% at 50% 0%, #F4F7FC 0%, #E1E8F5 100%)",
   },
 ];
 
@@ -301,7 +326,7 @@ export function SignificaHero() {
           </div>
         </div>
 
-        {/* 2. Responsive Showreel Frame: Taller 4:3 + 16px margin on Mobile (~46% larger), 16:9 Clay rhythm on Desktop */}
+        {/* 2. Elevated HD Studio Showcase Stage (1:1–2x native pixel density, zero upscaling & zero double compression) */}
         <div
           style={{
             background:
@@ -314,33 +339,58 @@ export function SignificaHero() {
         >
           <div className="w-full max-w-[1440px] mx-auto px-4 sm:px-[clamp(1.5rem,5vw,4.75rem)]">
             <div
-              style={{ backgroundColor: activeSlide.bg }}
-              className="relative w-full aspect-[4/3] sm:aspect-[16/9] lg:max-h-[680px] overflow-hidden border border-[#E5E7EB]/90 shadow-[0_24px_60px_-30px_rgba(17,19,24,0.16)] transition-colors duration-300"
+              style={{ background: activeSlide.stageBg }}
+              className="relative w-full h-[282px] sm:h-[430px] md:h-[500px] lg:h-[620px] overflow-hidden border border-[#E2E4E9] shadow-[0_24px_60px_-30px_rgba(17,19,24,0.16)] transition-all duration-300"
             >
+              {/* Subtle architectural studio grid backdrop */}
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(17,19,24,0.035)_1px,transparent_1px),linear-gradient(to_bottom,rgba(17,19,24,0.035)_1px,transparent_1px)] bg-[size:32px_32px]"
+              />
+
               <Link
                 href={activeSlide.href}
                 aria-label={`Lihat studi kasus ${activeSlide.client}`}
-                className="block absolute inset-0"
+                className="group block absolute inset-0"
               >
                 <AnimatePresence mode="sync" initial={false}>
                   <motion.div
                     key={activeSlide.id}
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: 1 }}
-                    exit={{ opacity: 0 }}
+                    initial={{ opacity: 0, y: 6 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: -4 }}
                     transition={{ duration: 0.28, ease: "easeOut" }}
-                    style={{ backgroundColor: activeSlide.bg }}
-                    className="absolute inset-0"
+                    className="absolute inset-0 flex items-center justify-center p-2.5 sm:p-5 md:p-7 lg:p-9"
                   >
-                    <Image
-                      src={activeSlide.image}
-                      alt={activeSlide.alt}
-                      fill
-                      priority
-                      quality={85}
-                      sizes="(max-width: 640px) 94vw, (max-width: 1440px) 92vw, 1300px"
-                      className="object-contain object-center"
-                    />
+                    <div
+                      className={`w-full ${activeSlide.maxFrameClass} rounded-[10px] sm:rounded-[14px] overflow-hidden bg-white ring-1 ring-black/[0.09] shadow-[0_28px_70px_-24px_rgba(17,19,24,0.26),0_6px_18px_-6px_rgba(17,19,24,0.08)] transition-transform duration-500 ease-out group-hover:scale-[1.008]`}
+                    >
+                      {/* Minimalist Studio Browser Chrome Bar */}
+                      <div className="h-[22px] sm:h-[30px] px-2.5 sm:px-3.5 bg-[#FAFAFB] border-b border-[#E6E8EC] flex items-center justify-between gap-2 select-none">
+                        <div className="flex items-center gap-1 sm:gap-1.5">
+                          <span className="w-1.5 h-1.5 sm:w-2.5 sm:h-2.5 rounded-full bg-[#D6D9DF]" />
+                          <span className="w-1.5 h-1.5 sm:w-2.5 sm:h-2.5 rounded-full bg-[#D6D9DF]" />
+                          <span className="w-1.5 h-1.5 sm:w-2.5 sm:h-2.5 rounded-full bg-[#D6D9DF]" />
+                        </div>
+                        <span className="px-2.5 py-0.5 rounded-[5px] bg-white border border-[#E6E8EC] text-[9.5px] sm:text-[11px] font-mono text-[#6B7280] tracking-[-0.01em] truncate max-w-[180px] sm:max-w-[260px]">
+                          {activeSlide.urlLabel}
+                        </span>
+                        <span className="w-6 sm:w-10 flex justify-end">
+                          <ArrowUpRight className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#9CA3AF] group-hover:text-[#111111] transition-colors" />
+                        </span>
+                      </div>
+
+                      {/* Native-Ratio Crisp 4:4:4 WebP Master (Zero double compression / zero AVIF blur) */}
+                      <Image
+                        src={activeSlide.image}
+                        alt={activeSlide.alt}
+                        width={activeSlide.width}
+                        height={activeSlide.height}
+                        priority
+                        unoptimized
+                        className="block w-full h-auto"
+                      />
+                    </div>
                   </motion.div>
                 </AnimatePresence>
               </Link>

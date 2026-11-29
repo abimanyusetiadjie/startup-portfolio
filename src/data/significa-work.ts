@@ -42,12 +42,12 @@ export const SIGNIFICA_WORK_ITEMS: CaseStudyItem[] = [
     year: "2026",
     images: [
       {
-        src: "/images/portfolio/wa-automation-workflow.webp",
-        alt: "Kanvas alur otomasi FlowNest menghubungkan WhatsApp resmi, AI Parser & Cek Stok, balasan QRIS, dan pencatatan invoice ERP",
-        caption: "Orkestrasi alur kerja otomatis dari pesan WhatsApp masuk hingga pencatatan invoice dan notifikasi tim gudang",
+        src: "/images/portfolio/flownest-automation-erp.webp",
+        alt: "Kanvas Abinest Automation Platform (FlowNest) menampilkan alur otomasi multi-cabang ERP & gudang: Order Webhook, Branch ID Router Jabodetabek/Jawa Barat/Jawa Timur, AI Parser Surat Jalan, Faktur PDF, ERP Sync, WhatsApp Cloud API, dan notifikasi logistik",
+        caption: "Abinest Automation Platform (FlowNest) — orkestrasi multi-cabang ERP & gudang otomatis dari penerimaan order hingga WhatsApp Cloud API dan faktur PDF",
         fit: "center",
-        width: 1440,
-        height: 1080,
+        width: 1024,
+        height: 571,
       },
     ],
     problem:

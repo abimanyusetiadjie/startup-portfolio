@@ -156,17 +156,24 @@ export default async function CaseStudyDetailPage({
             }}
           >
             <div className="w-full max-w-[1440px] mx-auto px-4 sm:px-[clamp(1.5rem,5vw,4.75rem)] space-y-3">
-              <div className="relative w-full overflow-hidden bg-[#EAEAEF] ring-1 ring-inset ring-black/[0.06] shadow-[0_24px_60px_-34px_rgba(17,19,24,0.16)]">
-                <Image
-                  src={primaryImage.src}
-                  alt={primaryImage.alt}
-                  width={primaryImage.width ?? 1440}
-                  height={primaryImage.height ?? 1080}
-                  priority
-                  quality={85}
-                  sizes="(max-width: 1200px) 94vw, 1300px"
-                  className="block w-full h-auto"
-                />
+              <div className="relative w-full overflow-hidden bg-[#ECEEF2] border border-[#E2E4E9] p-2.5 sm:p-6 lg:p-8 flex items-center justify-center shadow-[0_24px_60px_-34px_rgba(17,19,24,0.16)]">
+                <div
+                  className={`w-full ${
+                    (primaryImage.width ?? 1440) <= 1080
+                      ? "max-w-[1024px]"
+                      : "max-w-[1200px]"
+                  } rounded-[8px] sm:rounded-[12px] overflow-hidden bg-white ring-1 ring-black/[0.08] shadow-[0_20px_50px_-24px_rgba(17,19,24,0.2)]`}
+                >
+                  <Image
+                    src={primaryImage.src}
+                    alt={primaryImage.alt}
+                    width={primaryImage.width ?? 1440}
+                    height={primaryImage.height ?? 1080}
+                    priority
+                    unoptimized
+                    className="block w-full h-auto"
+                  />
+                </div>
               </div>
               <p className="text-[13.5px] text-[#6B7280]">
                 {primaryImage.caption}

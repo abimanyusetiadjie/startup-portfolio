@@ -64,9 +64,9 @@ const serviceData: ServiceDetailData = {
     href: "/demo",
   },
   previewImage: {
-    src: "/images/portfolio/wa-automation-workflow.webp",
-    alt: "Kanvas alur Automasi AI & Chatbot FlowNest menghubungkan WhatsApp Cloud API, AI cek stok, dan sinkronisasi invoice ERP",
-    caption: "Alur Automasi AI & Chatbot · Cek Stok & Ongkir Otomatis · Sinkronisasi Invoice ERP",
+    src: "/images/portfolio/flownest-automation-erp.webp",
+    alt: "Kanvas Abinest Automation Platform (FlowNest) menghubungkan Order Webhook multi-cabang, cek stok gudang, AI Parser Surat Jalan, ERP Sync, dan WhatsApp Cloud API",
+    caption: "Abinest Automation Platform (FlowNest) · Orkestrasi Multi-Cabang ERP, AI Parser & WhatsApp Cloud API",
   },
   architectureHeading: "Solusi Automasi AI & Chatbot untuk Efisiensi Nyata",
   architectureSubheading:

@@ -63,7 +63,7 @@ function ClayWorkCard({
                 alt={img.alt}
                 width={img.width ?? 1440}
                 height={img.height ?? 1080}
-                quality={85}
+                quality={92}
                 sizes="(max-width: 1024px) 94vw, 44vw"
                 className="block w-full h-auto transition-transform duration-700 ease-out group-hover:scale-[1.015]"
               />

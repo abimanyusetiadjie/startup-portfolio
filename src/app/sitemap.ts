@@ -78,7 +78,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: SITE_RELEASE_DATE,
       changeFrequency: "weekly",
       priority: 0.95,
-      images: [absImg("/images/portfolio/wa-automation-workflow.webp")],
+      images: [absImg("/images/portfolio/flownest-automation-erp.webp")],
     },
     {
       url: `${SITE_URL}/karya`,
