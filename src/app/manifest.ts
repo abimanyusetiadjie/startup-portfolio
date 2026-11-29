@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Abinest",
     short_name: "Abinest",
     description:
-      "Studio digital untuk website modern, aplikasi bisnis ERP/POS/SIAKAD kustom, dan automasi WhatsApp.",
+      "Studio digital untuk website modern, aplikasi bisnis ERP/POS/SIAKAD kustom, dan automasi AI & chatbot.",
     start_url: "/",
     display: "standalone",
     background_color: "#FFFFFF",

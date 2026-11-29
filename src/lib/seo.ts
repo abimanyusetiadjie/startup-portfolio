@@ -13,7 +13,7 @@ export const DEFAULT_OG_IMAGE = {
   url: "/images/abinest-og-card.jpg",
   width: 1200,
   height: 630,
-  alt: "Abinest (abinest.id) — Studio Website Modern, Aplikasi Bisnis ERP/POS/SIAKAD & Automasi WhatsApp Indonesia",
+  alt: "Abinest (abinest.id) — Studio Website Modern, Aplikasi Bisnis ERP/POS/SIAKAD & Automasi AI & Chatbot Indonesia",
 };
 
 const EXTRA_SAME_AS = (process.env.NEXT_PUBLIC_SAME_AS ?? "")
@@ -37,7 +37,7 @@ export const BRAND_INFO = {
   telephone: "+62-813-9858-9745",
   whatsappDigits: "6281398589745",
   description:
-    "Studio produk digital dan software house Indonesia (abinest.id) spesialis pembuatan website bisnis modern berkecepatan tinggi, aplikasi operasional kustom (ERP, WMS, Kasir POS, SIAKAD), serta automasi WhatsApp resmi dan AI pembaca dokumen dengan 100% hak milik kode program.",
+    "Studio produk digital dan software house Indonesia (abinest.id) spesialis pembuatan website bisnis modern berkecepatan tinggi, aplikasi operasional kustom (ERP, WMS, Kasir POS, SIAKAD), serta automasi AI & chatbot (WhatsApp resmi & OCR faktur) dengan 100% hak milik kode program.",
   areaServed: ["Jakarta", "Surabaya", "Indonesia"],
 };
 
@@ -116,7 +116,7 @@ export function buildOrganizationNode() {
     knowsAbout: [
       "Pembuatan Website Perusahaan & E-Commerce Berkecepatan Tinggi",
       "Pengembangan Sistem ERP, WMS Gudang, SIAKAD Sekolah & Kasir POS Kustom",
-      "Automasi WhatsApp Resmi Meta Cloud API",
+      "Automasi AI & Chatbot Bisnis (WhatsApp Resmi Meta Cloud API & Web)",
       "Pembaca Dokumen & Faktur Otomatis (Document AI OCR)",
       "Pengembangan Perangkat Lunak Beli Putus 100% Hak Milik Kode",
     ],
@@ -140,7 +140,7 @@ export function buildHomeJsonLd(faqs: FaqItem[]) {
       {
         "@type": "ProfessionalService",
         "@id": `${SITE_URL}/#service`,
-        name: "Abinest — Studio Website, Aplikasi Bisnis & Automasi WhatsApp Indonesia",
+        name: "Abinest — Studio Website, Aplikasi Bisnis & Automasi AI & Chatbot Indonesia",
         url: SITE_URL,
         image: `${SITE_URL}${DEFAULT_OG_IMAGE.url}`,
         telephone: BRAND_INFO.telephone,
@@ -231,7 +231,7 @@ export function buildHomeJsonLd(faqs: FaqItem[]) {
               price: "1500000",
               itemOffered: {
                 "@type": "Service",
-                name: "Automasi WhatsApp Resmi Meta & Pembaca Faktur AI",
+                name: "Automasi AI & Chatbot Bisnis (WhatsApp Resmi & Pembaca Faktur OCR)",
                 url: `${SITE_URL}/jasa-automasi-whatsapp`,
               },
             },

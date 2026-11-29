@@ -429,7 +429,7 @@ export function GroveInteractiveDemoHub() {
       ? "Halo Tim Abinest, saya sudah mencoba Live Demo ERP & Gudang di abinest.id. Saya tertarik membuat sistem stok/kasir/faktur seperti demo tersebut."
       : activeTab === "siakad"
       ? "Halo Tim Abinest, saya sudah mencoba Live Demo SIAKAD & Ujian CBT di abinest.id. Kami ingin konsultasi penerapan sistem serupa untuk sekolah/yayasan kami."
-      : "Halo Tim Abinest, saya sudah mencoba Live Demo Bot WhatsApp & AI Scan Faktur OCR di abinest.id. Kami tertarik menerapkan otomasi serupa.";
+      : "Halo Tim Abinest, saya sudah mencoba Live Demo Automasi AI & Chatbot + Scan Faktur OCR di abinest.id. Kami tertarik menerapkan otomasi serupa.";
 
   const demoTabs: {
     id: DemoTab;
@@ -455,8 +455,8 @@ export function GroveInteractiveDemoHub() {
     {
       id: "ai",
       code: "03",
-      label: "WhatsApp AI & OCR",
-      mobileLabel: "AI & WA",
+      label: "Automasi AI & Chatbot",
+      mobileLabel: "AI & Chatbot",
       icon: Bot,
     },
   ];
@@ -478,8 +478,8 @@ export function GroveInteractiveDemoHub() {
             </h1>
             <p className="text-[16px] sm:text-[18px] leading-[1.6] text-[#4B5563]">
               Uji langsung alur transaksi gudang multi-lokasi, simulasi lonjakan
-              peserta ujian CBT, hingga balasan WhatsApp AI resmi dan pembacaan
-              faktur otomatis di perangkat Anda.
+              peserta ujian CBT, hingga automasi AI &amp; chatbot (WhatsApp
+              resmi) dan pembacaan faktur otomatis di perangkat Anda.
             </p>
           </div>
 
@@ -1153,7 +1153,7 @@ export function GroveInteractiveDemoHub() {
                       </div>
                       <div className="min-w-0">
                         <h2 className="text-[15px] font-semibold text-white truncate">
-                          Asisten WhatsApp Resmi Meta
+                          Chatbot AI Bisnis (WhatsApp Resmi)
                         </h2>
                         <p className="text-[12px] text-[#9CA3AF]">
                           Balas otomatis 24 jam · Membaca data stok asli

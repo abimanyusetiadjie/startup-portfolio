@@ -16,7 +16,7 @@ const quickLinks = [
     icon: Layers,
     title: "Harga & Skema",
     description:
-      "Lihat rincian harga transparan website, ERP/POS/SIAKAD, dan automasi WhatsApp resmi.",
+      "Lihat rincian harga transparan website, ERP/POS/SIAKAD, dan automasi AI & chatbot.",
     href: "/harga",
     cta: "Lihat daftar harga",
   },
@@ -24,7 +24,7 @@ const quickLinks = [
     icon: MonitorPlay,
     title: "Demo Interaktif",
     description:
-      "Coba simulasi langsung ERP Multi-Gudang, SIAKAD & CBT, serta Asisten WhatsApp AI.",
+      "Coba simulasi langsung ERP Multi-Gudang, SIAKAD & CBT, serta Automasi AI & Chatbot.",
     href: "/demo",
     cta: "Buka demo",
   },

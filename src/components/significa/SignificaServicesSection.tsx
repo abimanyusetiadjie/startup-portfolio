@@ -22,8 +22,8 @@ const SERVICE_TRACKS = [
   },
   {
     code: "03",
-    title: "Automasi WhatsApp & AI",
-    desc: "Asisten order WA resmi 24/7, cek stok otomatis, hingga pembacaan faktur.",
+    title: "Automasi AI & Chatbot",
+    desc: "Chatbot CS & order 24/7 (WhatsApp resmi & web), cek stok otomatis, hingga pembacaan faktur.",
     price: "Mulai Rp1,5 juta · Jalur Resmi",
     href: "/jasa-automasi-whatsapp",
   },

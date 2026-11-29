@@ -12,14 +12,15 @@ import {
 const CANONICAL_PATH = "/jasa-automasi-whatsapp";
 
 export const metadata: Metadata = {
-  title: "Jasa Automasi WhatsApp AI Resmi Meta & OCR Faktur Bisnis",
+  title: "Jasa Automasi AI & Chatbot Bisnis (WhatsApp Resmi & OCR Faktur)",
   description:
-    "Implementasi asisten CS & order WhatsApp AI 24 jam berbasis Meta Cloud API resmi mulai Rp1,5 juta serta OCR pembaca foto/PDF faktur otomatis terhubung ke stok dan ERP usaha Anda.",
+    "Implementasi Automasi AI & Chatbot CS/order 24 jam untuk WhatsApp resmi Meta Cloud API dan website mulai Rp1,5 juta, lengkap OCR pembaca foto/PDF faktur terhubung ke stok dan ERP.",
   keywords: [
+    "jasa automasi ai dan chatbot",
+    "jasa chatbot ai bisnis indonesia",
     "jasa automasi whatsapp resmi meta",
-    "whatsapp ai agent bisnis indonesia",
-    "ocr pembaca nota faktur otomatis",
     "chatbot cs 24 jam terhubung stok",
+    "ocr pembaca nota faktur otomatis",
     "automasi dokumen ai indonesia",
   ],
   alternates: {
@@ -30,25 +31,25 @@ export const metadata: Metadata = {
     locale: "id_ID",
     url: `${SITE_URL}${CANONICAL_PATH}`,
     siteName: "Abinest",
-    title: "Jasa Automasi WhatsApp AI Resmi Meta & OCR Faktur Bisnis | Abinest",
+    title: "Jasa Automasi AI & Chatbot Bisnis | Abinest",
     description:
-      "Balas chat WhatsApp 24 jam lewat jalur resmi Meta Cloud API dan ubah foto/PDF faktur supplier menjadi entri pembukuan otomatis mulai Rp1,5 juta.",
+      "Bangun chatbot AI 24 jam (WhatsApp resmi Meta & web) serta ubah foto/PDF faktur supplier menjadi entri pembukuan otomatis mulai Rp1,5 juta.",
     images: [DEFAULT_OG_IMAGE],
   },
 };
 
 const serviceData: ServiceDetailData = {
   slug: "automasi-whatsapp",
-  breadcrumbLabel: "Automasi WhatsApp & AI/ML",
-  eyebrow: "Layanan 03 · Kecerdasan Buatan Terapan",
+  breadcrumbLabel: "Automasi AI & Chatbot",
+  eyebrow: "Layanan 03 · Kecerdasan Buatan & Chatbot Terapan",
   title:
-    "Automasi WhatsApp Resmi Meta & Pembaca Dokumen Faktur Otomatis (AI/ML)",
+    "Automasi AI, Chatbot Bisnis 24 Jam & Pembaca Dokumen Faktur Otomatis",
   subtitle:
-    "Bebaskan tim admin dari pekerjaan mengetik ulang faktur dan membalas pertanyaan berulang. Sistem kami beroperasi 24 jam lewat API resmi Meta dengan integrasi langsung ke stok, harga, dan catatan transaksi Anda.",
+    "Bebaskan tim admin dari pekerjaan mengetik ulang faktur dan membalas pertanyaan berulang. Sistem Automasi AI & Chatbot kami beroperasi 24 jam di website maupun WhatsApp resmi Meta dengan integrasi langsung ke stok, harga, dan catatan transaksi Anda.",
   heroMetrics: [
-    { value: "< 1 Detik", label: "Kecepatan respons awal chat pelanggan 24 jam" },
+    { value: "< 1 Detik", label: "Kecepatan respons awal chatbot pelanggan 24 jam" },
     { value: "99,7%", label: "Akurasi pembacaan angka & item pada faktur/nota" },
-    { value: "100%", label: "Menggunakan Meta Cloud API resmi (anti-blokir)" },
+    { value: "100%", label: "Menggunakan jalur API resmi (anti-blokir)" },
   ],
   startingPrice: "Mulai Rp1,5 juta",
   priceNote:
@@ -56,28 +57,28 @@ const serviceData: ServiceDetailData = {
   timeline: "Implementasi & uji coba langsung dalam 1–4 minggu",
   warranty: "Pemantauan kestabilan alur kerja + penyetelan gaya bahasa AI",
   waMessage:
-    "Halo Tim Abinest, saya tertarik mengimplementasikan Automasi WhatsApp AI Resmi Meta dan/atau Pembaca Faktur OCR untuk bisnis kami.",
-  serviceNameForAnalytics: "Automasi WhatsApp & AI/ML",
+    "Halo Tim Abinest, saya tertarik mengimplementasikan layanan Automasi AI & Chatbot (WhatsApp resmi / Web / OCR Faktur) untuk bisnis kami.",
+  serviceNameForAnalytics: "Automasi AI & Chatbot",
   secondaryCta: {
-    label: "Coba Simulasi Bot & OCR di Browser",
+    label: "Coba Simulasi AI & Chatbot di Browser",
     href: "/demo",
   },
   previewImage: {
     src: "/images/portfolio/wa-automation-workflow.webp",
-    alt: "Kanvas alur otomasi FlowNest menghubungkan WhatsApp Cloud API, AI cek stok, dan sinkronisasi invoice ERP",
-    caption: "Alur Otomasi WhatsApp Resmi · Cek Stok & Ongkir Otomatis · Sinkronisasi Invoice ERP",
+    alt: "Kanvas alur Automasi AI & Chatbot FlowNest menghubungkan WhatsApp Cloud API, AI cek stok, dan sinkronisasi invoice ERP",
+    caption: "Alur Automasi AI & Chatbot · Cek Stok & Ongkir Otomatis · Sinkronisasi Invoice ERP",
   },
-  architectureHeading: "Solusi AI Praktis untuk Efisiensi Nyata",
+  architectureHeading: "Solusi Automasi AI & Chatbot untuk Efisiensi Nyata",
   architectureSubheading:
     "Bukan sekadar chatbot kaku berbasis kata kunci. Sistem membaca maksud kalimat pelanggan, mengecek data operasional secara langsung, dan memindahkan kendali ke staf bila diperlukan.",
   modules: [
     {
       code: "01",
-      title: "WhatsApp CS & Sales Agent 24 Jam",
+      title: "Chatbot AI CS & Sales 24 Jam (WhatsApp & Web)",
       description:
-        "Menjawab pertanyaan harga, ketersediaan stok, jadwal layanan, hingga meneruskan pesanan ke tim sales secara natural.",
+        "Menjawab pertanyaan harga, ketersediaan stok, jadwal layanan, hingga meneruskan pesanan ke tim sales secara natural lintas kanal.",
       deliverables: [
-        "Terhubung resmi via WhatsApp Business Platform (Meta Cloud API)",
+        "Terhubung resmi via WhatsApp Business Platform (Meta Cloud API) & widget web",
         "Jawaban mengambil data asli dari katalog & stok perusahaan",
         "Handover mulus ke admin manusia saat kasus butuh negosiasi",
         "Pengaturan gaya bahasa resmi, ramah, maupun ringkas",
@@ -133,41 +134,41 @@ const serviceData: ServiceDetailData = {
   ],
   faqs: [
     {
-      question: "Apakah automasi WhatsApp Abinest aman dari pemblokiran nomor?",
+      question: "Apakah chatbot WhatsApp di sistem Automasi AI Abinest aman dari pemblokiran nomor?",
       answer:
-        "Ya. Seluruh integrasi menggunakan WhatsApp Business Cloud API resmi dari Meta—bukan bot scan QR tidak resmi—sehingga nomor bisnis tetap aman dan stabil.",
+        "Ya. Seluruh integrasi WhatsApp menggunakan WhatsApp Business Cloud API resmi dari Meta—bukan bot scan QR tidak resmi—sehingga nomor bisnis tetap aman dan stabil.",
     },
     {
-      question: "Apakah bot AI bisa mengambil data stok dan harga asli?",
+      question: "Apakah chatbot AI bisa mengambil data stok dan harga asli?",
       answer:
-        "Bisa. Asisten AI dikunci untuk membaca katalog, harga, dan stok langsung dari database bisnis Anda sehingga tidak mengarang angka, serta admin bisa mengambil alih chat kapan saja.",
+        "Bisa. Chatbot AI dikunci untuk membaca katalog, harga, dan stok langsung dari database bisnis Anda sehingga tidak mengarang angka, serta admin bisa mengambil alih chat kapan saja.",
     },
   ],
   relatedLinks: [
     { label: "Daftar Harga & Skema", href: "/harga" },
-    { label: "Coba Live Demo Bot WA & OCR", href: "/demo" },
-    { label: "Studi Kasus FlowNest WA & ERP", href: "/karya/wa-automation-workflow" },
-    { label: "Panduan WA Resmi Meta Anti-Blokir", href: "/wawasan/arsitektur-whatsapp-ai-resmi-meta-anti-blokir" },
+    { label: "Coba Live Demo AI & Chatbot", href: "/demo" },
+    { label: "Studi Kasus FlowNest Automasi & ERP", href: "/karya/wa-automation-workflow" },
+    { label: "Panduan Chatbot WhatsApp Resmi Anti-Blokir", href: "/wawasan/arsitektur-whatsapp-ai-resmi-meta-anti-blokir" },
   ],
 };
 
 const jsonLd = buildServicePageJsonLd({
-  name: "Jasa Automasi WhatsApp Resmi Meta & Pembaca Faktur AI",
-  breadcrumbLabel: "Automasi WhatsApp & AI",
+  name: "Jasa Automasi AI & Chatbot Bisnis (WhatsApp Resmi & OCR Faktur)",
+  breadcrumbLabel: "Automasi AI & Chatbot",
   path: CANONICAL_PATH,
   description: serviceData.subtitle,
   startingPriceIdr: 1500000,
   areaServed: ["Jakarta", "Surabaya", "Indonesia"],
   faqs: [
     {
-      question: "Apakah automasi WhatsApp Abinest aman dari pemblokiran nomor?",
+      question: "Apakah chatbot WhatsApp di sistem Automasi AI Abinest aman dari pemblokiran nomor?",
       answer:
-        "Ya. Seluruh integrasi menggunakan WhatsApp Business Cloud API resmi dari Meta—bukan bot scan QR tidak resmi—sehingga nomor bisnis tetap aman dan stabil.",
+        "Ya. Seluruh integrasi WhatsApp menggunakan WhatsApp Business Cloud API resmi dari Meta—bukan bot scan QR tidak resmi—sehingga nomor bisnis tetap aman dan stabil.",
     },
     {
-      question: "Apakah bot AI bisa mengambil data stok dan harga asli?",
+      question: "Apakah chatbot AI bisa mengambil data stok dan harga asli?",
       answer:
-        "Bisa. Asisten AI dikunci untuk membaca katalog, harga, dan stok langsung dari database bisnis Anda sehingga tidak mengarang angka, serta admin bisa mengambil alih chat kapan saja.",
+        "Bisa. Chatbot AI dikunci untuk membaca katalog, harga, dan stok langsung dari database bisnis Anda sehingga tidak mengarang angka, serta admin bisa mengambil alih chat kapan saja.",
     },
   ],
 });

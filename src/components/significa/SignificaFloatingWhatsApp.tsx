@@ -21,10 +21,10 @@ const QUICK_TOPICS = [
       "Halo Tim Abinest, saya ingin diskusi pembuatan sistem kustom ERP / WMS / POS / SIAKAD.",
   },
   {
-    label: "Automasi AI & WhatsApp",
+    label: "Automasi AI & Chatbot",
     meta: "Mulai Rp1,5 jt · Jalur Resmi",
     message:
-      "Halo Tim Abinest, saya ingin diskusi penerapan Automasi AI WhatsApp resmi & OCR faktur.",
+      "Halo Tim Abinest, saya ingin diskusi penerapan Automasi AI & Chatbot (WhatsApp resmi / Web / OCR faktur).",
   },
 ];
 

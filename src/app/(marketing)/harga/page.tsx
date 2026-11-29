@@ -13,14 +13,15 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Daftar Harga Jasa Website, Sistem ERP/POS/SIAKAD & Automasi WA",
+  title: "Daftar Harga Jasa Website, Sistem ERP/POS/SIAKAD & Automasi AI & Chatbot",
   description:
-    "Transparansi biaya pembuatan website mulai Rp1,5 juta, aplikasi bisnis ERP/WMS/POS/SIAKAD mulai Rp4 juta (Rp0/user), dan automasi WhatsApp resmi mulai Rp1,5 juta di Abinest (abinest.id).",
+    "Transparansi biaya pembuatan website mulai Rp1,5 juta, aplikasi bisnis ERP/WMS/POS/SIAKAD mulai Rp4 juta (Rp0/user), dan automasi AI & chatbot bisnis mulai Rp1,5 juta di Abinest (abinest.id).",
   keywords: [
     "harga pembuatan website bisnis",
     "biaya pembuatan sistem erp custom",
     "harga aplikasi kasir pos beli putus",
-    "biaya automasi whatsapp resmi meta",
+    "biaya automasi ai dan chatbot bisnis",
+    "biaya chatbot whatsapp resmi meta",
     "perbandingan beli putus vs sewa saas",
   ],
   alternates: { canonical: "/harga" },
@@ -65,7 +66,7 @@ const jsonLd = {
       "@type": "WebPage",
       "@id": `${SITE_URL}/harga#webpage`,
       url: `${SITE_URL}/harga`,
-      name: "Daftar Harga Jasa Website, ERP/POS/SIAKAD & Automasi WhatsApp Abinest",
+      name: "Daftar Harga Jasa Website, ERP/POS/SIAKAD & Automasi AI & Chatbot Abinest",
       inLanguage: "id-ID",
       about: { "@id": ORGANIZATION_ID },
     },
@@ -108,19 +109,19 @@ const PACKAGES = [
   },
   {
     code: "03",
-    name: "Automasi WhatsApp Resmi & AI",
+    name: "Automasi AI & Chatbot",
     price: "Mulai Rp1,5 juta",
     timeline: "1–4 minggu",
     summary:
-      "Asisten CS & order WhatsApp 24 jam lewat jalur resmi Meta serta pembaca foto/PDF faktur otomatis (OCR).",
+      "Chatbot AI CS & order 24 jam (WhatsApp resmi & website), alur kerja otomatis, serta pembaca foto/PDF faktur (OCR).",
     features: [
-      "Menggunakan WhatsApp Business Cloud API resmi (anti-blokir)",
+      "Mendukung chatbot website & WhatsApp Business Cloud API resmi",
       "Terhubung ke data stok & harga asli (anti-halusinasi)",
       "Admin bisa ambil alih percakapan kapan saja dalam 1 klik",
       "Tanpa biaya sewa aplikasi bulanan ke Abinest",
     ],
     href: "/jasa-automasi-whatsapp",
-    cta: "Detail Automasi WA & AI",
+    cta: "Detail Automasi AI & Chatbot",
   },
 ];
 
@@ -150,8 +151,8 @@ export default function HargaPage() {
               </h1>
               <p className="text-[17.5px] sm:text-[19px] leading-[1.6] text-[#4B5563]">
                 Di <strong>Abinest (abinest.id)</strong>, biaya pembuatan website
-                bisnis mulai dari <strong>Rp1,5 juta</strong>, automasi WhatsApp
-                resmi mulai <strong>Rp1,5 juta</strong>, dan aplikasi operasional
+                bisnis mulai dari <strong>Rp1,5 juta</strong>, automasi AI &amp;
+                chatbot mulai <strong>Rp1,5 juta</strong>, dan aplikasi operasional
                 kustom (ERP, WMS, POS, SIAKAD) mulai <strong>Rp4 juta</strong>{" "}
                 dengan pembayaran bertahap serta pilihan skema{" "}
                 <strong>Beli Putus (Rp0/user selamanya)</strong> atau{" "}
@@ -219,7 +220,7 @@ export default function HargaPage() {
                   { label: "ERP & WMS Gudang", href: "/jasa-pembuatan-sistem-erp" },
                   { label: "Aplikasi Kasir POS", href: "/jasa-pembuatan-aplikasi-kasir-pos" },
                   { label: "SIAKAD & Ujian CBT", href: "/jasa-pembuatan-siakad-sekolah" },
-                  { label: "Automasi WA & OCR", href: "/jasa-automasi-whatsapp" },
+                  { label: "Automasi AI & Chatbot", href: "/jasa-automasi-whatsapp" },
                 ].map((item) => (
                   <Link
                     key={item.href}

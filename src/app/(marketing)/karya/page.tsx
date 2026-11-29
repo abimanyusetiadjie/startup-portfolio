@@ -15,7 +15,7 @@ import {
 export const metadata: Metadata = {
   title: "Portofolio & 17 Studi Kasus Website, ERP, POS, SIAKAD & AI",
   description:
-    "Jelajahi 17 studi kasus nyata Abinest (abinest.id): website brand & korporat, e-commerce, sistem gudang WMS, kasir POS, properti, SIAKAD sekolah, CRM, hingga automasi WhatsApp AI.",
+    "Jelajahi 17 studi kasus nyata Abinest (abinest.id): website brand & korporat, e-commerce, sistem gudang WMS, kasir POS, properti, SIAKAD sekolah, CRM, hingga automasi AI & chatbot.",
   alternates: { canonical: "/karya" },
   openGraph: {
     type: "website",

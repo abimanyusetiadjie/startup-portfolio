@@ -40,7 +40,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     question:
       "Berapa lama pengerjaannya sampai website atau sistem siap dipakai?",
     answer:
-      "Website bisnis umumnya siap dalam 7–14 hari kerja, sedangkan sistem operasional (ERP, POS, atau SIAKAD) dan automasi WhatsApp berkisar 2–6 minggu tergantung banyaknya fitur—dengan jadwal tahapan yang jelas sejak awal.",
+      "Website bisnis umumnya siap dalam 7–14 hari kerja, sedangkan sistem operasional (ERP, POS, atau SIAKAD) dan automasi AI & chatbot berkisar 2–6 minggu tergantung banyaknya fitur—dengan jadwal tahapan yang jelas sejak awal.",
     highlight: "Estimasi Jelas 7–14 Hari",
   },
   {

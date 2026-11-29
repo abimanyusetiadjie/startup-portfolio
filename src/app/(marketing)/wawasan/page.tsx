@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     siteName: "Abinest",
     title: "Wawasan & Panduan Bisnis Digital | Abinest",
     description:
-      "Panduan transparan berbasis praktik lapangan mengenai biaya website, sistem ERP/POS/SIAKAD beli putus, dan automasi WhatsApp resmi.",
+      "Panduan transparan berbasis praktik lapangan mengenai biaya website, sistem ERP/POS/SIAKAD beli putus, dan automasi AI & chatbot bisnis.",
     images: [DEFAULT_OG_IMAGE],
   },
 };

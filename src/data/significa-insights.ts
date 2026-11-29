@@ -221,7 +221,7 @@ export const SIGNIFICA_INSIGHTS: InsightArticle[] = [
     takeaway:
       "Otomasi WhatsApp yang profesional wajib berjalan di atas API resmi Meta dan membaca data stok asli agar jawaban cepat, akurat, serta aman bagi nomor bisnis Anda.",
     relatedServiceHref: "/jasa-automasi-whatsapp",
-    relatedServiceLabel: "Pelajari layanan Automasi AI & WhatsApp",
+    relatedServiceLabel: "Pelajari layanan Automasi AI & Chatbot",
   },
   {
     slug: "cara-memilih-aplikasi-kasir-pos-tanpa-biaya-bulanan",

@@ -10,12 +10,13 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Live Demo Interaktif ERP, SIAKAD CBT & Automasi AI WhatsApp",
+  title: "Live Demo Interaktif ERP, SIAKAD CBT & Automasi AI & Chatbot",
   description:
-    "Coba langsung simulasi interaktif Sistem ERP Multi-Gudang, SIAKAD & Ujian CBT Anti-Down, serta Bot WhatsApp AI Resmi & Scan Faktur OCR milik Abinest tanpa perlu login.",
+    "Coba langsung simulasi interaktif Sistem ERP Multi-Gudang, SIAKAD & Ujian CBT Anti-Down, serta Automasi AI & Chatbot (WhatsApp resmi & Scan Faktur OCR) milik Abinest tanpa perlu login.",
   keywords: [
     "demo sistem erp gudang",
     "demo aplikasi sekolah siakad cbt",
+    "demo automasi ai dan chatbot",
     "demo chatbot whatsapp ai",
     "simulasi software stok barang",
     "abinest live demo",
@@ -28,9 +29,9 @@ export const metadata: Metadata = {
     locale: "id_ID",
     url: `${SITE_URL}/demo`,
     siteName: "Abinest",
-    title: "Live Demo Interaktif ERP, SIAKAD & WhatsApp AI | Abinest",
+    title: "Live Demo Interaktif ERP, SIAKAD & Automasi AI & Chatbot | Abinest",
     description:
-      "Simulasi interaktif langsung di browser untuk sistem ERP gudang, SIAKAD/CBT, dan asisten WhatsApp AI + OCR faktur.",
+      "Simulasi interaktif langsung di browser untuk sistem ERP gudang, SIAKAD/CBT, dan Automasi AI & Chatbot + OCR faktur.",
     images: [DEFAULT_OG_IMAGE],
   },
 };

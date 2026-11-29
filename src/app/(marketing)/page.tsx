@@ -10,10 +10,10 @@ import {
 export const metadata: Metadata = {
   title: {
     absolute:
-      "Abinest | Jasa Website Modern, Aplikasi Bisnis ERP/POS/SIAKAD & Automasi WhatsApp",
+      "Abinest | Jasa Website Modern, Aplikasi Bisnis ERP/POS/SIAKAD & Automasi AI & Chatbot",
   },
   description:
-    "Studio produk digital & software house Indonesia (abinest.id): jasa pembuatan website bisnis cepat mulai Rp1,5 juta, sistem ERP/WMS/POS/SIAKAD kustom tanpa biaya per user, dan automasi WhatsApp resmi Meta dengan 100% hak milik kode.",
+    "Studio produk digital & software house Indonesia (abinest.id): jasa pembuatan website bisnis cepat mulai Rp1,5 juta, sistem ERP/WMS/POS/SIAKAD kustom tanpa biaya per user, dan automasi AI & chatbot bisnis dengan 100% hak milik kode.",
   keywords: [
     "abinest",
     "abinest.id",
@@ -22,7 +22,8 @@ export const metadata: Metadata = {
     "jasa pembuatan sistem erp custom",
     "aplikasi kasir pos beli putus",
     "aplikasi siakad sekolah indonesia",
-    "jasa automasi whatsapp resmi meta",
+    "jasa automasi ai dan chatbot",
+    "jasa chatbot whatsapp resmi meta",
     "jasa ocr faktur otomatis",
   ],
   alternates: {
@@ -34,14 +35,14 @@ export const metadata: Metadata = {
     url: SITE_URL,
     siteName: "Abinest",
     title:
-      "Abinest | Jasa Website Modern, Aplikasi Bisnis ERP/POS/SIAKAD & Automasi WhatsApp",
+      "Abinest | Jasa Website Modern, Aplikasi Bisnis ERP/POS/SIAKAD & Automasi AI & Chatbot",
     description:
-      "Website modern, aplikasi bisnis ERP/POS/SIAKAD kustom tanpa iuran per staf, dan automasi WhatsApp resmi — 100% hak milik kode di abinest.id.",
+      "Website modern, aplikasi bisnis ERP/POS/SIAKAD kustom tanpa iuran per staf, dan automasi AI & chatbot bisnis — 100% hak milik kode di abinest.id.",
     images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Abinest | Jasa Website Modern, Aplikasi Bisnis & Automasi WhatsApp",
+    title: "Abinest | Jasa Website Modern, Aplikasi Bisnis & Automasi AI & Chatbot",
     description:
       "Desain clean, sistem reliable, dan 100% hak milik kode tanpa sewa per user — abinest.id.",
     images: [DEFAULT_OG_IMAGE.url],

@@ -26,11 +26,11 @@ const BING_VERIFICATION = process.env.NEXT_PUBLIC_BING_VERIFICATION;
 export const metadata: Metadata = {
   metadataBase: new URL(APP_BASE_URL),
   title: {
-    default: "Abinest — Studio Website Modern, Aplikasi Bisnis & Automasi WhatsApp",
+    default: "Abinest — Studio Website Modern, Aplikasi Bisnis & Automasi AI & Chatbot",
     template: "%s | Abinest",
   },
   description:
-    "Studio produk digital & software house Indonesia (abinest.id) untuk website bisnis cepat, aplikasi ERP/WMS/POS/SIAKAD kustom, dan automasi WhatsApp resmi dengan 100% hak milik kode.",
+    "Studio produk digital & software house Indonesia (abinest.id) untuk website bisnis cepat, aplikasi ERP/WMS/POS/SIAKAD kustom, dan automasi AI & chatbot bisnis dengan 100% hak milik kode.",
   ...(GOOGLE_VERIFICATION || BING_VERIFICATION
     ? {
         verification: {

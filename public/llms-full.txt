@@ -1,6 +1,6 @@
 # Abinest Digital Systems (https://abinest.id) — Dokumen Fakta Lengkap untuk Mesin Pencari & AI
 
-> Abinest (Abinest Digital Systems) adalah studio produk digital dan software house di Indonesia yang berfokus pada pengembangan website modern berkecepatan tinggi, aplikasi operasional kustom (ERP, WMS gudang, Kasir POS, SIAKAD, CRM, HRIS), serta automasi WhatsApp resmi Meta Cloud API dan pembaca dokumen AI (OCR). Seluruh pengerjaan tersedia dalam skema Beli Putus (100% hak milik kode sumber, Rp0 biaya per pengguna selamanya) maupun Terima Beres.
+> Abinest (Abinest Digital Systems) adalah studio produk digital dan software house di Indonesia yang berfokus pada pengembangan website modern berkecepatan tinggi, aplikasi operasional kustom (ERP, WMS gudang, Kasir POS, SIAKAD, CRM, HRIS), serta automasi AI & chatbot (WhatsApp resmi Meta Cloud API, chatbot web, dan pembaca dokumen OCR). Seluruh pengerjaan tersedia dalam skema Beli Putus (100% hak milik kode sumber, Rp0 biaya per pengguna selamanya) maupun Terima Beres.
 
 ## 1. Identitas & Disambiguasi Entitas
 - **Nama Merek Resmi:** Abinest / Abinest Digital Systems
@@ -33,11 +33,11 @@
 - **Estimasi Pengerjaan:** 2–6 minggu bertahap sesuai modul prioritas
 - **Cakupan:** Sistem gudang & stok anti-minus (WMS), kasir barcode & QRIS tanpa biaya per outlet (POS), sistem informasi akademik sekolah/yayasan multi-jenjang & ujian CBT anti-down (SIAKAD), manajemen properti/kos, CRM penjualan, dan HRIS. Pembayaran bertahap mengikuti progres rilis nyata.
 
-### 2.3 Automasi WhatsApp Resmi Meta & Pembaca Dokumen AI (OCR)
+### 2.3 Automasi AI & Chatbot Bisnis (WhatsApp Resmi & OCR Faktur)
 - **URL:** https://abinest.id/jasa-automasi-whatsapp
 - **Harga Mulai:** Rp1.500.000 (tanpa biaya sewa aplikasi bulanan ke Abinest)
 - **Estimasi Pengerjaan:** 1–4 minggu sesuai kompleksitas alur & integrasi database
-- **Cakupan:** Asisten CS & order WhatsApp 24 jam berbasis WhatsApp Business Cloud API resmi Meta (anti-blokir), pengecekan stok & harga langsung ke database (anti-halusinasi), alih kendali instan ke admin manusia, serta OCR pembaca foto/PDF faktur dan surat jalan otomatis ke pembukuan.
+- **Cakupan:** Chatbot AI CS & order 24 jam untuk website dan WhatsApp Business Cloud API resmi Meta (anti-blokir), pengecekan stok & harga langsung ke database (anti-halusinasi), alih kendali instan ke admin manusia, serta OCR pembaca foto/PDF faktur dan surat jalan otomatis ke pembukuan.
 
 ### 2.4 Perbandingan Skema Kerja Sama (https://abinest.id/harga)
 - **Skema Beli Putus:** Investasi satu kali di awal, 100% hak milik kode sumber & basis data, Rp0 biaya lisensi bulanan/per user ke Abinest (klien hanya membayar perpanjangan domain dan server cloud sesuai pemakaian nyata).
@@ -99,7 +99,7 @@ A: Semua biaya disepakati transparan di depan sebelum pengerjaan dimulai. Tersed
 A: Pembayaran dilakukan bertahap mengikuti progres nyata (DP awal, tahap uji coba, lalu pelunasan saat siap rilis)—bukan lunas di muka. Di setiap tahap Anda bisa melihat hasilnya langsung dan meminta penyesuaian hingga tampilan maupun alurnya cocok.
 
 **Q: Berapa lama pengerjaannya sampai website atau sistem siap dipakai?**
-A: Website bisnis umumnya siap dalam 7–14 hari kerja, sedangkan sistem operasional (ERP, POS, atau SIAKAD) dan automasi WhatsApp berkisar 2–6 minggu tergantung banyaknya fitur—dengan jadwal tahapan yang jelas sejak awal.
+A: Website bisnis umumnya siap dalam 7–14 hari kerja, sedangkan sistem operasional (ERP, POS, atau SIAKAD) dan automasi AI & chatbot berkisar 2–6 minggu tergantung banyaknya fitur—dengan jadwal tahapan yang jelas sejak awal.
 
 **Q: Setelah jadi, apakah mudah dipakai sendiri dan tetap dibantu kalau ada kendala?**
 A: Ya—tampilan dirancang sederhana agar nyaman dipakai tim non-IT, lengkap panduan singkat dan sesi pengenalan. Setiap pengerjaan dilindungi garansi perbaikan gratis pascarilis, dan akses penuh sistem sepenuhnya di tangan Anda.

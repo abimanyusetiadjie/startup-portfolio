@@ -16,7 +16,7 @@ import {
 export const metadata: Metadata = {
   title: "Tentang Abinest — Studio Website, Aplikasi Bisnis & Automasi Indonesia",
   description:
-    "Kenali Abinest Digital Systems (abinest.id): studio produk digital & software house Indonesia yang merancang website modern, ERP/POS/SIAKAD kustom, dan automasi WhatsApp resmi dengan 100% hak milik kode.",
+    "Kenali Abinest Digital Systems (abinest.id): studio produk digital & software house Indonesia yang merancang website modern, ERP/POS/SIAKAD kustom, dan automasi AI & chatbot bisnis dengan 100% hak milik kode.",
   alternates: { canonical: "/tentang" },
   openGraph: {
     type: "website",
@@ -137,7 +137,7 @@ export default function TentangPage() {
                     ["Pendiri & Arsitek Utama", "Abimanyu Setiadjie"],
                     [
                       "Fokus Utama",
-                      "Website Bisnis Cepat, Sistem ERP/WMS/POS/SIAKAD Kustom, Automasi WhatsApp Resmi Meta & OCR Faktur",
+                      "Website Bisnis Cepat, Sistem ERP/WMS/POS/SIAKAD Kustom, Automasi AI & Chatbot (WhatsApp Resmi & OCR Faktur)",
                     ],
                     [
                       "Skema Kepemilikan",

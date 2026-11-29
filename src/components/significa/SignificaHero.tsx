@@ -87,9 +87,9 @@ const CAPABILITIES = [
   },
   {
     id: "ai-wa",
-    title: "Automasi WhatsApp & AI",
-    desc: "Asisten katalog WhatsApp 24/7 lewat jalur resmi, hitung ongkir otomatis, dan pembacaan dokumen faktur OCR.",
-    meta: "Mulai Rp1,5 juta · Jalur Resmi WhatsApp",
+    title: "Automasi AI & Chatbot",
+    desc: "Chatbot AI 24/7 untuk WhatsApp resmi & website, hitung ongkir otomatis, dan pembacaan dokumen faktur OCR.",
+    meta: "Mulai Rp1,5 juta · Multi-Kanal & Jalur Resmi",
     href: "/jasa-automasi-whatsapp",
   },
   {

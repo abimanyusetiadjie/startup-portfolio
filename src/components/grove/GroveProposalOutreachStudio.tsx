@@ -128,16 +128,16 @@ const PRESETS: ProposalPreset[] = [
   },
   {
     id: "ai-whatsapp",
-    label: "4. Automasi AI & Bot WhatsApp Resmi",
+    label: "4. Automasi AI & Chatbot Bisnis",
     badge: "Mulai Rp1.500.000",
     scheme: "beli-putus",
     timeline: "7 – 14 Hari Kerja",
     warrantyNote:
-      "Terhubung dengan jalur WhatsApp resmi & alur kerja otomatis. Seluruh prompt dan alur kerja 100% milik klien.",
+      "Terhubung dengan chatbot web, jalur WhatsApp resmi & alur kerja otomatis. Seluruh prompt dan alur kerja 100% milik klien.",
     items: [
       {
         id: "a1",
-        name: "AI Sales & Customer Service Agent WhatsApp 24/7",
+        name: "Chatbot AI Sales & Customer Service 24/7 (WhatsApp & Web)",
         spec: "Balas chat pelanggan otomatis terhubung katalog & stok real-time",
         price: 750000,
       },
