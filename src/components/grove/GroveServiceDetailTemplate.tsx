@@ -207,9 +207,9 @@ export function GroveServiceDetailTemplate({
                 <div className="flex items-start gap-3">
                   <FileCode2 className="w-4 h-4 text-[#FFD124] shrink-0 mt-0.5" />
                   <div>
-                    <div className="font-medium text-white">Hak milik 100%</div>
+                    <div className="font-medium text-white">Siap pakai · Rp0/staf</div>
                     <div className="text-[13px] text-white/70">
-                      Kode sumber &amp; database penuh milik Anda tanpa iuran per staf.
+                      Domain &amp; data bisnis 100% milik Anda tanpa biaya sewa per staf.
                     </div>
                   </div>
                 </div>

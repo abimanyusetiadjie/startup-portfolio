@@ -39,7 +39,7 @@ const PRICING_FAQS = [
   {
     question: "Apakah ada biaya bulanan ke Abinest setelah sistem selesai?",
     answer:
-      "Pada skema Beli Putus, biaya bulanan ke Abinest adalah Rp0 selamanya dan kode sumber 100% milik Anda. Di luar itu hanya ada biaya perpanjangan domain atau server cloud sesuai pemakaian aktual atas nama Anda sendiri.",
+      "Pada skema Beli Putus, biaya lisensi bulanan ke Abinest adalah Rp0 selamanya tanpa batasan jumlah staf. Di luar itu hanya ada biaya perpanjangan domain atau server cloud sesuai pemakaian aktual atas nama Anda sendiri. Domain dan data bisnis 100% milik klien, sedangkan penyerahan penuh source code tersedia pada paket pengembangan kustom sesuai kesepakatan kontrak proyek.",
   },
   {
     question: "Bagaimana sistem pembayarannya agar aman bagi klien?",
@@ -84,7 +84,7 @@ const PACKAGES = [
       "Desain clean kustom (mobile-first, bukan template berat)",
       "Fondasi SEO Google, Schema JSON-LD & kecepatan buka tinggi",
       "Tombol konversi WhatsApp & analitik klik terukur",
-      "100% hak milik kode sumber & domain atas nama Anda",
+      "Kendali penuh domain & data bisnis atas nama Anda",
     ],
     href: "/jasa-pembuatan-website-jakarta",
     cta: "Detail Website Bisnis",
@@ -100,7 +100,7 @@ const PACKAGES = [
       "Rp0 biaya tambahan per staf, kasir, cabang, atau siswa",
       "Bisa mulai dari modul terpenting (stok, kasir, atau akademik)",
       "Akses multi-peran & ekspor laporan PDF/Excel otomatis",
-      "100% hak milik source code & kendali penuh basis data",
+      "Kendali penuh data & opsi handover source code di paket kustom",
     ],
     href: "/jasa-pembuatan-sistem-erp",
     cta: "Detail ERP, POS & SIAKAD",
@@ -290,13 +290,13 @@ export default function HargaPage() {
                     </tr>
                     <tr>
                       <td className="py-4 px-5 font-medium text-[#111111]">
-                        Hak Milik Kode &amp; Kustomisasi SOP
+                        Kendali Aset, Data &amp; Kustomisasi SOP
                       </td>
                       <td className="py-4 px-5">
-                        Tidak dimiliki · Alur mengikuti template vendor
+                        Terikat platform · Alur mengikuti template vendor
                       </td>
                       <td className="py-4 px-5 font-medium text-[#111111]">
-                        100% Hak Milik Klien · Mengikuti SOP bisnis penuh
+                        Domain &amp; data 100% milik klien · Mengikuti SOP bisnis penuh
                       </td>
                     </tr>
                   </tbody>
@@ -313,8 +313,8 @@ export default function HargaPage() {
                   <span>Konsultasi Estimasi via WhatsApp</span>
                   <ArrowRight className="w-4 h-4 ml-1.5" />
                 </a>
-                <Link href="/demo" className="clay-pill-outline">
-                  Coba Live Demo Interaktif
+                <Link href="/karya" className="clay-pill-outline">
+                  Lihat Portofolio Proyek
                 </Link>
               </div>
             </div>

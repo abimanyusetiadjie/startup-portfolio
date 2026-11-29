@@ -7,7 +7,7 @@ import { SignificaFooter } from "@/components/significa/SignificaFooter";
 export const metadata: Metadata = {
   title: "Syarat & Ketentuan Layanan",
   description:
-    "Ketentuan resmi pengembangan website, sistem ERP/SIAKAD/POS, dan automasi AI/ML di Abinest Digital Systems mengenai skema Beli Putus, Terima Beres, garansi, dan kepemilikan kode.",
+    "Ketentuan resmi pengembangan website, sistem ERP/SIAKAD/POS, dan automasi AI & chatbot di Abinest Digital Systems mengenai skema Beli Putus, Terima Beres, garansi, serta kepemilikan domain, data, dan source code.",
   alternates: {
     canonical: "/syarat-ketentuan",
   },
@@ -22,9 +22,10 @@ const TERMS = [
     ],
   },
   {
-    title: "2. Skema Beli Putus vs. Terima Beres",
+    title: "2. Skema Beli Putus, Terima Beres & Hak Aset",
     body: [
-      "Pada skema Beli Putus, setelah seluruh termin pelunasan diselesaikan, 100% kode program (source code), aset antarmuka, dan struktur basis data menjadi hak milik penuh klien tanpa biaya langganan berulang maupun biaya lisensi per pengguna dari pihak Abinest.",
+      "Pada skema Beli Putus, setelah seluruh termin pelunasan diselesaikan, sistem siap digunakan tanpa biaya langganan berulang maupun biaya lisensi per pengguna dari pihak Abinest. Nama domain serta seluruh data operasional dan konten bisnis adalah 100% milik klien.",
+      "Penyerahan penuh kode sumber (source code) dan struktur basis data tersedia pada paket pengembangan kustom/enterprise sesuai kesepakatan tertulis dalam kontrak proyek (SPK), sedangkan komponen pustaka atau kerangka kerja internal Abinest tetap tunduk pada lisensi penggunaan yang disepakati.",
       "Pada skema Terima Beres (layanan terkelola), biaya bulanan mencakup pemeliharaan server cloud, pemantauan uptime, backup rutin, serta penyesuaian teknis sesuai paket yang disepakati pada kontrak layanan.",
     ],
   },
@@ -68,7 +69,7 @@ export default function SyaratKetentuanPage() {
               Syarat &amp; ketentuan.
             </h1>
             <p className="text-[15.5px] text-[#6F6F71] leading-relaxed">
-              Transparansi kepemilikan kode, skema kerja sama, dan garansi pascarilis untuk klien Abinest Digital Systems.
+              Transparansi skema kerja sama, kepemilikan domain &amp; data, opsi handover source code, serta garansi pascarilis untuk klien Abinest Digital Systems.
             </p>
           </div>
 

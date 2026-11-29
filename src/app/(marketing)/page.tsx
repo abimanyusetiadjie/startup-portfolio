@@ -13,7 +13,7 @@ export const metadata: Metadata = {
       "Abinest | Jasa Website Modern, Aplikasi Bisnis ERP/POS/SIAKAD & Automasi AI & Chatbot",
   },
   description:
-    "Studio produk digital & software house Indonesia (abinest.id): jasa pembuatan website bisnis cepat mulai Rp1,5 juta, sistem ERP/WMS/POS/SIAKAD kustom tanpa biaya per user, dan automasi AI & chatbot bisnis dengan 100% hak milik kode.",
+    "Studio produk digital & software house Indonesia (abinest.id): jasa pembuatan website bisnis cepat mulai Rp1,5 juta, sistem ERP/WMS/POS/SIAKAD kustom tanpa biaya per user, dan automasi AI & chatbot siap pakai untuk bisnis Anda.",
   keywords: [
     "abinest",
     "abinest.id",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title:
       "Abinest | Jasa Website Modern, Aplikasi Bisnis ERP/POS/SIAKAD & Automasi AI & Chatbot",
     description:
-      "Website modern mulai Rp1,5 jt, aplikasi bisnis ERP/POS/SIAKAD kustom tanpa iuran per staf, dan automasi AI & chatbot — 100% hak milik kode di abinest.id.",
+      "Website modern mulai Rp1,5 jt, aplikasi bisnis ERP/POS/SIAKAD kustom tanpa iuran per staf, dan automasi AI & chatbot siap pakai di abinest.id.",
     path: "/",
     image: OG_IMAGES.home,
   }),

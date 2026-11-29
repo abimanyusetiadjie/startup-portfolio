@@ -23,16 +23,16 @@ const WEBAPP_FAQS = [
       "Ya. Setiap aplikasi dirancang responsif dan dapat dipasangkan sebagai Progressive Web App (PWA) sehingga tim lapangan maupun pimpinan bisa langsung memantau laporan, memindai barcode, atau menyetujui transaksi dari ponsel tanpa instalasi rumit di App Store/Play Store.",
   },
   {
-    question: "Bagaimana hak cipta source code jika kami membangun produk SaaS atau aplikasi internal?",
+    question: "Bagaimana ketentuan kepemilikan data & source code jika kami membangun produk SaaS atau aplikasi internal?",
     answer:
-      "Pada skema Beli Putus, 100% hak milik kode sumber, desain antarmuka, dan database diserahkan penuh ke perusahaan Anda—bebas dikembangkan tim internal di masa depan tanpa ketergantungan vendor (zero vendor lock-in).",
+      "Domain, desain khusus proyek, dan seluruh data operasional 100% milik perusahaan Anda tanpa biaya sewa per pengguna. Untuk paket pengembangan kustom atau produk SaaS/enterprise, opsi penyerahan penuh source code tersedia sesuai kesepakatan tertulis dalam kontrak proyek (SPK).",
   },
 ];
 
 export const metadata: Metadata = {
   title: "Jasa Pembuatan Aplikasi Web Custom, Dashboard Bisnis & SaaS Indonesia",
   description:
-    "Jasa pembuatan aplikasi web custom (Custom Web App), dashboard operasional, CRM, HRIS, portal klien, dan produk SaaS di Indonesia mulai Rp4 juta. 100% hak milik source code tanpa biaya per user.",
+    "Jasa pembuatan aplikasi web custom (Custom Web App), dashboard operasional, CRM, HRIS, portal klien, dan produk SaaS di Indonesia mulai Rp4 juta. Siap pakai tanpa biaya sewa per user.",
   keywords: [
     "jasa pembuatan aplikasi web custom",
     "jasa pembuatan aplikasi bisnis indonesia",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   ...buildSocialMetadata({
     title: "Jasa Pembuatan Aplikasi Web Custom, Dashboard & SaaS | Abinest",
     description:
-      "Software house spesialis aplikasi web custom: CRM, HRIS, manajemen properti, logistik, portal pelanggan, dan produk SaaS dengan 100% hak milik source code.",
+      "Software house spesialis aplikasi web custom: CRM, HRIS, manajemen properti, logistik, portal pelanggan, dan produk SaaS siap pakai tanpa biaya sewa per staf.",
     path: CANONICAL_PATH,
     image: OG_IMAGES.erpPos,
   }),
@@ -59,17 +59,17 @@ const serviceData: ServiceDetailData = {
   title:
     "Jasa Pembuatan Aplikasi Web Custom yang Mengikuti Alur Kerja Bisnis Anda 100%",
   subtitle:
-    "Saat software jadi di pasaran terlalu kaku dan spreadsheet mulai kewalahan menampung transaksi tim, aplikasi web custom memberi Anda kendali penuh. Mulai dari dashboard operasional, CRM, HRIS, manajemen properti, hingga produk SaaS siap jual—dibangun rapi dengan hak milik kode penuh.",
+    "Saat software jadi di pasaran terlalu kaku dan spreadsheet mulai kewalahan menampung transaksi tim, aplikasi web custom memberi Anda kendali penuh. Mulai dari dashboard operasional, CRM, HRIS, manajemen properti, hingga produk SaaS siap jual—dirancang cepat, tangguh, dan bebas biaya sewa per staf.",
   heroMetrics: [
     { value: "Mulai Rp4 jt", label: "Pengembangan bertahap mulai dari modul inti" },
-    { value: "Zero Lock-In", label: "100% hak milik source code & basis data" },
+    { value: "Rp0 / Staf", label: "Tanpa biaya langganan per pengguna selamanya" },
     { value: "Web & HP", label: "Nyaman diakses dari komputer kantor maupun ponsel" },
   ],
   startingPrice: "Mulai Rp4 juta",
   priceNote:
     "Nilai investasi menyesuaikan jumlah modul dan kompleksitas alur; pembayaran bertahap 3 termin mengikuti hasil uji coba nyata di server staging.",
   timeline: "MVP / modul inti siap dalam 2–6 minggu bertahap",
-  warranty: "Garansi bug-fix pascarilis + dokumentasi serah terima kode",
+  warranty: "Garansi bug-fix pascarilis + dokumentasi serah terima sistem",
   waMessage:
     "Halo Tim Abinest, saya ingin berkonsultasi mengenai Jasa Pembuatan Aplikasi Web Custom / Dashboard / SaaS untuk kebutuhan bisnis kami.",
   serviceNameForAnalytics: "Aplikasi Web Custom & SaaS",
@@ -135,9 +135,9 @@ const serviceData: ServiceDetailData = {
         "Setiap minggu Anda menerima tautan uji coba langsung untuk memeriksa progres nyata—bukan sekadar laporan teks hingga tenggat waktu tiba.",
     },
     {
-      title: "Perlindungan Kerahasiaan Bisnis (NDA) & Kepemilikan Penuh",
+      title: "Perlindungan Kerahasiaan Bisnis (NDA) & Kendali Penuh Aset",
       description:
-        "Seluruh ide produk, data operasional, dan kode sumber terlindungi perjanjian kerahasiaan serta 100% diserahkan kepada perusahaan Anda.",
+        "Seluruh ide produk, domain, dan data operasional terlindungi perjanjian kerahasiaan serta sepenuhnya menjadi milik perusahaan Anda—dengan opsi penyerahan source code pada paket kustom sesuai kontrak.",
     },
   ],
   idealFor: [

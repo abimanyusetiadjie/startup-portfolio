@@ -117,7 +117,7 @@ export function SignificaShowreelModal({
                     <ul className="space-y-2 text-[13.5px] text-white/85">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-[#FFD124]" />
-                        <span>100% hak milik kode program &amp; domain</span>
+                        <span>Kendali penuh domain &amp; bebas sewa bulanan</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-[#FFD124]" />

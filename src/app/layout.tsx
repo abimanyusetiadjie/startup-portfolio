@@ -31,11 +31,11 @@ export const metadata: Metadata = {
     template: "%s | Abinest",
   },
   description:
-    "Studio produk digital & software house Indonesia (abinest.id) untuk website bisnis cepat, aplikasi ERP/WMS/POS/SIAKAD kustom, dan automasi AI & chatbot bisnis dengan 100% hak milik kode.",
+    "Studio produk digital & software house Indonesia (abinest.id) untuk website bisnis cepat, aplikasi ERP/WMS/POS/SIAKAD kustom, dan automasi AI & chatbot siap pakai tanpa biaya sewa per staf.",
   ...buildSocialMetadata({
     title: "Abinest — Studio Website Modern, Aplikasi Bisnis & Automasi AI & Chatbot",
     description:
-      "Website bisnis cepat mulai Rp1,5 jt, sistem ERP/POS/SIAKAD kustom Rp0/staf, dan automasi AI & chatbot bisnis — 100% hak milik kode di abinest.id.",
+      "Website bisnis cepat mulai Rp1,5 jt, sistem ERP/POS/SIAKAD kustom Rp0/staf, dan automasi AI & chatbot siap pakai di abinest.id.",
     path: "/",
     image: OG_IMAGES.home,
   }),

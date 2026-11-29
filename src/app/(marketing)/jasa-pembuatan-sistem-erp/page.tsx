@@ -44,7 +44,7 @@ const serviceData: ServiceDetailData = {
     "Hentikan ketergantungan pada file Excel yang rawan selisih dan software sewa yang membatasi jumlah staf. Kami merancang aplikasi operasional yang mengikuti SOP bisnis atau sekolah Anda secara presisi.",
   heroMetrics: [
     { value: "Rp0", label: "Biaya tambahan per staf, kasir, atau siswa" },
-    { value: "100%", label: "Hak milik source code & seluruh basis data" },
+    { value: "100%", label: "Kendali penuh data bisnis & alur SOP Anda" },
     { value: "99,9%", label: "Stabilitas akses tinggi untuk operasional harian" },
   ],
   startingPrice: "Mulai Rp4 juta",
@@ -132,7 +132,7 @@ const serviceData: ServiceDetailData = {
     {
       question: "Apakah sistem ERP, POS, atau SIAKAD Abinest dikenakan biaya per user?",
       answer:
-        "Tidak. Dengan skema Beli Putus mulai Rp4 juta, biaya lisensi per staf, kasir, cabang, atau siswa adalah Rp0 selamanya dan 100% kode sumber menjadi hak milik bisnis Anda.",
+        "Tidak. Dengan skema Beli Putus mulai Rp4 juta, biaya lisensi per staf, kasir, cabang, atau siswa adalah Rp0 selamanya. Seluruh data operasional 100% milik bisnis Anda, dengan opsi handover source code tersedia pada paket pengembangan kustom sesuai kontrak.",
     },
     {
       question: "Apakah bisa mulai dari modul stok atau kasir dulu?",
@@ -159,7 +159,7 @@ const jsonLd = buildServicePageJsonLd({
     {
       question: "Apakah sistem ERP, POS, atau SIAKAD Abinest dikenakan biaya per user?",
       answer:
-        "Tidak. Dengan skema Beli Putus mulai Rp4 juta, biaya lisensi per staf, kasir, cabang, atau siswa adalah Rp0 selamanya dan 100% kode sumber menjadi hak milik bisnis Anda.",
+        "Tidak. Dengan skema Beli Putus mulai Rp4 juta, biaya lisensi per staf, kasir, cabang, atau siswa adalah Rp0 selamanya. Seluruh data operasional 100% milik bisnis Anda, dengan opsi handover source code tersedia pada paket pengembangan kustom sesuai kontrak.",
     },
     {
       question: "Apakah bisa mulai dari modul stok atau kasir dulu?",

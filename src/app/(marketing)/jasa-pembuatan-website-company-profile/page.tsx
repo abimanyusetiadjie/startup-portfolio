@@ -15,7 +15,7 @@ const COMPANY_PROFILE_FAQS = [
   {
     question: "Berapa biaya jasa pembuatan website company profile di Abinest?",
     answer:
-      "Pembuatan website company profile modern di Abinest mulai Rp1,5 juta untuk skala UMKM/profesional, hingga Rp4–12 juta untuk website korporat multi-halaman, katalog produk, atau toko online custom—seluruhnya 100% hak milik kode dan domain atas nama perusahaan Anda.",
+      "Pembuatan website company profile modern di Abinest mulai Rp1,5 juta untuk skala UMKM/profesional, hingga Rp4–12 juta untuk website korporat multi-halaman, katalog produk, atau toko online custom—siap pakai tanpa biaya sewa bulanan ke Abinest, dengan domain 100% atas nama perusahaan Anda.",
   },
   {
     question: "Mengapa website custom Abinest lebih aman dari malware atau sisipan link spam?",
@@ -32,13 +32,13 @@ const COMPANY_PROFILE_FAQS = [
 export const metadata: Metadata = {
   title: "Jasa Pembuatan Website Company Profile & Toko Online Custom Indonesia",
   description:
-    "Jasa pembuatan website company profile perusahaan, katalog produk B2B, dan toko online custom seluruh Indonesia mulai Rp1,5 juta. Aman bebas celah plugin, cepat dibuka <1 detik, ramah SEO/GEO Google, 100% hak milik kode.",
+    "Jasa pembuatan website company profile perusahaan, katalog produk B2B, dan toko online custom seluruh Indonesia mulai Rp1,5 juta. Aman bebas celah plugin, cepat dibuka <1 detik, ramah SEO/GEO Google, siap pakai tanpa biaya sewa bulanan.",
   keywords: [
     "jasa pembuatan website company profile",
     "jasa pembuatan website perusahaan indonesia",
     "jasa website company profile cepat dan aman",
     "jasa pembuatan toko online custom",
-    "website perusahaan beli putus 100 hak milik",
+    "website perusahaan beli putus siap pakai",
   ],
   alternates: {
     canonical: CANONICAL_PATH,
@@ -63,7 +63,7 @@ const serviceData: ServiceDetailData = {
   heroMetrics: [
     { value: "Mulai Rp1,5 jt", label: "Transparan di awal · Skema Beli Putus" },
     { value: "Anti-Plugin", label: "Arsitektur bersih minim celah malware & spam" },
-    { value: "100%", label: "Hak milik penuh kode sumber & nama domain" },
+    { value: "100%", label: "Kendali penuh nama domain & data bisnis Anda" },
   ],
   startingPrice: "Mulai Rp1,5 juta",
   priceNote:
@@ -118,7 +118,7 @@ const serviceData: ServiceDetailData = {
       deliverables: [
         "Kode bersih tanpa ketergantungan puluhan plugin pihak ketiga",
         "SSL HTTPS aktif + header keamanan HSTS & proteksi anti-clickjacking",
-        "Kepemilikan penuh akun domain dan kode sumber di tangan perusahaan",
+        "Kepemilikan penuh akun domain & data konten di tangan perusahaan",
         "Siap dikembangkan menjadi portal klien, e-commerce, atau terhubung ke ERP",
       ],
     },

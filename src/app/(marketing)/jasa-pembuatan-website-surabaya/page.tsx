@@ -20,7 +20,7 @@ const SURABAYA_FAQS = [
   {
     question: "Berapa kisaran biaya pembuatan website perusahaan di Surabaya lewat Abinest?",
     answer:
-      "Pembuatan website bisnis modern mulai Rp1,5 juta untuk landing page atau profil UMKM, hingga Rp4–12 juta untuk website korporat B2B multi-halaman, katalog produk, atau portal dengan kalkulator estimasi—100% hak milik kode dan domain.",
+      "Pembuatan website bisnis modern mulai Rp1,5 juta untuk landing page atau profil UMKM, hingga Rp4–12 juta untuk website korporat B2B multi-halaman, katalog produk, atau portal dengan kalkulator estimasi—siap pakai tanpa biaya sewa bulanan dan domain 100% atas nama perusahaan Anda.",
   },
   {
     question: "Apakah website yang dibuat sudah dioptimalkan untuk pencarian lokal Google Surabaya & Jawa Timur?",
@@ -32,7 +32,7 @@ const SURABAYA_FAQS = [
 export const metadata: Metadata = {
   title: "Jasa Pembuatan Website Surabaya & Jawa Timur Cepat (Beli Putus)",
   description:
-    "Jasa pembuatan website perusahaan, katalog B2B industri, toko online, dan portal bisnis di Surabaya, Sidoarjo, Gresik & Jawa Timur mulai Rp1,5 juta. Cepat dibuka, ramah SEO lokal, 100% hak milik kode.",
+    "Jasa pembuatan website perusahaan, katalog B2B industri, toko online, dan portal bisnis di Surabaya, Sidoarjo, Gresik & Jawa Timur mulai Rp1,5 juta. Cepat dibuka, ramah SEO lokal, siap pakai tanpa biaya sewa bulanan.",
   keywords: [
     "jasa pembuatan website surabaya",
     "software house surabaya",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   ...buildSocialMetadata({
     title: "Jasa Pembuatan Website Surabaya & Jawa Timur | Abinest",
     description:
-      "Studio website & software bisnis untuk perusahaan, distributor, dan UMKM Surabaya–Sidoarjo–Gresik mulai Rp1,5 juta dengan 100% hak milik kode.",
+      "Studio website & software bisnis untuk perusahaan, distributor, dan UMKM Surabaya–Sidoarjo–Gresik mulai Rp1,5 juta — cepat, tangguh, dan siap pakai.",
     path: CANONICAL_PATH,
     image: OG_IMAGES.website,
   }),
@@ -63,7 +63,7 @@ const serviceData: ServiceDetailData = {
   heroMetrics: [
     { value: "Mulai Rp1,5 jt", label: "Transparan di depan · Skema Beli Putus" },
     { value: "7–14 Hari", label: "Estimasi pengerjaan siap rilis produksi" },
-    { value: "100%", label: "Hak milik kode sumber & domain penuh" },
+    { value: "100%", label: "Kendali penuh nama domain & data bisnis Anda" },
   ],
   startingPrice: "Mulai Rp1,5 juta",
   priceNote:

@@ -16,7 +16,7 @@ const SERVICE_OPTIONS = [
 ] as const;
 
 const SCHEME_OPTIONS = [
-  { id: "beli-putus", label: "Beli Putus (100% Hak Milik)" },
+  { id: "beli-putus", label: "Beli Putus (Rp0 Biaya per Staf)" },
   { id: "terima-beres", label: "Terima Beres (Bulanan)" },
 ] as const;
 
@@ -36,7 +36,7 @@ export function SignificaQuoteModal({
   const [selectedService, setSelectedService] = useState<string>(
     SERVICE_OPTIONS[0].label
   );
-  const [scheme, setScheme] = useState<string>("Beli Putus (100% Hak Milik)");
+  const [scheme, setScheme] = useState<string>("Beli Putus (Rp0 Biaya per Staf)");
   const [timeline, setTimeline] = useState<string>("Secepatnya (7–14 hari)");
   const [name, setName] = useState("");
   const [company, setCompany] = useState("");

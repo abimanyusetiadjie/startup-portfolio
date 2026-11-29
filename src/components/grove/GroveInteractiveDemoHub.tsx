@@ -1378,7 +1378,7 @@ export function GroveInteractiveDemoHub() {
                 Anda?
               </h3>
               <p className="text-[14.5px] text-[#D1D5DB] leading-relaxed">
-                Tersedia skema Beli Putus (100% hak milik kode, Rp0 biaya per
+                Tersedia skema Beli Putus (siap pakai, Rp0 biaya sewa per
                 staf) maupun Terima Beres dengan pembayaran bertahap yang aman.
               </p>
             </div>

@@ -63,7 +63,7 @@ const serviceData: ServiceDetailData = {
   heroMetrics: [
     { value: "Rp0", label: "Biaya tambahan per siswa, santri, atau guru selamanya" },
     { value: "Multi-Unit", label: "Mendukung 1 yayasan lintas jenjang (TK–SMK/Pesantren)" },
-    { value: "100%", label: "Hak milik kode sumber & data akademik institusi" },
+    { value: "100%", label: "Kendali penuh data akademik & keuangan institusi" },
   ],
   startingPrice: "Mulai Rp4 juta",
   priceNote:

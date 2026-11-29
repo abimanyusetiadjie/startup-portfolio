@@ -22,7 +22,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     question:
       "Bagaimana rincian biayanya—apakah ada biaya tersembunyi setelah selesai?",
     answer:
-      "Semua biaya disepakati transparan di depan sebelum pengerjaan dimulai. Tersedia skema Beli Putus (sistem 100% milik Anda tanpa iuran bulanan ke Abinest; di luar itu hanya biaya perpanjangan domain atau server sesuai pemakaian) atau Terima Beres jika ingin sekalian kami kelola rutin.",
+      "Semua biaya disepakati transparan di depan sebelum pengerjaan dimulai. Tersedia skema Beli Putus (siap pakai tanpa iuran bulanan ke Abinest, domain & data 100% milik Anda; di luar itu hanya biaya perpanjangan domain atau server sesuai pemakaian) atau Terima Beres jika ingin sekalian kami kelola rutin.",
     highlight: "Transparan Tanpa Biaya Tersembunyi",
   },
   {

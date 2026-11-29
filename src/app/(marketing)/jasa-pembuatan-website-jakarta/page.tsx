@@ -14,7 +14,7 @@ const CANONICAL_PATH = "/jasa-pembuatan-website-jakarta";
 export const metadata: Metadata = {
   title: "Jasa Pembuatan Website Cepat Jakarta & Indonesia",
   description:
-    "Jasa pembuatan website perusahaan, landing page konversi tinggi, dan portal bisnis Jakarta & Indonesia mulai Rp1,5 juta dengan waktu muat sub-detik, fondasi SEO/GEO lengkap, dan 100% hak milik kode program.",
+    "Jasa pembuatan website perusahaan, landing page konversi tinggi, dan portal bisnis Jakarta & Indonesia mulai Rp1,5 juta dengan waktu muat sub-detik, fondasi SEO/GEO lengkap, dan siap pakai tanpa biaya sewa bulanan.",
   keywords: [
     "jasa pembuatan website jakarta",
     "jasa buat website cepat",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   ...buildSocialMetadata({
     title: "Jasa Pembuatan Website Cepat Jakarta & Indonesia | Abinest",
     description:
-      "Website perusahaan & landing page modern berkecepatan tinggi, ramah SEO/GEO Google, mulai Rp1,5 juta dengan 100% hak milik kode.",
+      "Website perusahaan & landing page modern berkecepatan tinggi, ramah SEO/GEO Google, mulai Rp1,5 juta — siap pakai tanpa biaya sewa bulanan.",
     path: CANONICAL_PATH,
     image: OG_IMAGES.website,
   }),
@@ -45,7 +45,7 @@ const serviceData: ServiceDetailData = {
   heroMetrics: [
     { value: "< 0,8 Detik", label: "Target waktu muat di jaringan seluler" },
     { value: "95–100", label: "Target skor Google PageSpeed & Core Web Vitals" },
-    { value: "100%", label: "Hak milik kode & kontrol domain penuh" },
+    { value: "100%", label: "Kontrol domain & data bisnis atas nama Anda" },
   ],
   startingPrice: "Mulai Rp1,5 juta",
   priceNote:
@@ -62,7 +62,7 @@ const serviceData: ServiceDetailData = {
   previewImage: {
     src: "/images/portfolio/kinetic-fitness-hd.webp",
     alt: "Tampilan website brand modern KINETIC Tech Gym dengan tipografi editorial tegas dan pendaftaran cepat",
-    caption: "Website Brand Modern & Ringan · Struktur SEO Rapi · 100% Hak Milik Kode",
+    caption: "Website Brand Modern & Ringan · Struktur SEO Rapi · Siap Pakai Tanpa Sewa Bulanan",
   },
   architectureHeading: "Lebih dari Sekadar Tampilan Visual",
   architectureSubheading:
@@ -94,13 +94,13 @@ const serviceData: ServiceDetailData = {
     },
     {
       code: "03",
-      title: "Keamanan & Kepemilikan Penuh",
+      title: "Keamanan & Kendali Penuh Aset",
       description:
-        "Bebas dari kerentanan plugin pihak ketiga yang sering membuat situs lambat atau diretas, dengan kendali penuh di tangan Anda.",
+        "Bebas dari kerentanan plugin pihak ketiga yang sering membuat situs lambat atau diretas, dengan kendali penuh domain dan data di tangan Anda.",
       deliverables: [
         "SSL HTTPS aktif & header keamanan tingkat produksi",
-        "Repositori kode bersih dengan kepemilikan penuh",
-        "Bebas dipasang di cloud pribadi atau dikelola Abinest",
+        "Akun domain & aset konten sepenuhnya atas nama perusahaan Anda",
+        "Arsitektur modern siap dikembangkan sesuai pertumbuhan bisnis",
         "Pelatihan singkat pengelolaan teks & gambar untuk staf",
       ],
     },
@@ -109,7 +109,7 @@ const serviceData: ServiceDetailData = {
     {
       title: "Tanpa Template Berat & Tanpa Biaya Lisensi Bulanan",
       description:
-        "Berbeda dari builder konvensional yang penuh script berat, kode sumber dibangun ringkas sehingga biaya operasional tetap hemat jangka panjang.",
+        "Berbeda dari builder konvensional yang penuh script berat, arsitektur website dibangun ringkas sehingga cepat dibuka dan hemat operasional jangka panjang.",
     },
     {
       title: "Terukur dari Sisi Kecepatan & Prospek Masuk",
@@ -132,7 +132,7 @@ const serviceData: ServiceDetailData = {
     {
       question: "Berapa biaya pembuatan website bisnis di Abinest?",
       answer:
-        "Pembuatan website bisnis modern di Abinest mulai Rp1,5 juta dengan skema Beli Putus (100% hak milik kode & domain tanpa biaya bulanan ke Abinest) atau skema Terima Beres.",
+        "Pembuatan website bisnis modern di Abinest mulai Rp1,5 juta dengan skema Beli Putus (tanpa biaya langganan bulanan ke Abinest, domain 100% atas nama Anda) atau skema Terima Beres.",
     },
     {
       question: "Berapa lama website bisnis selesai dikerjakan?",
@@ -159,7 +159,7 @@ const jsonLd = buildServicePageJsonLd({
     {
       question: "Berapa biaya pembuatan website bisnis di Abinest?",
       answer:
-        "Pembuatan website bisnis modern di Abinest mulai Rp1,5 juta dengan skema Beli Putus (100% hak milik kode & domain tanpa biaya bulanan ke Abinest) atau skema Terima Beres.",
+        "Pembuatan website bisnis modern di Abinest mulai Rp1,5 juta dengan skema Beli Putus (tanpa biaya langganan bulanan ke Abinest, domain 100% atas nama Anda) atau skema Terima Beres.",
     },
     {
       question: "Berapa lama website bisnis selesai dikerjakan?",

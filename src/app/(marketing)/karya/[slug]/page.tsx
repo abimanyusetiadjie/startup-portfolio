@@ -172,10 +172,10 @@ export default async function CaseStudyDetailPage({
               </div>
               <div className="space-y-1">
                 <dt className="text-[12.5px] uppercase tracking-[0.06em] text-[#8C8E94]">
-                  Kepemilikan
+                  Skema Sistem
                 </dt>
                 <dd className="text-[16px] font-medium text-[#111111]">
-                  Hak milik kode penuh · Tanpa sewa per staf
+                  Siap pakai · Tanpa biaya sewa per staf
                 </dd>
               </div>
             </dl>

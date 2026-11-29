@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     template: "%s | Abinest",
   },
   description:
-    "Studio produk digital & software house Indonesia (abinest.id): jasa pembuatan website bisnis cepat, aplikasi ERP, WMS gudang, SIAKAD, kasir POS kustom, dan automasi AI & chatbot bisnis. 100% hak milik kode tanpa iuran per user.",
+    "Studio produk digital & software house Indonesia (abinest.id): jasa pembuatan website bisnis cepat, aplikasi ERP, WMS gudang, SIAKAD, kasir POS kustom, dan automasi AI & chatbot siap pakai tanpa biaya sewa per staf.",
   keywords: [
     "Abinest",
     "Abinest Digital Systems",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   ...buildSocialMetadata({
     title: "Abinest | Jasa Website Modern, Aplikasi Bisnis ERP/POS/SIAKAD & Automasi AI & Chatbot",
     description:
-      "Desain yang clean, sistem yang reliable, dan workflow yang otomatis—website bisnis, ERP/POS/SIAKAD kustom, hingga automasi AI & chatbot bisnis dengan 100% hak milik kode.",
+      "Tampilan bersih, sistem tangguh, dan alur kerja otomatis—website bisnis, ERP/POS/SIAKAD kustom, hingga automasi AI & chatbot siap pakai tanpa biaya sewa per staf.",
     path: "/",
     image: OG_IMAGES.home,
   }),

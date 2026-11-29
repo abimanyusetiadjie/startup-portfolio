@@ -72,7 +72,7 @@ const CAPABILITIES = [
   {
     id: "websites",
     title: "Website & Portal Bisnis",
-    desc: "Situs perusahaan ringan, katalog produk interaktif, portal berita, dan Local SEO dengan hak milik kode penuh.",
+    desc: "Situs perusahaan ringan, katalog produk interaktif, portal berita, dan Local SEO dengan kendali penuh domain atas nama bisnis Anda.",
     meta: "Mulai Rp1,5 juta · 7–14 hari",
     href: "/jasa-pembuatan-website-jakarta",
   },

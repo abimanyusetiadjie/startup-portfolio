@@ -46,7 +46,7 @@ const PRESETS: ProposalPreset[] = [
     scheme: "beli-putus",
     timeline: "7 – 10 Hari Kerja",
     warrantyNote:
-      "Garansi perbaikan kutu program gratis 90 hari, skor Google PageSpeed Mobile ≥95/100, serta penyerahan penuh 100% kode program & kontrol domain.",
+      "Garansi perbaikan kutu program gratis 90 hari, skor Google PageSpeed Mobile ≥95/100, serta kontrol penuh domain & data atas nama klien.",
     items: [
       {
         id: "m1",
@@ -75,7 +75,7 @@ const PRESETS: ProposalPreset[] = [
     scheme: "beli-putus",
     timeline: "14 Hari Kerja",
     warrantyNote:
-      "Pengguna, kasir & cabang tak terbatas dengan Rp0 biaya lisensi bulanan selamanya. Kode program & basis data PostgreSQL menjadi aset penuh milik klien.",
+      "Pengguna, kasir & cabang tak terbatas dengan Rp0 biaya lisensi bulanan selamanya. Seluruh data bisnis menjadi aset penuh klien, dengan opsi handover source code pada paket kustom sesuai kontrak.",
     items: [
       {
         id: "e1",
@@ -104,7 +104,7 @@ const PRESETS: ProposalPreset[] = [
     scheme: "beli-putus",
     timeline: "14 Hari Kerja",
     warrantyNote:
-      "Garansi SLA Anti-Tumbang 99,9% saat puncak PPDB dan Ujian CBT serentak. Bebas biaya per siswa selamanya (100% hak milik institusi/yayasan).",
+      "Garansi SLA Anti-Tumbang 99,9% saat puncak PPDB dan Ujian CBT serentak. Bebas biaya per siswa selamanya dengan kendali penuh data akademik di tangan institusi/yayasan.",
     items: [
       {
         id: "s1",
@@ -243,7 +243,7 @@ export function GroveProposalOutreachStudio() {
   const proposalWaSummary = useMemo(() => {
     const schemeLabel =
       scheme === "beli-putus"
-        ? "Beli Putus (100% Hak Milik Kode Program, Rp0 Biaya Bulanan)"
+        ? "Beli Putus (Siap Pakai, Rp0 Biaya Sewa Per Staf)"
         : "Sewa / Terima Beres (Managed Cloud, Peladen & Pemeliharaan Penuh)";
     const moduleLines = items
       .map((m, i) => `${i + 1}. ${m.name} (${formatRupiah(Number(m.price) || 0)})`)
@@ -353,7 +353,7 @@ Banyak distributor dan toko grosir mengalami kendala stok antar gudang sering se
 Kami membangun *Sistem Stok Multi-Gudang, POS Kasir & Faktur PDF Otomatis* yang bisa dicoba langsung simulasinya di sini:
 https://abinest.id/demo
 
-Sistem selesai dalam <14 hari, *100% Hak Milik Kode Program*, dan *Rp0 biaya sewa per kasir selamanya*. Boleh kami jadwalkan demo singkat 10 menit via WhatsApp/Zoom?`,
+Sistem selesai dalam <14 hari, *siap pakai mengikuti SOP toko*, dan *Rp0 biaya sewa per kasir selamanya*. Boleh kami jadwalkan demo singkat 10 menit via WhatsApp/Zoom?`,
       },
       {
         id: "follow-up",
@@ -739,7 +739,7 @@ Jika ada modul yang ingin disesuaikan agar masuk ke anggaran ${city} saat ini (t
                       <span className="text-[#6F6F71]">Skema Lisensi:</span>
                       <span className="font-semibold text-[#171717] text-right">
                         {scheme === "beli-putus"
-                          ? "Beli Putus (100% Hak Milik)"
+                          ? "Beli Putus (Rp0/Staf)"
                           : "Sewa / Terima Beres"}
                       </span>
                     </div>

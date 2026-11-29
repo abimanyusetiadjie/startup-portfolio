@@ -411,7 +411,7 @@ Saya ingin mengklaim *Preview Simulasi Gratis* & berdiskusi langkah penerapannya
                 </div>
                 <div className="px-4 py-3 flex items-center justify-between gap-2">
                   <span className="text-[#6F6F71]">
-                    Opsi 1 · Beli Putus (100% hak milik)
+                    Opsi 1 · Beli Putus (Rp0/staf selamanya)
                   </span>
                   <span className="font-bold text-[#3C846E] tabular-nums">
                     Mulai {formatRupiah(auditResult.beliPutusPrice)}
@@ -479,7 +479,7 @@ Saya ingin mengklaim *Preview Simulasi Gratis* & berdiskusi langkah penerapannya
               <div className="flex flex-wrap items-center justify-between gap-2 text-[12px] text-[#6F6F71]">
                 <span className="inline-flex items-center gap-1.5">
                   <ShieldCheck className="w-3.5 h-3.5 text-[#3C846E]" />
-                  <span>Garansi SLA 99,9% &amp; 100% hak milik kode</span>
+                  <span>Garansi SLA 99,9% &amp; siap pakai tanpa sewa per staf</span>
                 </span>
                 <Link
                   href="/demo"

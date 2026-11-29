@@ -35,15 +35,15 @@ export const SIGNIFICA_INSIGHTS: InsightArticle[] = [
     authorTone: "#111318",
     tags: ["ERP", "Strategi", "Biaya"],
     excerpt:
-      "Mengapa banyak distributor dan sekolah beralih dari langganan per pengguna ke sistem kustom hak milik penuh setelah melewati 10 staf aktif.",
+      "Mengapa banyak distributor dan sekolah beralih dari langganan per pengguna ke sistem kustom siap pakai tanpa sewa per staf setelah melewati 10 pengguna aktif.",
     directAnswer:
-      "Untuk bisnis dengan lebih dari 10 pengguna aktif, sewa SaaS bertarif Rp100.000–Rp150.000 per staf per bulan menelan Rp54–81 juta dalam 3 tahun tanpa hak milik sistem. Sistem ERP atau kasir POS kustom skema Beli Putus mulai Rp4–12 juta dengan Rp0 biaya per staf umumnya balik modal dalam 4–7 bulan.",
+      "Untuk bisnis dengan lebih dari 10 pengguna aktif, sewa SaaS bertarif Rp100.000–Rp150.000 per staf per bulan menelan Rp54–81 juta dalam 3 tahun hanya untuk menyewa akses. Sistem ERP atau kasir POS kustom skema Beli Putus mulai Rp4–12 juta dengan Rp0 biaya per staf umumnya balik modal dalam 4–7 bulan.",
     sections: [
       {
         heading: "Perangkap biaya tersembunyi di balik tarif 'per pengguna'",
         paragraphs: [
           "Aplikasi sewa (SaaS) terasa sangat ringan saat usaha baru memiliki 2 atau 3 admin. Masalah baru muncul di tahun kedua ketika cabang bertambah, staf gudang meningkat menjadi 15–30 orang, dan setiap peran baru dikenai tarif Rp100.000–Rp150.000 per bulan.",
-          "Dalam 36 bulan, perusahaan dengan 15 pengguna aktif rata-rata mengeluarkan Rp67 juta hingga Rp81 juta hanya untuk menyewa akses—tanpa pernah memiliki kode program atau kebebasan mengubah alur kerja sesuai aturan internal perusahaan.",
+          "Dalam 36 bulan, perusahaan dengan 15 pengguna aktif rata-rata mengeluarkan Rp67 juta hingga Rp81 juta hanya untuk menyewa akses—tanpa pernah memiliki kendali penuh atas sistem atau kebebasan mengubah alur kerja sesuai aturan internal perusahaan.",
         ],
       },
       {
@@ -85,7 +85,7 @@ export const SIGNIFICA_INSIGHTS: InsightArticle[] = [
       {
         heading: "Tiga komponen yang menentukan mahal-murahnya sebuah website",
         paragraphs: [
-          "Perbedaan harga antar studio bukan sekadar soal jumlah halaman, melainkan tiga hal: apakah desain dibuat khusus sesuai identitas merek atau memakai template pasaran, seberapa cepat halaman terbuka di ponsel 4G calon klien, serta apakah kode sumber diserahkan penuh 100% atau dikunci dengan iuran tahunan tinggi.",
+          "Perbedaan harga antar studio bukan sekadar soal jumlah halaman, melainkan tiga hal: apakah desain dibuat khusus sesuai identitas merek atau memakai template pasaran, seberapa cepat halaman terbuka di ponsel 4G calon klien, serta apakah skema biayanya transparan tanpa mengunci klien pada iuran tahunan yang mencekik.",
           "Website murah yang dibangun dari template penuh plugin berat sering kali terlihat sama dengan ratusan situs lain, lambat dibuka saat diklik dari iklan, dan memaksa Anda membayar biaya perbaikan berulang di kemudian hari.",
         ],
       },
@@ -104,7 +104,7 @@ export const SIGNIFICA_INSIGHTS: InsightArticle[] = [
       },
     ],
     takeaway:
-      "Pilih penyedia yang transparan soal rincian biaya, memberi kepemilikan penuh atas domain & kode sumber, dan membuka skema pembayaran bertahap mengikuti progres nyata.",
+      "Pilih penyedia yang transparan soal rincian biaya, memberi kepemilikan penuh atas domain & data bisnis Anda, dan membuka skema pembayaran bertahap mengikuti progres nyata.",
     relatedServiceHref: "/harga",
     relatedServiceLabel: "Lihat rincian transparan paket & estimasi Abinest",
   },
@@ -377,18 +377,18 @@ export const SIGNIFICA_INSIGHTS: InsightArticle[] = [
       {
         heading: "Keunggulan studio kecil-menengah (engineering studio) dibanding agensi raksasa",
         paragraphs: [
-          "Banyak pemilik usaha khawatir memilih software house karena takut harganya puluhan juta dengan birokrasi berlapis. Studio rekayasa digital modern seperti Abinest mengisi celah tersebut: komunikasi langsung dengan tim engineer inti, harga transparan mulai Rp1,5–4 juta, dokumen formal (penawaran, invoice, NDA), dan 100% hak milik kode sumber.",
+          "Banyak pemilik usaha khawatir memilih software house karena takut harganya puluhan juta dengan birokrasi berlapis. Studio rekayasa digital modern seperti Abinest mengisi celah tersebut: komunikasi langsung dengan tim engineer inti, harga transparan mulai Rp1,5–4 juta, dokumen formal (penawaran, invoice, NDA), serta sistem siap pakai tanpa biaya sewa per staf.",
         ],
       },
       {
         heading: "Cara cepat menentukan pilihan sesuai skala proyek Anda",
         paragraphs: [
-          "Gunakan aturan sederhana ini: jika sistem tersebut akan dipakai setiap hari oleh lebih dari 3 staf, menyimpan data transaksi/uang, atau menjadi wajah utama perusahaan di Google, percayakan pada studio yang memberi jaminan serah terima kode penuh dan garansi teknis tertulis.",
+          "Gunakan aturan sederhana ini: jika sistem tersebut akan dipakai setiap hari oleh lebih dari 3 staf, menyimpan data transaksi/uang, atau menjadi wajah utama perusahaan di Google, percayakan pada studio yang memberi kejelasan kontrak, kendali penuh aset data & domain, serta garansi teknis tertulis.",
         ],
       },
     ],
     takeaway:
-      "Nilai proyek tidak hanya diukur dari tarif awal, melainkan dari kepastian selesai tepat waktu, kerapian kode saat bisnis bertumbuh, dan kemudahan mendapat bantuan pascarilis.",
+      "Nilai proyek tidak hanya diukur dari tarif awal, melainkan dari kepastian selesai tepat waktu, kerapian arsitektur saat bisnis bertumbuh, dan kemudahan mendapat bantuan pascarilis.",
     relatedServiceHref: "/jasa-pembuatan-aplikasi-web",
     relatedServiceLabel: "Pelajari layanan Aplikasi Web Custom Abinest",
   },
@@ -407,12 +407,12 @@ export const SIGNIFICA_INSIGHTS: InsightArticle[] = [
     excerpt:
       "Checklist praktis bagi pemilik usaha, manajer IT, dan pengurus yayasan untuk menyaring vendor website atau aplikasi sebelum menandatangani kontrak.",
     directAnswer:
-      "Software house terpercaya di Indonesia ditandai oleh 7 indikator konkret: portofolio nyata yang bisa diuji, transparansi rincian harga dan biaya perpanjangan, pembayaran bertahap mengikuti progres staging, kontrak hak milik penuh atas domain dan source code, keamanan bebas celah plugin rentan, antarmuka yang ramah staf non-IT, serta garansi bug-fix pascarilis tertulis.",
+      "Software house terpercaya di Indonesia ditandai oleh 7 indikator konkret: portofolio nyata yang bisa diuji, transparansi rincian harga dan biaya perpanjangan, pembayaran bertahap mengikuti progres staging, kejelasan kontrak kepemilikan domain, data, dan opsi source code, keamanan bebas celah plugin rentan, antarmuka yang ramah staf non-IT, serta garansi bug-fix pascarilis tertulis.",
     sections: [
       {
         heading: "Tujuh hal wajib diverifikasi sebelum menyepakati penawaran",
         paragraphs: [
-          "Pertama, uji langsung bukti karya atau live demo—jangan hanya percaya brosur slide. Kedua, pastikan kepemilikan domain didaftarkan atas nama perusahaan Anda sendiri, bukan dipegang pribadi oleh vendor. Ketiga, tanyakan skema kepemilikan kode sumber: apakah 100% diserahkan atau Anda terikat biaya langganan per user selamanya.",
+          "Pertama, uji langsung bukti karya atau portofolio nyata—jangan hanya percaya brosur slide. Kedua, pastikan kepemilikan domain didaftarkan atas nama perusahaan Anda sendiri, bukan dipegang pribadi oleh vendor. Ketiga, tanyakan skema biaya & hak aset sejak awal: apakah bebas iuran per staf serta bagaimana ketentuan handover source code untuk proyek kustom.",
           "Keempat, pastikan pembayaran dilakukan bertahap berdasarkan hasil nyata (DP awal, uji coba staging, pelunasan saat siap rilis). Kelima, cek apakah vendor siap menerbitkan dokumen formal (penawaran, kontrak, invoice, dan NDA). Keenam, pastikan website/sistem dibangun bersih tanpa celah plugin yang rawan disusupi malware atau link spam. Ketujuh, minta kejelasan masa garansi perbaikan teknis setelah go-live.",
         ],
       },

@@ -187,7 +187,7 @@ export const BRAND_INFO = {
   telephone: "+62-813-9858-9745",
   whatsappDigits: "6281398589745",
   description:
-    "Studio produk digital dan software house Indonesia (abinest.id) spesialis pembuatan website bisnis modern berkecepatan tinggi, aplikasi operasional kustom (ERP, WMS, Kasir POS, SIAKAD), serta automasi AI & chatbot (WhatsApp resmi & OCR faktur) dengan 100% hak milik kode program.",
+    "Studio produk digital dan software house Indonesia (abinest.id) spesialis pembuatan website bisnis modern berkecepatan tinggi, aplikasi operasional kustom (ERP, WMS, Kasir POS, SIAKAD), serta automasi AI & chatbot (WhatsApp resmi & OCR faktur) yang cepat, tangguh, dan siap pakai tanpa biaya sewa per staf.",
   areaServed: ["Jakarta", "Surabaya", "Indonesia"],
 };
 
@@ -268,7 +268,7 @@ export function buildOrganizationNode() {
       "Pengembangan Sistem ERP, WMS Gudang, SIAKAD Sekolah & Kasir POS Kustom",
       "Automasi AI & Chatbot Bisnis (WhatsApp Resmi Meta Cloud API & Web)",
       "Pembaca Dokumen & Faktur Otomatis (Document AI OCR)",
-      "Pengembangan Perangkat Lunak Beli Putus 100% Hak Milik Kode",
+      "Pengembangan Perangkat Lunak Beli Putus Tanpa Biaya Sewa Per Pengguna",
     ],
   };
 }

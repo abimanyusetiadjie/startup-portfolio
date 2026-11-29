@@ -63,7 +63,7 @@ const serviceData: ServiceDetailData = {
   heroMetrics: [
     { value: "Rp0", label: "Biaya langganan per outlet, mesin kasir, atau staf" },
     { value: "F1–F12", label: "Pintasan keyboard & barcode cepat bebas antre" },
-    { value: "100%", label: "Hak milik kode sumber & data transaksi toko" },
+    { value: "100%", label: "Kendali penuh data transaksi & laporan toko" },
   ],
   startingPrice: "Mulai Rp4 juta",
   priceNote:

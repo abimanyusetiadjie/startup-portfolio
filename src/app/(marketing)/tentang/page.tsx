@@ -17,12 +17,12 @@ import {
 export const metadata: Metadata = {
   title: "Tentang Abinest — Studio Website, Aplikasi Bisnis & Automasi Indonesia",
   description:
-    "Kenali Abinest Digital Systems (abinest.id): studio produk digital & software house Indonesia yang merancang website modern, ERP/POS/SIAKAD kustom, dan automasi AI & chatbot bisnis dengan 100% hak milik kode.",
+    "Kenali Abinest Digital Systems (abinest.id): studio produk digital & software house Indonesia yang merancang website modern, ERP/POS/SIAKAD kustom, dan automasi AI & chatbot siap pakai tanpa biaya sewa per staf.",
   alternates: { canonical: "/tentang" },
   ...buildSocialMetadata({
     title: "Tentang Abinest Digital Systems (abinest.id)",
     description:
-      "Profil resmi Abinest Digital Systems Indonesia: pendiri, standar pengerjaan transparan, 100% hak milik kode, serta area layanan Jakarta, Surabaya & seluruh Indonesia.",
+      "Profil resmi Abinest Digital Systems Indonesia: pendiri, standar pengerjaan transparan tanpa biaya sewa per staf, serta area layanan Jakarta, Surabaya & seluruh Indonesia.",
     path: "/tentang",
     image: OG_IMAGES.home,
   }),
@@ -51,9 +51,9 @@ const jsonLd = {
 const PRINCIPLES = [
   {
     code: "01",
-    title: "100% Hak Milik Kode & Kendali Domain",
+    title: "Siap Pakai Tanpa Sewa Per Staf & Kendali Penuh Aset",
     detail:
-      "Pada skema Beli Putus, seluruh kode sumber, database, dan kepemilikan domain diserahkan utuh ke tangan Anda tanpa mengunci klien pada iuran lisensi per staf.",
+      "Pada skema Beli Putus, sistem siap digunakan tanpa iuran lisensi per staf. Domain dan data bisnis 100% atas nama Anda, dengan opsi handover source code untuk proyek pengembangan kustom sesuai kontrak.",
   },
   {
     code: "02",
@@ -106,7 +106,7 @@ export default function TentangPage() {
                 oleh <strong>Abimanyu Setiadjie</strong>. Kami membantu perusahaan,
                 UMKM, yayasan, dan pemilik proyek pribadi di Jakarta, Surabaya,
                 serta seluruh Indonesia membangun sistem digital yang cepat,
-                andal, dan 100% menjadi milik sendiri.
+                tangguh, dan dirancang mengikuti alur bisnis Anda.
               </p>
             </div>
           </div>
@@ -138,8 +138,8 @@ export default function TentangPage() {
                       "Website Bisnis Cepat, Sistem ERP/WMS/POS/SIAKAD Kustom, Automasi AI & Chatbot (WhatsApp Resmi & OCR Faktur)",
                     ],
                     [
-                      "Skema Kepemilikan",
-                      "Beli Putus (100% hak milik kode, Rp0/user) atau Terima Beres",
+                      "Skema Kerja Sama",
+                      "Beli Putus (Rp0/user selamanya, domain & data 100% milik klien) atau Terima Beres",
                     ],
                     [
                       "Area Layanan",
@@ -197,7 +197,7 @@ export default function TentangPage() {
                 <ul className="space-y-2 pt-1 text-[14.5px] text-[#D1D5DB]">
                   {[
                     "Konsultasi awal gratis tanpa kewajiban order",
-                    "Bisa mencoba demo live ERP, SIAKAD, dan WhatsApp AI langsung tanpa login",
+                    "Portofolio nyata lintas sektor: website, ERP, POS, SIAKAD & Automasi AI & Chatbot",
                     "Estimasi biaya & timeline transparan sebelum mulai",
                   ].map((line) => (
                     <li key={line} className="flex items-start gap-2.5">

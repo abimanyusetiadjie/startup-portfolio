@@ -88,8 +88,8 @@ export function SignificaFooter() {
                 </Link>
                 <p className="text-[14.5px] leading-[1.6] text-[#6B7280] max-w-[360px]">
                   Studio produk digital Indonesia untuk website modern, aplikasi
-                  bisnis kustom, dan automasi AI &amp; chatbot dengan 100% hak
-                  milik kode.
+                  bisnis kustom, dan automasi AI &amp; chatbot yang cepat,
+                  tangguh, dan dirancang mengikuti alur bisnis Anda.
                 </p>
               </div>
 
