@@ -149,8 +149,10 @@ body {
   animation: clay-ticker 20s linear infinite;
 }
 
-.clay-ticker-viewport:hover .clay-ticker-track {
-  animation-play-state: paused;
+@media (hover: hover) and (pointer: fine) {
+  .clay-ticker-viewport:hover .clay-ticker-track {
+    animation-play-state: paused;
+  }
 }
 
 @keyframes clay-hero-progress {

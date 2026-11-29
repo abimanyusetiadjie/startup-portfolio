@@ -490,7 +490,7 @@ export function ClayTechTicker() {
       aria-label="Ekosistem teknologi yang digunakan Abinest"
     >
       <div className="clay-container">
-        <div className="clay-ticker-viewport relative overflow-hidden border-y border-[#EFEFF2] py-5 sm:py-6">
+        <div className="clay-ticker-viewport relative overflow-hidden border-y border-[#EFEFF2] py-5 sm:py-6 select-none touch-pan-y">
           {/* Crisp white left & right fade masks */}
           <div
             aria-hidden="true"
